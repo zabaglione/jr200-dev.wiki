@@ -27,7 +27,7 @@ JR-200向けに作った・移植したゲームの遊び方と開発情報で�
 
 A／Dを押し続けてパドルを動かし、ボールで12面のブロックを崩すアクションゲームです。
 
-- ジャンル: [アクション](Genre-Action) / 版: `0.1.0` / 状態: 公開
+- ジャンル: [アクション](Genre-Action) / 版: `0.1.1` / 状態: 公開
 - [遊び方と画面](Game-brick-pulse) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=brick-pulse&launch=1)
 
 ### [CIRCUIT WORKS](Game-circuit-works)

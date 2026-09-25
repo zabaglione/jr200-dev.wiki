@@ -7,16 +7,16 @@ A／Dを押し続けてパドルを動かし、ボールで12面のブロック�
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/brick-pulse/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `427068c12442ccfe04673e9a5ab30036f7d1b6b004061ba4d9c83ccc2ff85ba1` |
-| Package SHA-256 | `ce71145f81bcd5b94c1901ebab4170c5e87f5e7a65ca8315fe06a1efbaeb3ca8` |
+| CJR SHA-256 | `ed27d003afab3adda49d722514bed00ffe10575cac8cfc0f9bcfb34e15f86972` |
+| Package SHA-256 | `327c6ce5017b68a2d10c4cd821a6c1a0019097c22ffb448c8421b74d4d406a7e` |
 | 起動 | `brick-pulse.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/games-2026-09-25/brick-pulse-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/brick-pulse-0.1.1/brick-pulse-0.1.1.zip)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=brick-pulse&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -109,7 +109,7 @@ Pythonモデル）が計算した値で、固定runnerはエミュレータ上�
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 34件のルールfixture、自動操縦での12面クリア、自動デモ、無入力での3球喪失と再挑戦、短押し・押し続け・離上、BASIC復帰を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 固定runnerで12面の自己試験、1面の自動デモ、3球喪失・再挑戦、左右の保持・離上を確認。ローカルChromiumの100%速度で起動・単発操作・`CTRL+SHIFT+C`でのBASIC復帰を確認し、終了前後のPCG・画面コード・属性・フォントの比較対象各256バイトは一致。ローカルChrome 153／Firefox 155／Playwright WebKit 26.6では100%速度の第1面で短押し・保持・離上・タブフォーカス喪失を確認し、最初の移動までそれぞれ70／77／55ms。Safari 26.6.2でも手動で通常ロードからタイトル・第1面・開始入力を確認。最悪場面の入力遅延は未測定 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR` | 固定runnerで12面の自己試験、1面の自動デモ、3球喪失・再挑戦、左右の保持・離上を確認。ローカルChromiumの100%速度で起動・単発操作・`CTRL+SHIFT+C`でのBASIC復帰を確認し、終了前後のPCG・画面コード・属性・フォントの比較対象各256バイトは一致。ローカルChrome 153／Firefox 155／Playwright WebKit 26.6では100%速度の第1面で短押し・保持・離上・タブフォーカス喪失を確認し、最初の移動までそれぞれ70／77／55ms。native Safari 26.6.2では公開0.1.0の第12面で180ms短押しの未応答を発見。修正版0.1.1のCJRを通常MLOAD/USRから3回試験し、15件の押下すべて応答、最大34ms。方法と数値は[追加受入記録](https://github.com/zabaglione/jr200-dev/blob/main/docs/BRICK_PULSE_SAFARI_ACCEPTANCE.md)を参照。公開版の選択はWebカタログの版表示で確認 |
 | 物理JR-200 | 未実施（キーボードMCUの走査手順は固定エミュレータの実装に基づく） |
 
 ### ライセンス
@@ -126,8 +126,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `25c50409af8e8f4909c9dbb9bb64cdb71bb3c4ae`
-- Source snapshot SHA-256: `903157d46d5b483141a96286027815cdcb6109cc27fd6fa06fc99d77e32920de`
+- Source commit: `42a0f00010036c247d130766b5fb8747acb20238`
+- Source snapshot SHA-256: `5ed6ae62dfd735ec60e1480c4af19d8f34ccfafee48f95c9a15fa4dce3e14ed2`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
