@@ -1,0 +1,15 @@
+**[Home](Home)**
+
+- [全作品](All-Games)
+- [パズル](Genre-Puzzle)
+- [テーブル](Genre-Tabletop)
+- [タクティクス](Genre-Tactics)
+- [アクション](Genre-Action)
+- [探索](Genre-Exploration)
+- [経営・運営](Genre-Management)
+- [操作](Controls)
+- [エミュレータで遊ぶ](Play)
+- [映像と音](Presentation)
+- [品質と検証範囲](Quality-Review)
+- [ライセンス](Licenses)
+- [開発者向け](https://github.com/zabaglione/jr200-dev/blob/main/docs/DEVELOPMENT.md)
