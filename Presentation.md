@@ -124,8 +124,8 @@
 
 右のtargetを捕獲し、Rで左targetのラウンドに進んだ場面
 
-<img src="media/side-catch-goal.png" alt="SIDE CATCH: Dで最初の右targetを捕獲した場面" width="320">
+<img src="media/side-catch-goal.png" alt="SIDE CATCH: Dで最初の右targetを捕獲し、累計001を表示した場面" width="320">
 
-Dで最初の右targetを捕獲した場面
+Dで最初の右targetを捕獲し、累計001を表示した場面
 
-[動画: 通常MLOAD/USR後の最初の捕獲まで（実ゲームPCM付き、起動中のBASIC画面と音は除外）](media/side-catch-goal.webm)（0.9秒）
+[動画: 通常MLOAD/USR後の最初の捕獲と累計表示（実ゲームPCM付き、起動中のBASIC画面と音は除外）](media/side-catch-goal.webm)（0.9秒）

@@ -21,5 +21,5 @@ A／Dを押し続けてパドルを動かし、ボールで12面のブロック�
 
 32×24文字画面の隣り合うtargetを捕まえる、短い自作reaction gameです。
 
-- ジャンル: [アクション](Genre-Action) / 版: `0.1.2` / 状態: 公開
+- ジャンル: [アクション](Genre-Action) / 版: `0.1.3` / 状態: 公開
 - [遊び方と画面](Game-side-catch) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=side-catch&launch=1)

@@ -2,21 +2,21 @@
 
 [Home](Home) › [アクション](Genre-Action) › SIDE CATCH
 
-32×24文字画面の隣り合うtargetを捕まえる、短い自作reaction gameです。最初のroundはplayerの右隣にtargetが出ます。`D` で捕まえ、`R` で再開すると左隣に出るので`A` で捕まえます。`Q` でいつでも終了し、画面・文字RAM・PCGを復元してBASICへ戻ります。playerは緑、targetは黄で表示し、両者は字形でも区別できます。
+32×24文字画面の隣り合うtargetを捕まえる、短い自作reaction gameです。最初のroundはplayerの右隣にtargetが出ます。`D` で捕まえ、`R` で再開すると左隣に出るので`A` で捕まえます。`Q` でいつでも終了し、画面・文字RAM・PCGを復元してBASICへ戻ります。playerは緑、targetは黄で表示し、両者は字形でも区別できます。捕獲後の結果行には、そのプレイ中の累計捕獲数を3桁で表示します（000〜255、以後000に戻ります）。
 
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.2` |
+| 版 | `0.1.3` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [BSD-3-Clause](https://github.com/zabaglione/jr200-dev/blob/main/LICENSE) |
-| CJR SHA-256 | `571e25aa5c7b76f00f3c827d0edbd11db4d3571b81b9fbc370412979a9f2c916` |
-| Package SHA-256 | `795ab19ad04abff98c7a069c860178274f1a3b6647e3fd6df8cd0b19e90b6d9c` |
+| CJR SHA-256 | `afb7532fb0add608acc147e1c8c96600357e455fe9ae183a61484493f691816b` |
+| Package SHA-256 | `37e8f21714585990f730f1a53ddbef9717fcd47cf2bfe783165aa5bce13945ce` |
 | 起動 | `side-catch.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/games-2026-09-25/side-catch-0.1.2.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/side-catch-0.1.3/side-catch-0.1.3.zip)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=side-catch&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -31,15 +31,15 @@
 
 右のtargetを捕獲し、Rで左targetのラウンドに進んだ場面
 
-<img src="media/side-catch-goal.png" alt="SIDE CATCH: Dで最初の右targetを捕獲した場面" width="640">
+<img src="media/side-catch-goal.png" alt="SIDE CATCH: Dで最初の右targetを捕獲し、累計001を表示した場面" width="640">
 
-Dで最初の右targetを捕獲した場面
+Dで最初の右targetを捕獲し、累計001を表示した場面
 
 所有ROM/FONTをローカルで読み込み、通常MLOAD/USRで実行した固定エミュレータの320×224画面を加工せず記録しました。メーカーFONTの字形が映る場合がありますが、ROM/FONTファイル自体は配布していません。物理JR-200での表示は未確認です。
 
 ## 動画
 
-[通常MLOAD/USR後の最初の捕獲まで（実ゲームPCM付き、起動中のBASIC画面と音は除外）](media/side-catch-goal.webm)（WebM、音付き、0.9秒、等速）
+[通常MLOAD/USR後の最初の捕獲と累計表示（実ゲームPCM付き、起動中のBASIC画面と音は除外）](media/side-catch-goal.webm)（WebM、音付き、0.9秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -85,8 +85,10 @@ CJRを通常 `MLOAD` した場合は、BASICから `A=USR($1000)` で開始し�
 所有ROM/FONTの通常MLOAD/USRから撮影し、自作字形を照合します。動画は起動中のBASICを
 除外した実ゲーム画面・PCMです。撮影済みの同名fileは上書きしないため、上記の撮影commandは
 出力先がない場合の例です。候補packageには全合成・所有ROM/FONT profileの合格reportが必要です。
-対象は`--profile synthetic-sound`、`--profile local-rom-goal`、
-`--profile local-rom-play`も含みます。`synthetic-sound`は音声の回帰試験であり、
+対象は`--profile synthetic-count`、`--profile synthetic-count-tens`、
+`--profile synthetic-sound`、`--profile local-rom-goal`、
+`--profile local-rom-play`も含みます。`synthetic-count`と`synthetic-count-tens`は
+累計の2回目と10回目の表示を実CJRで検査します。`synthetic-sound`は音声の回帰試験であり、
 所有ROM/FONTでの合否判定は`local-rom-*`を基準にします。
 ROM／FONTは本リポジトリやpackageへコピーしません。
 
@@ -98,12 +100,12 @@ PCMとローカルROMでのBASIC復帰は確認対象ですが、物理JR-200、
 
 | 区分 | 状態 |
 | --- | --- |
-| ROMなし合成実行（固定エミュレータ） | 3 profileの期待値 |
+| ROMなし合成実行（固定エミュレータ） | 5 profileの期待値 |
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `25c50409af8e8f4909c9dbb9bb64cdb71bb3c4ae`
-- Source snapshot SHA-256: `d74208283e3e738d9eab9c8c11d01a070f106c0d4f17f55541382b76d7dd4ce9`
+- Source commit: `f548b0d92dedd4cdcbb3bc78cd05702baf37718f`
+- Source snapshot SHA-256: `77b53a36eefa05721b8283fb90099b294d64ec6a2158ad40cec82616cddd654e`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

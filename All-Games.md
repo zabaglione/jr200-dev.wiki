@@ -12,4 +12,4 @@
 | [HEARTH ZERO](Game-hearth-zero) | [経営・運営](Genre-Management) | 公開 | `0.1.0` | 最後の炉を守り、薪・食料・暖かさをやりくりして寒波の12夜を生き延びる経営・サバイバルゲームです。 |
 | [LUMEN CROSS](Game-lumen-cross) | [パズル](Genre-Puzzle) | 公開 | `0.1.0` | 選んだ場所と上下左右の明かりを反転し、5×5の盤をすべて消灯する全18面のパズルです。 |
 | [RELIC DIVE](Game-relic-dive) | [探索](Genre-Exploration) | 公開 | `0.1.1` | 自動生成される迷宮を1ターンずつ降り、最下層の遺物を持ち帰るターン制ローグライクです。 |
-| [SIDE CATCH](Game-side-catch) | [アクション](Genre-Action) | 公開 | `0.1.2` | 32×24文字画面の隣り合うtargetを捕まえる、短い自作reaction gameです。 |
+| [SIDE CATCH](Game-side-catch) | [アクション](Genre-Action) | 公開 | `0.1.3` | 32×24文字画面の隣り合うtargetを捕まえる、短い自作reaction gameです。 |

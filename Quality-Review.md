@@ -19,4 +19,4 @@
 | [HEARTH ZERO](Game-hearth-zero) | 公開 | 53 profileの期待値 | 固定パッケージに実行記録あり | 未実施 |
 | [LUMEN CROSS](Game-lumen-cross) | 公開 | 14 profileの期待値 | 固定パッケージに実行記録あり | 未実施 |
 | [RELIC DIVE](Game-relic-dive) | 公開 | 13 profileの期待値 | 固定パッケージに実行記録あり | 未実施 |
-| [SIDE CATCH](Game-side-catch) | 公開 | 3 profileの期待値 | 固定パッケージに実行記録あり | 未実施 |
+| [SIDE CATCH](Game-side-catch) | 公開 | 5 profileの期待値 | 固定パッケージに実行記録あり | 未実施 |
