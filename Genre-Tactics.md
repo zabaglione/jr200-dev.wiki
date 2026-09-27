@@ -14,3 +14,43 @@
 
 - ジャンル: [タクティクス](Genre-Tactics) / 版: `0.1.0` / 状態: 公開
 - [遊び方と画面](Game-circuit-works) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=circuit-works&launch=1)
+
+## 開発中（CJR未公開）
+
+> 公開作品ではありません。CJRとパッケージは配布していません。
+
+### [CHRONO BREACH](Game-chrono-breach)
+
+<a href="Game-chrono-breach"><img src="media/chrono-breach.png" alt="CHRONO BREACHのゲーム画面" width="320"></a>
+
+動いたときだけ時間が進む、20区画の戦術パズルです。
+
+- ジャンル: [タクティクス](Genre-Tactics) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-chrono-breach)
+
+### [IRON SCRIPT](Game-iron-script)
+
+<a href="Game-iron-script"><img src="media/iron-script.png" alt="IRON SCRIPTのゲーム画面" width="320"></a>
+
+8種類の命令を並べてロボットのプログラムを組み、扉・見張り・レーザーを越えて端末（ひし形）まで動かすパズルです。
+
+- ジャンル: [タクティクス](Genre-Tactics) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-iron-script)
+
+### [METRO WEAVE](Game-metro-weave)
+
+<a href="Game-metro-weave"><img src="media/metro-weave.png" alt="METRO WEAVEのゲーム画面" width="320"></a>
+
+2つの分岐器と停止信号を操り、次々に来る列車を行き先の駅（A・B・C）へ届ける配車のゲームです。
+
+- ジャンル: [タクティクス](Genre-Tactics) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-metro-weave)
+
+### [SAND RESCUE](Game-sand-rescue)
+
+<a href="Game-sand-rescue"><img src="media/sand-rescue.png" alt="SAND RESCUEのゲーム画面" width="320"></a>
+
+砂漠の畑で、少しずつたまる水槽の水を3本の水路（A・B・C）のどれかへ流し、作物を実らせる水やりのゲームです。
+
+- ジャンル: [タクティクス](Genre-Tactics) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-sand-rescue)

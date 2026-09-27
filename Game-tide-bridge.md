@@ -1,0 +1,135 @@
+# TIDE BRIDGE
+
+[Home](Home) › [パズル](Genre-Puzzle) › TIDE BRIDGE
+
+> 開発中の版の紹介です。CJRとパッケージは配布していません。
+
+潮の満ち引きで沈む橋板を、行や列ごとに上げ下げして、岸から門までの道をつなぐパズルです。全3面です。JR100devの`TIDE BRIDGE 1.6.1`（`games/tide_bridge/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。橋板の初期配置、行・列の反転、岸から門への探索、歩く道順、30回の変更上限は上流と同じです。
+
+| 項目 | 内容 |
+| --- | --- |
+| 状態 | 開発中（CJR未公開） |
+| 版 | `0.1.0-dev` |
+| ジャンル | [パズル](Genre-Puzzle) |
+| ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/tide-bridge/LICENSE)。組み込むSDKはBSD-3-Clause |
+| 想定する起動 | `tide-bridge.cjr`を`MLOAD`し、`A=USR($1000)` |
+
+## 開発者向け試用
+
+配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+
+## 画面
+
+<img src="media/tide-bridge-title.png" alt="TIDE BRIDGE: タイトル画面。水面、橋板、主人公、門" width="640">
+
+タイトル画面。水面、橋板、主人公、門
+
+<img src="media/tide-bridge.png" alt="TIDE BRIDGE: 3本の行を反転した後、5行目を選んだ場面" width="640">
+
+3本の行を反転した後、5行目を選んだ場面
+
+<img src="media/tide-bridge-clear.png" alt="TIDE BRIDGE: 道がつながり、主人公が門に着いた1面目のクリア" width="640">
+
+道がつながり、主人公が門に着いた1面目のクリア
+
+固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
+
+## 動画
+
+[1面目で4本の行・列を反転し、主人公が門まで歩くまで](media/tide-bridge-goal.webm)（WebM、音付き、5.5秒、等速）
+
+映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
+
+## 遊び方
+
+### 目的と勝敗
+
+- 6×6の水面に橋板が並びます。選んだ行または列の6マスを一度に反転させ、橋板を水面に、水面を橋板にします。
+- 左下の岸（主人公の位置）から右上の門まで、上下左右に橋板がつながると、主人公が門まで歩いてクリアです。
+- 1面30回まで変更できます。30回目でもつながらなければ失敗（`TRY AGAIN - RETURN TO RESTART`）です。
+- 3面をクリアすると`ALL STAGES CLEAR - THANK YOU`で終わります。
+
+### 操作
+
+| key | 動作 |
+| --- | --- |
+| `W` / `S` | 対象の行・列を選ぶ（6本で循環） |
+| `A` / `D` | 行と列を切り替える |
+| `RETURN` | 選んだ行・列を反転する |
+| `SPACE` | この面のやり直し確認。初期選択はNO、`A`/`D`で選び`RETURN`で確定 |
+| `ESC` / `CTRL+C` | ゲームを終えてBASICへ戻る |
+
+道がつながると、主人公が進行方向を向き、マスの中間を通って門まで歩き、到着後に2回跳ねます。演出が終わってから次のキーを押してください。
+
+### 最初の目標と序盤のコツ
+
+- 反転は同じ行・列を2回行うと元に戻ります。順番は結果に影響しません。
+- 岸のある下段と門のある上段を先に見て、縦の通り道になる列を決めます。
+- 各面は4回の変更で解けます。
+
+### 画面（色と記号）
+
+| もの | 色 | 形 |
+| --- | --- | --- |
+| 水面 | 青の地に水色 | 波 |
+| 橋板 | 青の地に黄 | 板 |
+| 選んだ行・列 | 紫の地（水面は水色、橋板は黄） | 両端に紫の`>` `<`（行）または`V` `^`（列） |
+| 門 | 青の地に緑 | 門 |
+| 主人公 | 青の地に白 | 上下左右の向き、両手を上げる姿、跳ねる姿 |
+| 変更回数 | 白。25回以上で赤 | `CHANGES nn /30` |
+| 到着 | 黄 | `ARRIVED!`、`HOORAY!` |
+
+### 音
+
+| 場面 | 音 |
+| --- | --- |
+| タイトル | ニ長調の3声の舟歌（音源F・D・Cを同時に使用、ループ） |
+| 反転・到着の喜び | 下がる3音（音源C） |
+| 歩く | 短い音（音源C） |
+| クリア | 3声のニ長調アルペジオ |
+| 失敗 | 3声の下がる音型 |
+
+### 起動
+
+1. CJRを通常の`MLOAD`で読み込みます。
+2. BASICから`A=USR($1000)`を実行します。
+3. 終了後はBASICへ戻り、画面・ユーザー文字・文字RAM・キー制御ポートは起動前の状態に戻り、3つの音源は止まります。
+
+標準のRAM構成で、ロード先は`$1000-$2FFF`、作業領域は`$3000-$4FFF`です。
+
+### 開発
+
+```sh
+JRASM=/absolute/path/to/jrasm make build
+RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
+```
+
+`tests/model.py`は上流`rules.py`を写したPythonモデルで、`tests/expectations.json`のRAM期待値を計算します。
+各面は、12本の行・列の反転の全4,096通りを調べた最少手順（`plan()`）で解いています。最少なので、最後の変更より前につながることはありません。
+リプレイのキー間隔は、モデルが数えた演出のフレーム数から決めています。
+
+### 検証の範囲
+
+| 区分 | 状態 |
+| --- | --- |
+| ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始、行・列の選択、途中までの変更、1面目のクリア（歩行と到着の演出）、30回の変更での失敗と再挑戦、全3面のクリア、やり直し確認、BASIC復帰を確認。タイトル曲と1面目のクリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 物理JR-200 | 未実施 |
+
+### ライセンス
+
+移植固有のソース、絵、曲は上流と同じMIT License（`LICENSE`）です。CJRに組み込むjr200-dev SDKは
+BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200-dev/blob/main/games/tide-bridge/THIRD_PARTY_NOTICES.md)に記載します。
+上流の由来は[`UPSTREAM.md`](https://github.com/zabaglione/jr200-dev/blob/main/games/tide-bridge/UPSTREAM.md)を参照してください。
+
+## 版と検証
+
+| 区分 | 状態 |
+| --- | --- |
+| ROMなし合成実行（固定エミュレータ） | 11 profileの期待値 |
+| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 物理JR-200 | 未実施 |
+
+## ソース
+
+[作品のソース](https://github.com/zabaglione/jr200-dev/tree/main/games/tide-bridge)・[品質と検証範囲](Quality-Review)・[ライセンス](Licenses)

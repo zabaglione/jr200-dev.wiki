@@ -14,3 +14,52 @@
 
 - ジャンル: [経営・運営](Genre-Management) / 版: `0.1.0` / 状態: 公開
 - [遊び方と画面](Game-hearth-zero) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=hearth-zero&launch=1)
+
+## 開発中（CJR未公開）
+
+> 公開作品ではありません。CJRとパッケージは配布していません。
+
+### [AUCTION HOUSE](Game-auction-house)
+
+<a href="Game-auction-house"><img src="media/auction-house.png" alt="AUCTION HOUSEのゲーム画面" width="320"></a>
+
+鑑定額と相手の入札を読み、6品の競りで持ち金40を増やすゲームです。
+
+- ジャンル: [経営・運営](Genre-Management) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-auction-house)
+
+### [CARGO BALANCE](Game-cargo-balance)
+
+<a href="Game-cargo-balance"><img src="media/cargo-balance.png" alt="CARGO BALANCEのゲーム画面" width="320"></a>
+
+12個の荷物を4つの船倉へ積み、船を傾けずに出航させるゲームです。
+
+- ジャンル: [経営・運営](Genre-Management) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-cargo-balance)
+
+### [ORCHARD DAYS](Game-orchard-days)
+
+<a href="Game-orchard-days"><img src="media/orchard-days.png" alt="ORCHARD DAYSのゲーム画面" width="320"></a>
+
+ベリーとリンゴを植え、水をやり、雨を待って収穫し、28日以内に目標の実り（QUOTA）を集めるゲームです。
+
+- ジャンル: [経営・運営](Genre-Management) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-orchard-days)
+
+### [POTION PATH](Game-potion-path)
+
+<a href="Game-potion-path"><img src="media/potion-path.png" alt="POTION PATHのゲーム画面" width="320"></a>
+
+4種類の材料を注いで薬を盤面上で動かし、毒のマスを避けて注文の位置へ届ける錬金術のパズルです。
+
+- ジャンル: [経営・運営](Genre-Management) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-potion-path)
+
+### [TIDAL NETS](Game-tidal-nets)
+
+<a href="Game-tidal-nets"><img src="media/tidal-nets.png" alt="TIDAL NETSのゲーム画面" width="320"></a>
+
+潮の流れを読んで網を投げ、9回の投網と12本のロープで漁獲の目標（QUOTA）を目指す漁のゲームです。
+
+- ジャンル: [経営・運営](Genre-Management) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-tidal-nets)

@@ -84,6 +84,415 @@ A／Dを押し続けてパドルを動かし、ボールで12面のブロック�
 - ジャンル: [アクション](Genre-Action) / 版: `0.1.3` / 状態: 公開
 - [遊び方と画面](Game-side-catch) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=side-catch&launch=1)
 
+## 開発中（CJR未公開）
+
+> 公開作品ではありません。CJRとパッケージは配布していません。
+
+### [ABYSS SIGNAL](Game-abyss-signal)
+
+<a href="Game-abyss-signal"><img src="media/abyss-signal.png" alt="ABYSS SIGNALのゲーム画面" width="320"></a>
+
+32×32マスの暗い海で小さな潜水艇を操り、5つの観測地点を記録して基地へ帰還する海底探索ゲームです。
+
+- ジャンル: [探索](Genre-Exploration) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-abyss-signal)
+
+### [AUCTION HOUSE](Game-auction-house)
+
+<a href="Game-auction-house"><img src="media/auction-house.png" alt="AUCTION HOUSEのゲーム画面" width="320"></a>
+
+鑑定額と相手の入札を読み、6品の競りで持ち金40を増やすゲームです。
+
+- ジャンル: [経営・運営](Genre-Management) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-auction-house)
+
+### [CARGO BALANCE](Game-cargo-balance)
+
+<a href="Game-cargo-balance"><img src="media/cargo-balance.png" alt="CARGO BALANCEのゲーム画面" width="320"></a>
+
+12個の荷物を4つの船倉へ積み、船を傾けずに出航させるゲームです。
+
+- ジャンル: [経営・運営](Genre-Management) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-cargo-balance)
+
+### [CHAIN SUIT](Game-chain-suit)
+
+<a href="Game-chain-suit"><img src="media/chain-suit.png" alt="CHAIN SUITのゲーム画面" width="320"></a>
+
+5枚の手札から最大2枚を引き直して役を作り、3回の手札で合計25点を目指すカードゲームです。
+
+- ジャンル: [テーブル](Genre-Tabletop) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-chain-suit)
+
+### [CHRONO BREACH](Game-chrono-breach)
+
+<a href="Game-chrono-breach"><img src="media/chrono-breach.png" alt="CHRONO BREACHのゲーム画面" width="320"></a>
+
+動いたときだけ時間が進む、20区画の戦術パズルです。
+
+- ジャンル: [タクティクス](Genre-Tactics) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-chrono-breach)
+
+### [COMPASS ROSE](Game-compass-rose)
+
+<a href="Game-compass-rose"><img src="media/compass-rose.png" alt="COMPASS ROSEのゲーム画面" width="320"></a>
+
+最後に測った方角と距離帯を手がかりに、埋まった遺物を掘り当てるゲームです。
+
+- ジャンル: [探索](Genre-Exploration) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-compass-rose)
+
+### [DICE RELIC](Game-dice-relic)
+
+<a href="Game-dice-relic"><img src="media/dice-relic.png" alt="DICE RELICのゲーム画面" width="320"></a>
+
+3個のダイスを振り、出目を攻撃・防御・回復へ割り当てて、8体の守護者と最後の王を倒すゲームです。
+
+- ジャンル: [テーブル](Genre-Tabletop) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-dice-relic)
+
+### [ECHO PARRY](Game-echo-parry)
+
+<a href="Game-echo-parry"><img src="media/echo-parry.png" alt="ECHO PARRYのゲーム画面" width="320"></a>
+
+騎士の攻撃に合わせて上段・下段の構えを取り、攻撃の瞬間に受け流して反撃する決闘のアクションゲームです。
+
+- ジャンル: [アクション](Genre-Action) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-echo-parry)
+
+### [FIVE FORGE](Game-five-forge)
+
+<a href="Game-five-forge"><img src="media/five-forge.png" alt="FIVE FORGEのゲーム画面" width="320"></a>
+
+8×8の盤で、縦・横・斜めのどれかに自分の石を5つ並べる五目並べです。
+
+- ジャンル: [テーブル](Genre-Tabletop) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-five-forge)
+
+### [FROST STEPS](Game-frost-steps)
+
+<a href="Game-frost-steps"><img src="media/frost-steps.png" alt="FROST STEPSのゲーム画面" width="320"></a>
+
+氷の部屋を壁まで滑り、ダイヤ形のクリスタルをすべて集めるパズルです。
+
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-frost-steps)
+
+### [FUSE BOX](Game-fuse-box)
+
+<a href="Game-fuse-box"><img src="media/fuse-box.png" alt="FUSE BOXのゲーム画面" width="320"></a>
+
+5×5のスイッチ盤で、行と列ごとに指定された個数だけヒューズを入れるパズルです。
+
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-fuse-box)
+
+### [GATE RUNNER](Game-gate-runner)
+
+<a href="Game-gate-runner"><img src="media/gate-runner.png" alt="GATE RUNNERのゲーム画面" width="320"></a>
+
+奥から迫る門（壁・穴・低い梁）を左右の移動とジャンプでかわし、結晶を拾いながら走り抜けるアクションゲームです。
+
+- ジャンル: [アクション](Genre-Action) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-gate-runner)
+
+### [GLYPH SHIFT](Game-glyph-shift)
+
+<a href="Game-glyph-shift"><img src="media/glyph-shift.png" alt="GLYPH SHIFTのゲーム画面" width="320"></a>
+
+「箱が壁」と「敵が壁」の規則を書き換えながら通り道を作り、菱形の門へたどり着くパズルです。
+
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-glyph-shift)
+
+### [GRAVITY WELL](Game-gravity-well)
+
+<a href="Game-gravity-well"><img src="media/gravity-well.png" alt="GRAVITY WELLのゲーム画面" width="320"></a>
+
+部屋を傾けて2つの球を同時に転がし、2つの受け口（菱形）の両方に球を入れるパズルです。
+
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-gravity-well)
+
+### [IRON SCRIPT](Game-iron-script)
+
+<a href="Game-iron-script"><img src="media/iron-script.png" alt="IRON SCRIPTのゲーム画面" width="320"></a>
+
+8種類の命令を並べてロボットのプログラムを組み、扉・見張り・レーザーを越えて端末（ひし形）まで動かすパズルです。
+
+- ジャンル: [タクティクス](Genre-Tactics) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-iron-script)
+
+### [LOOP TEN](Game-loop-ten)
+
+<a href="Game-loop-ten"><img src="media/loop-ten.png" alt="LOOP TENのゲーム画面" width="320"></a>
+
+10秒ごとに最初の部屋の出発点へ戻される時間ループから、12の部屋の封印をすべて点灯させて脱出する探索パズルです。
+
+- ジャンル: [探索](Genre-Exploration) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-loop-ten)
+
+### [LUNAR TOUCHDOWN](Game-lunar-touchdown)
+
+<a href="Game-lunar-touchdown"><img src="media/lunar-touchdown.png" alt="LUNAR TOUCHDOWNのゲーム画面" width="320"></a>
+
+噴射と左右の操作で着陸船を降ろし、速さ2以下で着陸台に降り立つアクションゲームです。
+
+- ジャンル: [アクション](Genre-Action) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-lunar-touchdown)
+
+### [MAGNET VAULT](Game-magnet-vault)
+
+<a href="Game-magnet-vault"><img src="media/magnet-vault.png" alt="MAGNET VAULTのゲーム画面" width="320"></a>
+
+磁石で箱を引き寄せ、2つの受け口（菱形）の両方に箱を入れるパズルです。
+
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-magnet-vault)
+
+### [MEMORY MOSAIC](Game-memory-mosaic)
+
+<a href="Game-memory-mosaic"><img src="media/memory-mosaic.png" alt="MEMORY MOSAICのゲーム画面" width="320"></a>
+
+16枚の札を2枚ずつめくり、同じ絵柄の組を8組すべてそろえる神経衰弱です。
+
+- ジャンル: [テーブル](Genre-Tabletop) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-memory-mosaic)
+
+### [METRO WEAVE](Game-metro-weave)
+
+<a href="Game-metro-weave"><img src="media/metro-weave.png" alt="METRO WEAVEのゲーム画面" width="320"></a>
+
+2つの分岐器と停止信号を操り、次々に来る列車を行き先の駅（A・B・C）へ届ける配車のゲームです。
+
+- ジャンル: [タクティクス](Genre-Tactics) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-metro-weave)
+
+### [MIRROR RELIC](Game-mirror-relic)
+
+<a href="Game-mirror-relic"><img src="media/mirror-relic.png" alt="MIRROR RELICのゲーム画面" width="320"></a>
+
+縦横の壁で4つに区切られた広間を歩き、鏡の回転で位置を移しながら、3つの遺物を合った位相（A〜D）で拾って出口へ向かう探索パズルです。
+
+- ジャンル: [探索](Genre-Exploration) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-mirror-relic)
+
+### [NIGHT SWARM](Game-night-swarm)
+
+<a href="Game-night-swarm"><img src="media/night-swarm.png" alt="NIGHT SWARMのゲーム画面" width="320"></a>
+
+8方向に動く船で、四方の入口から迫る群れを自動射撃と範囲パルスで倒し続けるアクションゲームです。
+
+- ジャンル: [アクション](Genre-Action) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-night-swarm)
+
+### [NUMBER VAULT](Game-number-vault)
+
+<a href="Game-number-vault"><img src="media/number-vault.png" alt="NUMBER VAULTのゲーム画面" width="320"></a>
+
+4つのダイヤル（数字1〜4）の暗証番号を、EXACTとNEARの手がかりから10回以内に当てて金庫を開けるパズルです。
+
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-number-vault)
+
+### [ORBIT DODGE](Game-orbit-dodge)
+
+<a href="Game-orbit-dodge"><img src="media/orbit-dodge.png" alt="ORBIT DODGEのゲーム画面" width="320"></a>
+
+惑星を回る2本の軌道の上で船を動かし、光線の標的を避けながら宝石を集めるアクションゲームです。
+
+- ジャンル: [アクション](Genre-Action) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-orbit-dodge)
+
+### [ORBIT DRAFT](Game-orbit-draft)
+
+<a href="Game-orbit-draft"><img src="media/orbit-draft.png" alt="ORBIT DRAFTのゲーム画面" width="320"></a>
+
+2枚の候補から札を選んで4×4の盤に落とし、行・列を回して同じ札を3つ並べ、連鎖で得点を重ねて目標点を超えていく、終わりのないパズルです。
+
+- ジャンル: [テーブル](Genre-Tabletop) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-orbit-draft)
+
+### [ORCHARD DAYS](Game-orchard-days)
+
+<a href="Game-orchard-days"><img src="media/orchard-days.png" alt="ORCHARD DAYSのゲーム画面" width="320"></a>
+
+ベリーとリンゴを植え、水をやり、雨を待って収穫し、28日以内に目標の実り（QUOTA）を集めるゲームです。
+
+- ジャンル: [経営・運営](Genre-Management) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-orchard-days)
+
+### [PEG GARDEN](Game-peg-garden)
+
+<a href="Game-peg-garden"><img src="media/peg-garden.png" alt="PEG GARDENのゲーム画面" width="320"></a>
+
+十字形の庭に並んだ石（ペグ）を、隣の石を飛び越して取り除き、5個以下に減らすパズルです。
+
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-peg-garden)
+
+### [PENDULUM PORT](Game-pendulum-port)
+
+<a href="Game-pendulum-port"><img src="media/pendulum-port.png" alt="PENDULUM PORTのゲーム画面" width="320"></a>
+
+振り子のロープにつかまって揺れ、手を離して港の足場へ飛び移るアクションゲームです。
+
+- ジャンル: [アクション](Genre-Action) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-pendulum-port)
+
+### [PHASE PAIRS](Game-phase-pairs)
+
+<a href="Game-phase-pairs"><img src="media/phase-pairs.png" alt="PHASE PAIRSのゲーム画面" width="320"></a>
+
+4×4の盤で、上下左右に隣り合い合計が10になる2つの数を組にして消していくパズルです。
+
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-phase-pairs)
+
+### [POTION PATH](Game-potion-path)
+
+<a href="Game-potion-path"><img src="media/potion-path.png" alt="POTION PATHのゲーム画面" width="320"></a>
+
+4種類の材料を注いで薬を盤面上で動かし、毒のマスを避けて注文の位置へ届ける錬金術のパズルです。
+
+- ジャンル: [経営・運営](Genre-Management) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-potion-path)
+
+### [PRISM TRACE](Game-prism-trace)
+
+<a href="Game-prism-trace"><img src="media/prism-trace.png" alt="PRISM TRACEのゲーム画面" width="320"></a>
+
+7×7の盤にある6枚の鏡の向きを変え、左から入る光を右上の受光器へ届けるパズルです。
+
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-prism-trace)
+
+### [QUIET ROUTE](Game-quiet-route)
+
+<a href="Game-quiet-route"><img src="media/quiet-route.png" alt="QUIET ROUTEのゲーム画面" width="320"></a>
+
+JR100devの同名ステルスゲームをJR-200用に再実装した第2弾の候補作品です。
+
+- ジャンル: [探索](Genre-Exploration) / 版: `0.1.0` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-quiet-route)
+
+### [RIBBON SNAKE](Game-ribbon-snake)
+
+<a href="Game-ribbon-snake"><img src="media/ribbon-snake.png" alt="RIBBON SNAKEのゲーム画面" width="320"></a>
+
+餌を食べて伸びるリボン（蛇）を操り、6つの庭で目標の数だけ餌を食べるアクションゲームです。
+
+- ジャンル: [アクション](Genre-Action) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-ribbon-snake)
+
+### [RUIN LEXICON](Game-ruin-lexicon)
+
+<a href="Game-ruin-lexicon"><img src="media/ruin-lexicon.png" alt="RUIN LEXICONのゲーム画面" width="320"></a>
+
+遺跡の碑文に刻まれた3つの和と1つの大小関係から、4つの文字（A〜D）に1〜4の数字を1つずつ割り当てる謎解きです。
+
+- ジャンル: [探索](Genre-Exploration) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-ruin-lexicon)
+
+### [SAND RESCUE](Game-sand-rescue)
+
+<a href="Game-sand-rescue"><img src="media/sand-rescue.png" alt="SAND RESCUEのゲーム画面" width="320"></a>
+
+砂漠の畑で、少しずつたまる水槽の水を3本の水路（A・B・C）のどれかへ流し、作物を実らせる水やりのゲームです。
+
+- ジャンル: [タクティクス](Genre-Tactics) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-sand-rescue)
+
+### [SEED MERGE](Game-seed-merge)
+
+<a href="Game-seed-merge"><img src="media/seed-merge.png" alt="SEED MERGEのゲーム画面" width="320"></a>
+
+JR100devの同名パズルをJR-200用に再実装した第2弾の候補作品です。
+
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-seed-merge)
+
+### [SHADOW ARCHIVE](Game-shadow-archive)
+
+<a href="Game-shadow-archive"><img src="media/shadow-archive.png" alt="SHADOW ARCHIVEのゲーム画面" width="320"></a>
+
+6人の容疑者から、帽子・眼鏡・ネクタイの調書を読んで犯人を1人だけ見つける推理ゲームです。
+
+- ジャンル: [探索](Genre-Exploration) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-shadow-archive)
+
+### [SIGIL DECK](Game-sigil-deck)
+
+<a href="Game-sigil-deck"><img src="media/sigil-deck.png" alt="SIGIL DECKのゲーム画面" width="320"></a>
+
+手札4枚、エナジー3から始まる10戦のカードバトルです。
+
+- ジャンル: [テーブル](Genre-Tabletop) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-sigil-deck)
+
+### [STAR LANCE](Game-star-lance)
+
+<a href="Game-star-lance"><img src="media/star-lance.png" alt="STAR LANCEのゲーム画面" width="320"></a>
+
+左右に行進しながら迫る18隻の艦隊を、軽い弾と重い弾で撃ち落とすシューティングゲームです。
+
+- ジャンル: [アクション](Genre-Action) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-star-lance)
+
+### [STONE BALANCE](Game-stone-balance)
+
+<a href="Game-stone-balance"><img src="media/stone-balance.png" alt="STONE BALANCEのゲーム画面" width="320"></a>
+
+3つの山から、交互に1〜3個の石を取るライバルとの対戦ゲームです。
+
+- ジャンル: [テーブル](Genre-Tabletop) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-stone-balance)
+
+### [TIDAL NETS](Game-tidal-nets)
+
+<a href="Game-tidal-nets"><img src="media/tidal-nets.png" alt="TIDAL NETSのゲーム画面" width="320"></a>
+
+潮の流れを読んで網を投げ、9回の投網と12本のロープで漁獲の目標（QUOTA）を目指す漁のゲームです。
+
+- ジャンル: [経営・運営](Genre-Management) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-tidal-nets)
+
+### [TIDE BRIDGE](Game-tide-bridge)
+
+<a href="Game-tide-bridge"><img src="media/tide-bridge.png" alt="TIDE BRIDGEのゲーム画面" width="320"></a>
+
+潮の満ち引きで沈む橋板を、行や列ごとに上げ下げして、岸から門までの道をつなぐパズルです。
+
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-tide-bridge)
+
+### [TRACE BLADE](Game-trace-blade)
+
+<a href="Game-trace-blade"><img src="media/trace-blade.png" alt="TRACE BLADEのゲーム画面" width="320"></a>
+
+30の部屋を、一筆の刀筋で突破するパズルです。
+
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-trace-blade)
+
+### [TWENTY ONE](Game-twenty-one)
+
+<a href="Game-twenty-one"><img src="media/twenty-one.png" alt="TWENTY ONEのゲーム画面" width="320"></a>
+
+ディーラーを相手に、7回の勝負を終えたときに持ち金12以上を目指すブラックジャックです。
+
+- ジャンル: [テーブル](Genre-Tabletop) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-twenty-one)
+
+### [WORD FOUNDRY](Game-word-foundry)
+
+<a href="Game-word-foundry"><img src="media/word-foundry.png" alt="WORD FOUNDRYのゲーム画面" width="320"></a>
+
+3文字の英単語を1文字ずつ変えて、中継点（VIA）を通ってから目標（TARGET）へたどり着く単語はしごのパズルです。
+
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
+- [遊び方と画面](Game-word-foundry)
+
 ## もっと知る
 
 - [全作品の一覧](All-Games)
