@@ -90,6 +90,8 @@ A／Dを押し続けてパドルを動かし、ボールで12面のブロック�
 - [映像と音](Presentation)
 - [品質と検証範囲](Quality-Review)
 - [ライセンスと配布境界](Licenses)
+- [JR-200の色と3和音](JR-200-Features)
+- [JR100devからの移植計画](Porting-Plan)
 - [ゲーム一覧（旧ページ）](Games)
 
 ## 開発者向け

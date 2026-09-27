@@ -12,4 +12,6 @@
 - [映像と音](Presentation)
 - [品質と検証範囲](Quality-Review)
 - [ライセンス](Licenses)
+- [JR-200の色と3和音](JR-200-Features)
+- [移植計画](Porting-Plan)
 - [開発者向け](https://github.com/zabaglione/jr200-dev/blob/main/docs/DEVELOPMENT.md)
