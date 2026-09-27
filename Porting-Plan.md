@@ -7,8 +7,8 @@ JR100devの51作品を、JR-200の色と3和音を使って移植しています
 | 状態 | 作品数 |
 | --- | ---: |
 | 公開 | 6 |
-| 開発中（未公開） | 39 |
-| 予定 | 6 |
+| 開発中（未公開） | 45 |
+| 予定 | 0 |
 
 開発中の作品は、所有ROM/FONTでの通常`MLOAD`/`USR`の確認と、公開の承認を経てから公開します。
 
@@ -28,7 +28,7 @@ JR100devの51作品を、JR-200の色と3和音を使って移植しています
 | PRISM TRACE | [開発中（ソース）](https://github.com/zabaglione/jr200-dev/tree/main/games/prism-trace) | 鏡の向きを変えて光を受光器へ導く |
 | SEED MERGE | [開発中（ソース）](https://github.com/zabaglione/jr200-dev/tree/main/games/seed-merge) | 同じ芽を合成して大樹を育てる |
 | TIDE BRIDGE | [開発中（ソース）](https://github.com/zabaglione/jr200-dev/tree/main/games/tide-bridge) | 潮位の連動する橋を切り替えて渡る |
-| TRACE BLADE | 予定（[JR-100手書きASM](https://github.com/zabaglione/jr200-dev/issues/62)） | 一筆の経路を計画して連続撃破する |
+| TRACE BLADE | [開発中（ソース）](https://github.com/zabaglione/jr200-dev/tree/main/games/trace-blade) | 一筆の経路を計画して連続撃破する |
 | WORD FOUNDRY | [開発中（ソース）](https://github.com/zabaglione/jr200-dev/tree/main/games/word-foundry) | 中継単語を経由して辿る16の単語迷路 |
 
 ## テーブル
@@ -37,11 +37,11 @@ JR100devの51作品を、JR-200の色と3和音を使って移植しています
 | --- | --- | --- |
 | CHAIN SUIT | [開発中（ソース）](https://github.com/zabaglione/jr200-dev/tree/main/games/chain-suit) | 手札交換と役の選択で得点ノルマに挑む |
 | CORNER CROWN | [公開](Game-corner-crown) | 挟み取りと角の支配を競う盤面対戦 |
-| DICE RELIC | 予定（[JR-100手書きASM](https://github.com/zabaglione/jr200-dev/issues/62)） | 出目を使い、ダイスの面そのものを鍛える |
+| DICE RELIC | [開発中（ソース）](https://github.com/zabaglione/jr200-dev/tree/main/games/dice-relic) | 出目を使い、ダイスの面そのものを鍛える |
 | FIVE FORGE | [開発中（ソース）](https://github.com/zabaglione/jr200-dev/tree/main/games/five-forge) | 妨害と四連の脅威を読む五目対戦 |
 | MEMORY MOSAIC | [開発中（ソース）](https://github.com/zabaglione/jr200-dev/tree/main/games/memory-mosaic) | 札の厚みと5段階の反転で遊ぶ10面の神経衰弱 |
 | ORBIT DRAFT | [開発中（ソース）](https://github.com/zabaglione/jr200-dev/tree/main/games/orbit-draft) | 4×4・5種類の天体を、候補2枚と次の3枚を読んで揃える。回転と落下連鎖で得点を伸ばすエンドレスパズル |
-| SIGIL DECK | 予定（[JR-100手書きASM](https://github.com/zabaglione/jr200-dev/issues/62)） | カードを組み合わせて虚空の王を封じる |
+| SIGIL DECK | [開発中（ソース）](https://github.com/zabaglione/jr200-dev/tree/main/games/sigil-deck) | カードを組み合わせて虚空の王を封じる |
 | STONE BALANCE | [開発中（ソース）](https://github.com/zabaglione/jr200-dev/tree/main/games/stone-balance) | 最後の石が勝ちから負けへ変わる10局の取り合い |
 | TWENTY ONE | [開発中（ソース）](https://github.com/zabaglione/jr200-dev/tree/main/games/twenty-one) | 52枚の山札とダブルを使い7勝負の収支を競う |
 
@@ -49,7 +49,7 @@ JR100devの51作品を、JR-200の色と3和音を使って移植しています
 
 | 作品 | JR-200での状態 | 内容 |
 | --- | --- | --- |
-| CHRONO BREACH | 予定（[JR-100手書きASM](https://github.com/zabaglione/jr200-dev/issues/62)） | 弾道を読んで突破する20面の時間停止戦術 |
+| CHRONO BREACH | [開発中（ソース）](https://github.com/zabaglione/jr200-dev/tree/main/games/chrono-breach) | 弾道を読んで突破する20面の時間停止戦術 |
 | CIRCUIT WORKS | [公開](Game-circuit-works) | 配線を流れる0/1を見ながら組む22の論理回路 |
 | IRON SCRIPT | [開発中（ソース）](https://github.com/zabaglione/jr200-dev/tree/main/games/iron-script) | 射撃・スイッチ・繰り返しの命令で24の工場を攻略 |
 | METRO WEAVE | [開発中（ソース）](https://github.com/zabaglione/jr200-dev/tree/main/games/metro-weave) | 分岐と信号で複数列車をさばき、混雑を読んで急行を増発する |
@@ -73,9 +73,9 @@ JR100devの51作品を、JR-200の色と3和音を使って移植しています
 
 | 作品 | JR-200での状態 | 内容 |
 | --- | --- | --- |
-| ABYSS SIGNAL | 予定（[JR-100手書きASM](https://github.com/zabaglione/jr200-dev/issues/62)） | ソナーと酸素計を頼りに海底遺構を観測 |
+| ABYSS SIGNAL | [開発中（ソース）](https://github.com/zabaglione/jr200-dev/tree/main/games/abyss-signal) | ソナーと酸素計を頼りに海底遺構を観測 |
 | COMPASS ROSE | [開発中（ソース）](https://github.com/zabaglione/jr200-dev/tree/main/games/compass-rose) | 測定する場所を選び、方角と距離帯から探し当てる |
-| LOOP TEN | 予定（[JR-100手書きASM](https://github.com/zabaglione/jr200-dev/issues/62)） | 10秒の巻き戻しを越えて12の封印を解く |
+| LOOP TEN | [開発中（ソース）](https://github.com/zabaglione/jr200-dev/tree/main/games/loop-ten) | 10秒の巻き戻しを越えて12の封印を解く |
 | MIRROR RELIC | [開発中（ソース）](https://github.com/zabaglione/jr200-dev/tree/main/games/mirror-relic) | 左右の鏡回転と位相を合わせる6つの遺跡 |
 | QUIET ROUTE | [開発中（ソース）](https://github.com/zabaglione/jr200-dev/tree/main/games/quiet-route) | 静音歩行の電池を配分し、危険な寄り道で情報を取る |
 | RELIC DIVE | [公開](Game-relic-dive) | 64×32マスの迷宮で食料・装備・魔法を使い、最深部の遺物を探す |
