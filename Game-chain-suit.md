@@ -23,7 +23,35 @@
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=chain-suit&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 画面
+## 最新の画面・動画
+
+[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
+
+<img src="media/chain-suit-main-f16a800-title.png" alt="CHAIN SUIT — タイトル画面。4つのスート" width="640">
+
+タイトル画面。4つのスート
+
+<img src="media/chain-suit-main-f16a800-help.png" alt="CHAIN SUIT — タイトルから開く操作図解" width="640">
+
+タイトルから開く操作図解
+
+<img src="media/chain-suit-main-f16a800-play.png" alt="CHAIN SUIT — 1枚目と3枚目を引き直してスリーカードになった手札" width="640">
+
+1枚目と3枚目を引き直してスリーカードになった手札
+
+<img src="media/chain-suit-main-f16a800-clear.png" alt="CHAIN SUIT — 3回目の手札を採点して25点を超えたクリア" width="640">
+
+3回目の手札を採点して25点を超えたクリア
+
+<img src="media/chain-suit-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
+
+[3回の手札で引き直して48点を取るまで](media/chain-suit-main-f16a800-video.webm)（ダウンロード、音付きWebM、23.8秒、等速）
+
+撮影方法はローカル実ROMで通常カセット起動です。
+
+## 配布版の画面・動画
+
+### 画面
 
 <img src="media/chain-suit-title.png" alt="CHAIN SUIT: タイトル画面。4つのスート" width="640">
 
@@ -39,7 +67,7 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-## 動画
+### 動画
 
 [3回の手札で引き直して48点を取るまで](media/chain-suit-goal.webm)（WebM、音付き、23.8秒、等速）
 

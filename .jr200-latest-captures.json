@@ -1,0 +1,2637 @@
+{
+  "source_commit": "f16a8008d1a7ff841906d4cf917b7149bec44c08",
+  "games": {
+    "abyss-signal": {
+      "scenes": [
+        {
+          "caption": "タイトル画面",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "synthetic-injection",
+          "sha256": "d04684707905ca0368e2cf24a5af9a58a10810869461cfd04279afd14c871712",
+          "path": "media/abyss-signal-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "synthetic-injection",
+          "sha256": "3f48301d820bdebe67fa0266703220c87996e086e2d75679fc2af8f2e67b0e3f",
+          "path": "media/abyss-signal-main-f16a800-help.png"
+        },
+        {
+          "caption": "ソナーの走査線が視界を横切る場面",
+          "role": "play",
+          "profile": "synthetic-sonar",
+          "mode": "synthetic-injection",
+          "sha256": "a2689b74f78d237612c2c4cf7f6c9f93d0fd557015e9721cb145605a7a3bb2d8",
+          "path": "media/abyss-signal-main-f16a800-play.png"
+        },
+        {
+          "caption": "最初の遺構LOST RELAYの観測画面",
+          "role": "play",
+          "profile": "synthetic-first-site",
+          "mode": "synthetic-injection",
+          "sha256": "5c9f7dd9c50407466d12d3e82acd4c87a4d83f88cb73f2cd4f21f8d65128fc21",
+          "path": "media/abyss-signal-main-f16a800-photo.png"
+        },
+        {
+          "caption": "5地点を記録して基地へ帰還する",
+          "role": "goal",
+          "profile": "synthetic-survey",
+          "mode": "synthetic-injection",
+          "sha256": "aefb3f9e57beeb3f66051feb361e082feaf7da3fd4e144cb351f08540f75f6ae",
+          "path": "media/abyss-signal-main-f16a800-goal.png"
+        }
+      ],
+      "video": {
+        "caption": "5地点を記録して基地へ帰還する（117行動、2倍速）",
+        "profile": "synthetic-survey",
+        "mode": "synthetic-injection",
+        "seconds": 34.5,
+        "speed": 2.0,
+        "sha256": "3440aeaf0a669087515973b5d022d79cf053abf90db59b54dd0024afc2e4eb4b",
+        "path": "media/abyss-signal-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/abyss-signal-main-f16a800-video.gif",
+          "sha256": "562d8768c6ff8277f0d745634b075073780916c6618b5409c260a7813a4b93c9"
+        }
+      },
+      "artifact_sha256": "922d1113b42a7de85c67bf5f40732d258a6c5b10957b8dfb9557161c26756f56"
+    },
+    "auction-house": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。木槌、壺、コイン",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "synthetic-injection",
+          "sha256": "65cd9b42d9719ef2e57d4219809ffe34e0d89a702ed8c83c41d90d56b82fa048",
+          "path": "media/auction-house-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "synthetic-injection",
+          "sha256": "3b158471125587e2f0a2fc3a5d657795e34452e1a6405ba9bbe0b6b3ed59d4dc",
+          "path": "media/auction-house-main-f16a800-help.png"
+        },
+        {
+          "caption": "鑑定で価値を確かめてから入札し、相手が+2で応じた場面",
+          "role": "play",
+          "profile": "synthetic-inspect",
+          "mode": "synthetic-injection",
+          "sha256": "e1f5786f3ae2a33e8c7c8e00f54bb201b070049300d806d5e1e9f45d8dd14ef7",
+          "path": "media/auction-house-main-f16a800-play.png"
+        },
+        {
+          "caption": "6品を終えて持ち金が目標に届いた1市場目のクリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "synthetic-injection",
+          "sha256": "bff8e329605dc647500a098890c7b49b2758df6bdf6c0113eb7388930c195ac0",
+          "path": "media/auction-house-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1市場目の6品を競り、目標に届くまで",
+        "profile": "synthetic-first-clear",
+        "mode": "synthetic-injection",
+        "seconds": 18.3,
+        "speed": 1.0,
+        "sha256": "a55f066d298aeeda9b3ab1ef886c16a20ffd1cd7361d72094b722fccf80c6979",
+        "path": "media/auction-house-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/auction-house-main-f16a800-video.gif",
+          "sha256": "f76e7c7e5d23c975eb81e6312ff023f2d68b9fdc9f783d1ca347fe7b05aeafb2"
+        }
+      },
+      "artifact_sha256": "359f97edbffef382a1924d93044275c971755e4b8dafbd6a44025bad6ac9a03f"
+    },
+    "brick-pulse": {
+      "scenes": [
+        {
+          "caption": "所有ROM/FONTの通常MLOAD/USR後のタイトル画面（無加工）",
+          "role": "title",
+          "profile": "local-rom-title",
+          "mode": "rom-cassette",
+          "sha256": "577fae31c5bf73579fd4b40bb18f3d081d790face8a7241afa217c9edc2f2b03",
+          "path": "media/brick-pulse-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "synthetic-injection",
+          "sha256": "04136559bc5b6e24220e37cd404ff7fd75fd07039395b0ad342ca0dadf020d6e",
+          "path": "media/brick-pulse-main-f16a800-help.png"
+        },
+        {
+          "caption": "所有ROM/FONTで第1面を実行し、A/Dの保持と離上を試した場面（無加工）",
+          "role": "play",
+          "profile": "local-rom-hold-left-release",
+          "mode": "rom-cassette",
+          "sha256": "bdae6c88ff11f4fd3e6d933f15b73164de5115f23746733354e6e79e8b821d7c",
+          "path": "media/brick-pulse-main-f16a800-play.png"
+        },
+        {
+          "caption": "所有ROM/FONTの自動デモで第1面をクリアした場面（無加工）",
+          "role": "goal",
+          "profile": "local-rom-demo-clear",
+          "mode": "rom-cassette",
+          "sha256": "ffecf2da937f74a508433ac61e6aa18d1cba8bf165eda2d78d5a25a0d9c59b35",
+          "path": "media/brick-pulse-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "所有ROM/FONTで通常MLOAD/USR後、Pで第1面を自動デモクリアするまで（等速、実ゲームPCM、無加工）",
+        "profile": "local-rom-demo-clear",
+        "mode": "rom-cassette",
+        "seconds": 45.4,
+        "speed": 1.0,
+        "sha256": "f847cbe9f5d1e56273fa060a7cb53e1f67f87dbd5eb68b6dfb87e879b1dfbd54",
+        "path": "media/brick-pulse-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/brick-pulse-main-f16a800-video.gif",
+          "sha256": "0fb197a523f4a6fce41372c430da3c329c73578d624d9abfc91d5e05101a2ff8"
+        }
+      },
+      "artifact_sha256": "dc2c82b7bbfa62745dc4848f11412e7144631b11eba8a4a3911e3f64e3ca466a"
+    },
+    "cargo-balance": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。重さ別の色の木箱とクレーン",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "b30205c27c2aab3eefbab2ac8630b9dbb01956f2d850ddb0a0292368edfe107f",
+          "path": "media/cargo-balance-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "d01a28002f60fb58c69e20a2b84cd743e9bdfc6c1de651aaf762cc7df284a713",
+          "path": "media/cargo-balance-main-f16a800-help.png"
+        },
+        {
+          "caption": "最初の4個を外側の船倉へ積んだ後",
+          "role": "play",
+          "profile": "synthetic-first-load",
+          "mode": "rom-cassette",
+          "sha256": "ce91b743a030eb5b27bff326005e3debae61fd2f86c338636b71dba168eedc7f",
+          "path": "media/cargo-balance-main-f16a800-play.png"
+        },
+        {
+          "caption": "12個を積み終えて1航海目のクリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "515b870b3eba2952f45dad8fffb3bb3a4e90c4d039be4c75a416a0e865cdc91a",
+          "path": "media/cargo-balance-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1航海目の12個を積み終えて出航するまで",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 15.0,
+        "speed": 1.0,
+        "sha256": "787d38ffadeee29eca6f51f1dce57150b4dc48c2ab1d9ad164dfaa018b81085c",
+        "path": "media/cargo-balance-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/cargo-balance-main-f16a800-video.gif",
+          "sha256": "ce6c7fe1d1adc01c76141ad0e75d5f70512a622eda3a97a50743a7208c2e98f0"
+        }
+      },
+      "artifact_sha256": "e9e2a2af1cc67c9309666701ab17d7028a00d3014b2fa6f79c54199bf6f41806"
+    },
+    "chain-suit": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。4つのスート",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "f20cf2d34178ec1018282d8feb4d6e7dc12b3a4e55f3a7af24a39fced1e2aaf9",
+          "path": "media/chain-suit-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "e10ad0150b7e482e59ff5f7b2a91cb319ddb8f8711e57e79474475309461a7c2",
+          "path": "media/chain-suit-main-f16a800-help.png"
+        },
+        {
+          "caption": "1枚目と3枚目を引き直してスリーカードになった手札",
+          "role": "play",
+          "profile": "synthetic-redraw",
+          "mode": "rom-cassette",
+          "sha256": "617b118b067a31ac4154def64b399f9dc65595104c94274822100b14c846147a",
+          "path": "media/chain-suit-main-f16a800-play.png"
+        },
+        {
+          "caption": "3回目の手札を採点して25点を超えたクリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "bea376e186ce77cbec4a5d0d782f95baa009381e30c7e3ff809f866c10e7dbdc",
+          "path": "media/chain-suit-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "3回の手札で引き直して48点を取るまで",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 23.8,
+        "speed": 1.0,
+        "sha256": "c2b23e82dd51976b28b8403c00dee4b363cb9d27ce4c96ed67055bba6217be7f",
+        "path": "media/chain-suit-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/chain-suit-main-f16a800-video.gif",
+          "sha256": "eba376af1579ac1e1429558efc703d913ca133148a24998f62fb07f7692f8e7e"
+        }
+      },
+      "artifact_sha256": "cc106fb0a163d6a73706de6936843285d58c01587cc4af02cbfa8e26b3c8560d"
+    },
+    "chrono-breach": {
+      "scenes": [
+        {
+          "caption": "タイトル画面",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "synthetic-injection",
+          "sha256": "80e97d6e2d34bd7627e9ba5989d579dc781e234ee6b4a76f7c30936df2642c61",
+          "path": "media/chrono-breach-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "synthetic-injection",
+          "sha256": "71a31a5809fa528e90d91bf564bb905ef0c13af0a3eef8e9dd0450c6634ad1d4",
+          "path": "media/chrono-breach-main-f16a800-help.png"
+        },
+        {
+          "caption": "射線をかわして撃ち、衛兵を倒した場面",
+          "role": "play",
+          "profile": "synthetic-first-kill",
+          "mode": "synthetic-injection",
+          "sha256": "988ea3d39201b15a5c0274a141fd5c6c50951d675cab53cb90a1e8894c138c28",
+          "path": "media/chrono-breach-main-f16a800-play.png"
+        },
+        {
+          "caption": "戦術メニューで照準を選ぶ場面",
+          "role": "play",
+          "profile": "synthetic-menu",
+          "mode": "synthetic-injection",
+          "sha256": "a23fecd5cc549f5f0d6327d47c4d34344c5f3e08dec6160e4d137ada7516526b",
+          "path": "media/chrono-breach-main-f16a800-menu.png"
+        },
+        {
+          "caption": "20区画すべてを突破する",
+          "role": "goal",
+          "profile": "synthetic-all-sectors",
+          "mode": "synthetic-injection",
+          "sha256": "5f8ecaf220b30f2faf6215271cb89e2af32c061a005a38e4896f85b54938af46",
+          "path": "media/chrono-breach-main-f16a800-goal.png"
+        }
+      ],
+      "video": {
+        "caption": "最初の区画FIRST CONTACTを突破する（11行動、等速）",
+        "profile": "synthetic-first-clear",
+        "mode": "synthetic-injection",
+        "seconds": 5.3,
+        "speed": 1.0,
+        "sha256": "8ca2086f15ed1db185aa63ad1f75aaefd365c191243a98911cac8a399002a3d4",
+        "path": "media/chrono-breach-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/chrono-breach-main-f16a800-video.gif",
+          "sha256": "df2c0c22f2bce6a9087d6203a45ab0bf1e7aedf098ebe9532bd695a5acbedad4"
+        }
+      },
+      "artifact_sha256": "5b4167e6177c9ec77ec909f993bcd3fbf23a80e184f7459adaa1c2ddfde994b1"
+    },
+    "circuit-works": {
+      "scenes": [
+        {
+          "caption": "所有ROM/FONTで通常MLOAD/USR後、タイトル画面（画面全体・無加工）",
+          "role": "title",
+          "profile": "local-rom-gallery-title",
+          "mode": "rom-cassette",
+          "sha256": "0a83f24e3d32643cb5fe7435d88ef412e03483faf4066dd9695723fed13532f3",
+          "path": "media/circuit-works-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "synthetic-injection",
+          "sha256": "ed651c9d3b20ede11fc03abdd7da6ef3ae513f182716b6b15c4fe842455f4b2f",
+          "path": "media/circuit-works-main-f16a800-help.png"
+        },
+        {
+          "caption": "所有ROM/FONTで通常MLOAD/USR後、ステージ2の試験中。信号が配線を流れ、真理値表に結果が並ぶ（画面全体・無加工）",
+          "role": "play",
+          "profile": "local-rom-gallery-play",
+          "mode": "rom-cassette",
+          "sha256": "ce74ad42a4275bb740d2838900688ab4a87377686c34899dae8d86cb026f412c",
+          "path": "media/circuit-works-main-f16a800-play.png"
+        },
+        {
+          "caption": "所有ROM/FONTで通常MLOAD/USR後、ステージ1で8行すべてが一致（画面全体・無加工）",
+          "role": "goal",
+          "profile": "local-rom-gallery-goal",
+          "mode": "rom-cassette",
+          "sha256": "c3acb416a0dc4330c47f39b77d57fa3338770b132f6d3ff94a574093b1ae6043",
+          "path": "media/circuit-works-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "所有ROM/FONTで通常MLOAD/USR後、ステージ1の8行試験で全一致するまで（音付き）（画面全体・無加工）",
+        "profile": "local-rom-gallery-goal",
+        "mode": "rom-cassette",
+        "seconds": 6.5,
+        "speed": 1,
+        "sha256": "f4cb9a758c761212dd61738dff4c64c14ae654a3ab0794b1f4a4fa47755b3e48",
+        "path": "media/circuit-works-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/circuit-works-main-f16a800-video.gif",
+          "sha256": "7d67451084df57f7b9134ef0fb3efbfa5c5161529efc6fa2a6a6c01d642bda1d"
+        }
+      },
+      "artifact_sha256": "bbcc2137a73d24512df804fc1a2c287091996df7cc6ae0379798bfc489637bdd"
+    },
+    "compass-rose": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。砂地、足跡、探検家、岩、光",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "7572f0f7837e7feea285cca3e7534a2a2aed773e0fba1e670b8d84f9fb9cb3c4",
+          "path": "media/compass-rose-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "f0bd0f63f6612d3a99c5ff81388c241c25cfbeebd15f418fba55e264e410eb02",
+          "path": "media/compass-rose-main-f16a800-help.png"
+        },
+        {
+          "caption": "岩にぶつかった後、東へ2歩進んで測り直した場面",
+          "role": "play",
+          "profile": "synthetic-survey",
+          "mode": "rom-cassette",
+          "sha256": "6458f08ab93be520539f3f0422f860ddd5b8455a8a8b8d0cda66c1750ce15579",
+          "path": "media/compass-rose-main-f16a800-play.png"
+        },
+        {
+          "caption": "遺物を掘り当てた1地点目のクリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "566dd984ed54de24abd53a5e6fa9e3d55f15809975a5039a9f537eba364a796a",
+          "path": "media/compass-rose-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1地点目で測定し、岩を回り込んで遺物を掘り当てるまで",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 5.4,
+        "speed": 1.0,
+        "sha256": "6bb92675a782b0b519d74bf67339fce2861e4f313528aa6fdfdf9eddff9d8fda",
+        "path": "media/compass-rose-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/compass-rose-main-f16a800-video.gif",
+          "sha256": "3ab6583f183563dec932fc2c63f40aae4910d96061a2c7c4fa3d3f3dfa88ffba"
+        }
+      },
+      "artifact_sha256": "65d1c083d5d1d3fde228b1efd363afb1bac715e981751423e4c83b2468cd4f3e"
+    },
+    "corner-crown": {
+      "scenes": [
+        {
+          "caption": "所有ROM/FONTで通常MLOAD/USR後、タイトル画面（画面全体・無加工）",
+          "role": "title",
+          "profile": "local-rom-gallery-title",
+          "mode": "rom-cassette",
+          "sha256": "cbac7450733f2a37732472859db0178c322ea47b07df144cc4f5636ca7e500d6",
+          "path": "media/corner-crown-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "synthetic-injection",
+          "sha256": "a307dc3fa04ebfe175fbbda3f38c3fca25ee3c3b44f540ff2df9a559e63cba0a",
+          "path": "media/corner-crown-main-f16a800-help.png"
+        },
+        {
+          "caption": "所有ROM/FONTで通常MLOAD/USR後、6手目まで進めた盤面。黄色の◆が角（画面全体・無加工）",
+          "role": "play",
+          "profile": "local-rom-gallery-play",
+          "mode": "rom-cassette",
+          "sha256": "8b4cdc6bca46bae29cc1e82f967cf85ea0a819e9f8e58e19d9bba5457e2d2e1d",
+          "path": "media/corner-crown-main-f16a800-play.png"
+        },
+        {
+          "caption": "所有ROM/FONTで通常MLOAD/USR後、角を4つ取り39対25で勝利（画面全体・無加工）",
+          "role": "goal",
+          "profile": "local-rom-gallery-goal",
+          "mode": "rom-cassette",
+          "sha256": "b7c49a88d71106c1c62923c85496cf1b9f912cae5dcc0184e0f4fd7915b8c018",
+          "path": "media/corner-crown-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "所有ROM/FONTで通常MLOAD/USR後、30手の勝ち筋で角を4つ取り39対25で勝つまで（音付き、3倍速に短縮）（画面全体・無加工）",
+        "profile": "local-rom-gallery-goal",
+        "mode": "rom-cassette",
+        "seconds": 50.6,
+        "speed": 3,
+        "sha256": "835745de0b631fe36d67bd7940c9a0759aa5fec2222aac53792e2d9feb6ca63a",
+        "path": "media/corner-crown-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/corner-crown-main-f16a800-video.gif",
+          "sha256": "710dec0233dadd52ef3582adf9cc8ab2264418f1e7189c10fd586ae1bbf297ce"
+        }
+      },
+      "artifact_sha256": "a9644589c2b9a3e2c36fa0c8fb883d9882202486ed41a2b8034807f855a60db8"
+    },
+    "dice-relic": {
+      "scenes": [
+        {
+          "caption": "タイトル画面",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "synthetic-injection",
+          "sha256": "cb9376de91c04192787412306f8d700068b2d8994be37a19ed9ef32481105b7c",
+          "path": "media/dice-relic-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "synthetic-injection",
+          "sha256": "243d96b6f36f180baab701372fe238cfbe99887541e8e3ac06a0630eff5f0b8d",
+          "path": "media/dice-relic-main-f16a800-help.png"
+        },
+        {
+          "caption": "攻撃に使ったダイスと、使用済みダイスの拒否",
+          "role": "play",
+          "profile": "synthetic-attack",
+          "mode": "synthetic-injection",
+          "sha256": "ebfade5922a22f1c7bfcf1698a4a6481b022abd40b8b19e58139716ea9db7850",
+          "path": "media/dice-relic-main-f16a800-play.png"
+        },
+        {
+          "caption": "工房で面を鍛えた後の画面",
+          "role": "play",
+          "profile": "synthetic-workshop",
+          "mode": "synthetic-injection",
+          "sha256": "7b33e01d20507308d9ee2eea88674f8681e1021fcfe8f9b2b60df7bfdc6728f2",
+          "path": "media/dice-relic-main-f16a800-workshop.png"
+        },
+        {
+          "caption": "最初の守護者を倒して工房へ入る",
+          "role": "goal",
+          "profile": "synthetic-first-victory",
+          "mode": "synthetic-injection",
+          "sha256": "a37c943b69772f92a48b9aafcf7073043e367b8836b67cdc5494420d4f0c350b",
+          "path": "media/dice-relic-main-f16a800-goal.png"
+        }
+      ],
+      "video": {
+        "caption": "最初の守護者DUST IMPを倒して工房へ入るまで（等速）",
+        "profile": "synthetic-first-victory",
+        "mode": "synthetic-injection",
+        "seconds": 8.3,
+        "speed": 1.0,
+        "sha256": "679c93bf9b240042bb18e030ad6355f4e943f485db9d723e58b7b60e4be87555",
+        "path": "media/dice-relic-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/dice-relic-main-f16a800-video.gif",
+          "sha256": "bc880838344f9d36e4c857d7ab84a3c4c5783b2ceea2bb34b89333f42e5bad12"
+        }
+      },
+      "artifact_sha256": "64b18fc3e6570203619d307039e9248e8b914d1411d9a6c7530763fae02c7ea0"
+    },
+    "echo-parry": {
+      "scenes": [
+        {
+          "caption": "タイトル画面",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "ad0d5aad0489898772de3f6648033a09a8daec914be05115479c411132ca7075",
+          "path": "media/echo-parry-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "186a438759bde081ae7f84258b2593e83604d514a07405a22c0df5172653e9d5",
+          "path": "media/echo-parry-main-f16a800-help.png"
+        },
+        {
+          "caption": "自動デモで攻撃を待つ場面",
+          "role": "play",
+          "profile": "synthetic-demo-play",
+          "mode": "rom-cassette",
+          "sha256": "b0a759362fb7418da78e6c813fad6a1375a09c1ecb99847f15bf7a090907f7c8",
+          "path": "media/echo-parry-main-f16a800-play.png"
+        },
+        {
+          "caption": "鎧を削りきって1つ目の決闘に勝つ",
+          "role": "goal",
+          "profile": "synthetic-demo-clear",
+          "mode": "rom-cassette",
+          "sha256": "cf98af7f859031b7bd5c09e174c2ba8fe63851ac0d62f5c73761717dc41ef1be",
+          "path": "media/echo-parry-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1つ目の決闘の自動デモ（受け流しで鎧を削りきる）",
+        "profile": "synthetic-demo-clear",
+        "mode": "rom-cassette",
+        "seconds": 8.3,
+        "speed": 1.0,
+        "sha256": "58a28f869e6978ffa67c6689dbe3dc8c83acc390f33578b917812141654ce8ce",
+        "path": "media/echo-parry-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/echo-parry-main-f16a800-video.gif",
+          "sha256": "995aae8f56c357b7ee6f751c2d2793d8d0e53eb2c4745fc8bb1a1c55affbdc5c"
+        }
+      },
+      "artifact_sha256": "6d443465c26d656d8721be5b09db3f168c3a0836bc968e15af0de1a6235ce286"
+    },
+    "five-forge": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。白い石の五連と黒い石",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "5c0cfba2d9956811959820dd8e56b4b3a341bf7cc3eb5b28903e8d21dce51257",
+          "path": "media/five-forge-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "b74f87eb0ad8ec300a49a464e3259e8d6687fe83de2a6312331b4342baca7c9d",
+          "path": "media/five-forge-main-f16a800-help.png"
+        },
+        {
+          "caption": "3手目を置き、相手が打ち返した場面",
+          "role": "play",
+          "profile": "synthetic-first-moves",
+          "mode": "rom-cassette",
+          "sha256": "6fb4662943ab50ee546f6d6d53b89c6fa6b3099b462ed176e7716b5a0e18c528",
+          "path": "media/five-forge-main-f16a800-play.png"
+        },
+        {
+          "caption": "斜めの五連ができたクリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "ff23eb759fa13572b85b4d973fb5cfd4393bd101039381ba0e6c0e0fab5c4d84",
+          "path": "media/five-forge-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "5手で斜めの五連を作ってクリアするまで",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 22.7,
+        "speed": 1.0,
+        "sha256": "fd44f6a77162bf7ee7b2e3e561d4f700b02b745c5f585c39fac6bafcaa22ace1",
+        "path": "media/five-forge-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/five-forge-main-f16a800-video.gif",
+          "sha256": "5205989f7fc9189147860d88b02c927c9de9fb5aba6260c27fb8169903871377"
+        }
+      },
+      "artifact_sha256": "6de56b3ed038b28dcd03da8fafebbfc083c9fa36638936f0213dbea0654d4892"
+    },
+    "frost-steps": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。氷、滑る人、クリスタル、ルーン、壁",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "72edbad95e5c6a4aab6af068a8e23867267a40c05a1007dfdeb1577b5038b5aa",
+          "path": "media/frost-steps-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "aeb882ca98371982881772711d846c9ca74be0402cd9f861957faabf56ce47de",
+          "path": "media/frost-steps-main-f16a800-help.png"
+        },
+        {
+          "caption": "40部屋のステージマップと星の記録",
+          "role": "play",
+          "profile": "synthetic-map",
+          "mode": "rom-cassette",
+          "sha256": "9f8778d3530e4c18926870d0513de421ed20596d941eb4902790131dd5a40c70",
+          "path": "media/frost-steps-main-f16a800-play.png"
+        },
+        {
+          "caption": "星3つで1部屋目をクリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "6f3c9c7b36e3c2ef83cabe15439fbbd7c89247e1cab20943368eebe40bdf8ff3",
+          "path": "media/frost-steps-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1部屋目で両方のルーンを拾い、PAR以内でクリスタルを集めるまで",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 2.9,
+        "speed": 1.0,
+        "sha256": "78d871030ac30d8ffefed56d89f7b09759372780f7ebb99530f5dc194d44a86d",
+        "path": "media/frost-steps-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/frost-steps-main-f16a800-video.gif",
+          "sha256": "de63fef507b84347207af88b0728c907493a552bf4fa651bb1e02d42783730c7"
+        }
+      },
+      "artifact_sha256": "7f663b2a360f831d9733dab8ced3b0dd16c393be2794ceba0accc59ffe8457ac"
+    },
+    "fuse-box": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。入と切のヒューズと切り替え中の形",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "819539ab7d8506bf42aa75bd2c835b12b9676ea6aaa5c58486adad4c2d3431cf",
+          "path": "media/fuse-box-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "1b88ea26061af8ebdb220079328afc75700af48b0f4d62e5d3cbfd42cf339580",
+          "path": "media/fuse-box-main-f16a800-help.png"
+        },
+        {
+          "caption": "1面で4個のスイッチを入れた途中。合った行と列の数字が緑に反転",
+          "role": "play",
+          "profile": "synthetic-partial",
+          "mode": "rom-cassette",
+          "sha256": "43f2815b4a109cf58b8c8ee9646045e294b0ea3c0cc591b4740c8354c928d10c",
+          "path": "media/fuse-box-main-f16a800-play.png"
+        },
+        {
+          "caption": "すべての行と列の個数がそろって1面クリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "ecccce9a52a8ec02ad24c19b714aac750717e272d5d2f41154a857f7e7556c8b",
+          "path": "media/fuse-box-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1面の開始から10個のスイッチを入れてクリアし、3声のジングルが鳴るまで（音付き）",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 8.9,
+        "speed": 1.0,
+        "sha256": "c8db89de80527c3f43e07f233b46800045a26ad5e09c7c52de665aa8cb76d4b9",
+        "path": "media/fuse-box-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/fuse-box-main-f16a800-video.gif",
+          "sha256": "9f2db1c4202ff9cc73cc618712ba4d8841264120c4ef0b3b24542153b51601cf"
+        }
+      },
+      "artifact_sha256": "bebdcdd72bf199d31a3b893e820e5323906f925ae9cc80cfa212528d4db57a57"
+    },
+    "gate-runner": {
+      "scenes": [
+        {
+          "caption": "タイトル画面",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "0ab5dccf4586fd1d1dbbbe8f473846057df77c4aa24281e9ed7772da7d7b0ddd",
+          "path": "media/gate-runner-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "a07f52e1f1b0126d18b233d18e22d03cf2158aeb70fb1e6695d8bd2a6dbd944e",
+          "path": "media/gate-runner-main-f16a800-help.png"
+        },
+        {
+          "caption": "自動デモで門へ走る場面",
+          "role": "play",
+          "profile": "synthetic-demo-play",
+          "mode": "rom-cassette",
+          "sha256": "10b4bd9b890726bd766c91770be5a4f41012b445d1d54af3be7b72bdb4486fc7",
+          "path": "media/gate-runner-main-f16a800-play.png"
+        },
+        {
+          "caption": "9つの門を越えて金の走りで1つ目のコースをクリア",
+          "role": "goal",
+          "profile": "synthetic-demo-clear",
+          "mode": "rom-cassette",
+          "sha256": "613e17af326152860a198889dd0e40075c6c9ee061db04b7a2d76181bba23a87",
+          "path": "media/gate-runner-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1つ目のコースの自動デモ（9つの門を越え、結晶をすべて取る）",
+        "profile": "synthetic-demo-clear",
+        "mode": "rom-cassette",
+        "seconds": 19.1,
+        "speed": 1.0,
+        "sha256": "2d1a8b0474f4b2d2e4dc3a8a18a1415e0a56a83e630cddd21ed8903e48a4f000",
+        "path": "media/gate-runner-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/gate-runner-main-f16a800-video.gif",
+          "sha256": "15a2c365fd6a0778c461540e93586e2934c5709cf58404d62dc4740a1d79a3a2"
+        }
+      },
+      "artifact_sha256": "80b02dd83dc3c8428d23da03152ccbca3cd99d62ccec888e58aa8a8a28bb47e9"
+    },
+    "glyph-shift": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。壁、歩く人、箱、敵、ルーン、門",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "f028c8b6943bb0c8dff12fd11617dee78ea386a38476376d352bc899ddaf63df",
+          "path": "media/glyph-shift-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "b7787f85049e25fcb22f145855a40ff311f5d680fbd8d49661c109b058a949b2",
+          "path": "media/glyph-shift-main-f16a800-help.png"
+        },
+        {
+          "caption": "規則を書き換えて進む途中",
+          "role": "play",
+          "profile": "synthetic-slides",
+          "mode": "rom-cassette",
+          "sha256": "9dd45517ae657ed9f4ed4c9cb04ec88c0e8b8d22a019d58ad293d8e2a83e8691",
+          "path": "media/glyph-shift-main-f16a800-play.png"
+        },
+        {
+          "caption": "星3つで1部屋目をクリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "e0514a19243469d653f7677654448a54498675fa6bdf5d68069359c6185b9d93",
+          "path": "media/glyph-shift-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1部屋目で規則を書き換え、両方のルーンを通って門に着くまで",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 4.2,
+        "speed": 1.0,
+        "sha256": "af75024160f2a5271846011acbb242c0ad710b5ab9fb157b88229b5ec0f195bb",
+        "path": "media/glyph-shift-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/glyph-shift-main-f16a800-video.gif",
+          "sha256": "499fd87f580b71fc9e50f81f3676bb747b7f674f303f1827a1388f1a807e6158"
+        }
+      },
+      "artifact_sha256": "3fd2792a0b3c59e5b6034a4b7bca8fd7b47eea3315572a3f91e8e81a35caa7f3"
+    },
+    "gravity-well": {
+      "scenes": [
+        {
+          "caption": "タイトル画面",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "2e2d370d74b45167817aa17c477e7b8fd4e20b40e64aaeeb5183c9014b11797b",
+          "path": "media/gravity-well-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "54bcc5ff6a535f8fb9b89739483795df590f5af0d0157613f2623b45219551ec",
+          "path": "media/gravity-well-main-f16a800-help.png"
+        },
+        {
+          "caption": "部屋を傾けて球を転がしたあと",
+          "role": "play",
+          "profile": "synthetic-roll",
+          "mode": "rom-cassette",
+          "sha256": "ff72ff6c93eb1fe22cbb773f389a0556e9f1910591443ad58d229433ec695222",
+          "path": "media/gravity-well-main-f16a800-play.png"
+        },
+        {
+          "caption": "星3つで1つ目の井戸をクリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "3b9f127a30af6e38dfe00fa036582c7cb49a63bb46e39d304db4e6225f85f8e4",
+          "path": "media/gravity-well-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1つ目の井戸を星3つでクリア",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 3.7,
+        "speed": 1.0,
+        "sha256": "b38f1e3ae278e2dfcc2387892a89686f83bb96fc95b09ec1bf1ea7948375ce73",
+        "path": "media/gravity-well-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/gravity-well-main-f16a800-video.gif",
+          "sha256": "6bd34ad07ababe8fa391c2edcef8aa324a3ba8a2756ee6e90e47d792c73ab108"
+        }
+      },
+      "artifact_sha256": "c2c2f8f8c717735da6e8981b16da64107d12b19777d73c9ad2996e9b82641438"
+    },
+    "hearth-zero": {
+      "scenes": [
+        {
+          "caption": "所有ROM/FONTで通常MLOAD/USR後、タイトル画面（画面全体・無加工）",
+          "role": "title",
+          "profile": "local-rom-gallery-title",
+          "mode": "rom-cassette",
+          "sha256": "fff62800dbb99bd27695471410b5c13ae55f904ebe33f26a5afb3f007ae7903f",
+          "path": "media/hearth-zero-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "synthetic-injection",
+          "sha256": "965b8f998d929766bc9f10c1238211f3b943d038d8f3e88478fe95dcd2a7fd17",
+          "path": "media/hearth-zero-main-f16a800-help.png"
+        },
+        {
+          "caption": "所有ROM/FONTで通常MLOAD/USR後、1日目に壁を作った夜。雪が降り、3夜の予報が見える（画面全体・無加工）",
+          "role": "play",
+          "profile": "local-rom-gallery-play",
+          "mode": "rom-cassette",
+          "sha256": "ce01f3debed52ff75416e8b92db353391f71133737021a259601b2ed28fce1b1",
+          "path": "media/hearth-zero-main-f16a800-play.png"
+        },
+        {
+          "caption": "所有ROM/FONTで通常MLOAD/USR後、最初の寒波の12夜を生き延びた（画面全体・無加工）",
+          "role": "goal",
+          "profile": "local-rom-gallery-goal",
+          "mode": "rom-cassette",
+          "sha256": "aae88c25e2183fbddc305701c60e04e4270820bf52de6d08ceb6d1d930cb8b78",
+          "path": "media/hearth-zero-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "所有ROM/FONTで通常MLOAD/USR後、最初の寒波の12夜を越えるまで（音付き）（画面全体・無加工）",
+        "profile": "local-rom-gallery-goal",
+        "mode": "rom-cassette",
+        "seconds": 28.1,
+        "speed": 1,
+        "sha256": "7d690c14caaf66935f7a3a3755d5c858a13c01ab0af3bcd7df850864946e009d",
+        "path": "media/hearth-zero-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/hearth-zero-main-f16a800-video.gif",
+          "sha256": "38f07b48111d393eb6f42e4bd63be7768baec5c4bec4956e816c37914e71aa8e"
+        }
+      },
+      "artifact_sha256": "9697af2dde66a49582ac9a562c76f5c43f371873b6c4a447af924fb99c02176e"
+    },
+    "iron-script": {
+      "scenes": [
+        {
+          "caption": "タイトル画面",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "51651af4add0a5420dea90f8f6733ec3faeced14ac569a75a4afee3d97b84f88",
+          "path": "media/iron-script-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "603297097f33e804ad08c5ed1743f9e46cd1d3f1b92f3f8d56fd902cf3ddcab4",
+          "path": "media/iron-script-main-f16a800-help.png"
+        },
+        {
+          "caption": "自動デモでプログラムを実行する場面",
+          "role": "play",
+          "profile": "synthetic-demo-play",
+          "mode": "rom-cassette",
+          "sha256": "2fe7c4caddb5c43ba05e4455c91ae9f91a87beccc2b8e1c427ea53a6fc3f4513",
+          "path": "media/iron-script-main-f16a800-play.png"
+        },
+        {
+          "caption": "端末に着いて1つ目の部屋をクリア",
+          "role": "goal",
+          "profile": "synthetic-demo-clear",
+          "mode": "rom-cassette",
+          "sha256": "f06855473ab785dbd71cc3f3537a65dee7bffda23786563f9fb1da91e07ace82",
+          "path": "media/iron-script-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1つ目の部屋の自動デモ（プログラムを入力して実行）",
+        "profile": "synthetic-demo-clear",
+        "mode": "rom-cassette",
+        "seconds": 3.8,
+        "speed": 1.0,
+        "sha256": "f56fca9ba733e04b2543370a24333d5d6a0b3e93e84a21536dea5189b2af1f28",
+        "path": "media/iron-script-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/iron-script-main-f16a800-video.gif",
+          "sha256": "dcc3f6f6015b2dcd77b7816cacb8ee7bd12a336eb91713edb1c5b877933adacc"
+        }
+      },
+      "artifact_sha256": "bf8b73208f7fd504a73f34e25593611fb7e24c50a355c2a076d56e005cb02027"
+    },
+    "loop-ten": {
+      "scenes": [
+        {
+          "caption": "タイトル画面",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "3146e5f1cd81e2234d0e1e41bfdcae55c88e40966c7bd0efa06e4793cd0ec7f4",
+          "path": "media/loop-ten-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "cd17fc9276c2a9ae7858e8e053b9eac8fbfc7c81bdc6617a3db4ec264653a7c2",
+          "path": "media/loop-ten-main-f16a800-help.png"
+        },
+        {
+          "caption": "自動デモで封印へ向かう場面",
+          "role": "play",
+          "profile": "synthetic-demo-play",
+          "mode": "rom-cassette",
+          "sha256": "40170a7ac938f04461335a3841ed8a9add00cfa8f2fa9c693ce473eee19516e9",
+          "path": "media/loop-ten-main-f16a800-play.png"
+        },
+        {
+          "caption": "12番目の封印を点灯させ、ループから脱出する",
+          "role": "goal",
+          "profile": "synthetic-demo-clear",
+          "mode": "rom-cassette",
+          "sha256": "511d8ed0aad3e0184921b0de876ae8a951889c7d41a4660887ec4294252df13e",
+          "path": "media/loop-ten-main-f16a800-goal.png"
+        }
+      ],
+      "video": {
+        "caption": "自動デモで12の封印を点灯させて脱出する（等速）",
+        "profile": "synthetic-demo-clear",
+        "mode": "rom-cassette",
+        "seconds": 32.0,
+        "speed": 1.0,
+        "sha256": "ad1c4c256bc80c7930de105f0bf16dc68fb32fe164c1af74fcc82b311ea7bd2f",
+        "path": "media/loop-ten-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/loop-ten-main-f16a800-video.gif",
+          "sha256": "526fdfb090600a2529d44dfac8f9c3dc7b882d68593ea2242e4a23536020ca0e"
+        }
+      },
+      "artifact_sha256": "8107f343c77141b9a263780248a1b383f0c7401fb4a9a38222d1eb2af8e3b502"
+    },
+    "lumen-cross": {
+      "scenes": [
+        {
+          "caption": "所有ROM/FONTで通常MLOAD/USR後、タイトル画面（画面全体・無加工）",
+          "role": "title",
+          "profile": "local-rom-gallery-title",
+          "mode": "rom-cassette",
+          "sha256": "29edab652c4a45f401d617c2fb07f025111a5e92d6e2da693f4dbad2c6e46d54",
+          "path": "media/lumen-cross-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "synthetic-injection",
+          "sha256": "02d0dce2e17812677f4e2b1f149c025861efce8d10112795aea21687bbc90f64",
+          "path": "media/lumen-cross-main-f16a800-help.png"
+        },
+        {
+          "caption": "所有ROM/FONTで通常MLOAD/USR後、ステージ1開始直後。カーソルの十字に^の予告が付く（画面全体・無加工）",
+          "role": "play",
+          "profile": "local-rom-gallery-play",
+          "mode": "rom-cassette",
+          "sha256": "6954bdf3cf2cb8b5d26500bc69704b247097607c30795ea87d6ad2d0fc8a2516",
+          "path": "media/lumen-cross-main-f16a800-play.png"
+        },
+        {
+          "caption": "所有ROM/FONTで通常MLOAD/USR後、ステージ1をPAR 4回で全消灯し、PERFECT CIRCUITを表示（画面全体・無加工）",
+          "role": "goal",
+          "profile": "local-rom-gallery-goal",
+          "mode": "rom-cassette",
+          "sha256": "5cf083e3659e7abbfee3f66166f20c42ae6d8c0cc20bb30362aa977efbe6f567",
+          "path": "media/lumen-cross-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "所有ROM/FONTで通常MLOAD/USR後、ステージ1を開始してPAR 4回で全消灯するまで（音付き）（画面全体・無加工）",
+        "profile": "local-rom-gallery-goal",
+        "mode": "rom-cassette",
+        "seconds": 6.0,
+        "speed": 1,
+        "sha256": "d90e5b2ff89631f1c9e1083efeec7dbe6763f261753f5bc0e33f04d0d1532da5",
+        "path": "media/lumen-cross-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/lumen-cross-main-f16a800-video.gif",
+          "sha256": "d66b71e28cf32dd9d4ce82e18927de53bf0af0573a6f771db4b1dde27b9ec5fc"
+        }
+      },
+      "artifact_sha256": "5077f2db92ec4bb1d1a3f03c3e74924179eaa1ae45ba9f5d842d21f7b754b785"
+    },
+    "lunar-touchdown": {
+      "scenes": [
+        {
+          "caption": "タイトル画面",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "549d5c3a948e1679496088e44aff3b391e7f99b5c0c1c69511b2a08afd92caae",
+          "path": "media/lunar-touchdown-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "ee77092664b2a853117f9190d907b9e2c4d2f29fadd80da6f4e30b1ea0acfdd5",
+          "path": "media/lunar-touchdown-main-f16a800-help.png"
+        },
+        {
+          "caption": "自動デモで降下中の着陸船",
+          "role": "play",
+          "profile": "synthetic-demo-play",
+          "mode": "rom-cassette",
+          "sha256": "2841d2aec3104bb33640e01498c37b3c2f48c19c5c4625b8a272e6b5a4a4b984",
+          "path": "media/lunar-touchdown-main-f16a800-play.png"
+        },
+        {
+          "caption": "広い台に着陸して1つ目の着陸地をクリア",
+          "role": "goal",
+          "profile": "synthetic-demo-clear",
+          "mode": "rom-cassette",
+          "sha256": "4fef3bd3e6ffa8a546c4ef92de4c185ee1f882ea082c746196e988bdb80cd8e7",
+          "path": "media/lunar-touchdown-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1つ目の着陸地の自動デモ（広い台に着陸）",
+        "profile": "synthetic-demo-clear",
+        "mode": "rom-cassette",
+        "seconds": 5.6,
+        "speed": 1.0,
+        "sha256": "e0ec787a67d0b002ccec9ee295d588f53445d4d252ac037915fa5fa07e0c7ba3",
+        "path": "media/lunar-touchdown-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/lunar-touchdown-main-f16a800-video.gif",
+          "sha256": "1f992deafaf12df81cbe00a171b036ce112c69c7eb03d9a57286dbb401f10544"
+        }
+      },
+      "artifact_sha256": "7d60b4b9fdb4a78f23087ce4f91bd6479616c305216bd73a85d9ec757b8f534d"
+    },
+    "magnet-vault": {
+      "scenes": [
+        {
+          "caption": "タイトル画面",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "d43e043d2173be7f60faf6a0fe533f89d36dc2c0e45fdbb5246e5ffa208f9557",
+          "path": "media/magnet-vault-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "7def6500d79247e72cd7c211c6a5cb177d501342bd94f7968729a93d6d419356",
+          "path": "media/magnet-vault-main-f16a800-help.png"
+        },
+        {
+          "caption": "箱を引き寄せたあと",
+          "role": "play",
+          "profile": "synthetic-pull",
+          "mode": "rom-cassette",
+          "sha256": "20dc2af92acd6771c6f4a09c8c8f2354a8faf864ca8ae5f498b35ab90fb61c9f",
+          "path": "media/magnet-vault-main-f16a800-play.png"
+        },
+        {
+          "caption": "星3つで1室目をクリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "6b27a818bc532626f88033d7ab232685ac706c577fb6868862b8b850f45f83f0",
+          "path": "media/magnet-vault-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1室目を星3つでクリア",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 5.2,
+        "speed": 1.0,
+        "sha256": "0b22fc2b6980dafa94e8779afd7b10516350f7dddc74699af36712d235611fd7",
+        "path": "media/magnet-vault-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/magnet-vault-main-f16a800-video.gif",
+          "sha256": "544516ad1b7ed1ff819cd0cc769194c26e8d91f862ee2022d469a1e66ac9858a"
+        }
+      },
+      "artifact_sha256": "ebde4572c9669217fd46c6b7c6a7337d8402de65ae6955e5c06c979eb599fc38"
+    },
+    "memory-mosaic": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。8種類の絵柄と色",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "synthetic-injection",
+          "sha256": "1dbe00594e0b2111e592149c3b873d90c9149a3d49bdb0784fa491618140898e",
+          "path": "media/memory-mosaic-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "synthetic-injection",
+          "sha256": "d323408c4b54320334ea561b78d6bcef2eba9f5a9aee989c18e16cb3770f2616",
+          "path": "media/memory-mosaic-main-f16a800-help.png"
+        },
+        {
+          "caption": "最初の2枚が同じ絵柄でそろった場面",
+          "role": "play",
+          "profile": "synthetic-match",
+          "mode": "synthetic-injection",
+          "sha256": "7d216d8b7d6fa830ccf060c676a4a64cf48efb901f857940e04ebd8836e6f768",
+          "path": "media/memory-mosaic-main-f16a800-play.png"
+        },
+        {
+          "caption": "8組がそろって1面クリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "synthetic-injection",
+          "sha256": "078694c2dc9e2736564953892b67de4b9964af939b26c75487381bafe8f0059b",
+          "path": "media/memory-mosaic-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1面で8組をそろえてクリアし、3声のジングルが鳴るまで（音付き）",
+        "profile": "synthetic-first-clear",
+        "mode": "synthetic-injection",
+        "seconds": 18.8,
+        "speed": 1.0,
+        "sha256": "bde80f3cf74f7ee85dbfe0c1089983c9063defd52e27ec87d80a66da2f814766",
+        "path": "media/memory-mosaic-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/memory-mosaic-main-f16a800-video.gif",
+          "sha256": "4df16492628baefcd15880b9d578abf788f39c1d7926623f472df8277593cac2"
+        }
+      },
+      "artifact_sha256": "db3d22ef53a6f4035041fa90e15b5ca2d6d7f661d5678239b0a69207c1ac10d6"
+    },
+    "metro-weave": {
+      "scenes": [
+        {
+          "caption": "タイトル画面",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "73d8c6b4105e9a9a337788d83c67946999d2cb2ad5ff59b4cbb561bd721f5963",
+          "path": "media/metro-weave-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "49c5a0de4e6f130bbfc8743537fc735c36050a5726bc6df4011b4774e9f3bd23",
+          "path": "media/metro-weave-main-f16a800-help.png"
+        },
+        {
+          "caption": "自動デモで分岐を切り替える場面",
+          "role": "play",
+          "profile": "synthetic-demo-play",
+          "mode": "rom-cassette",
+          "sha256": "c64e3c263e2e9e15c2df562a6b194b64d5589626afbf9e87afe4ec6e484433a1",
+          "path": "media/metro-weave-main-f16a800-play.png"
+        },
+        {
+          "caption": "8本を届けて金メダルで1つ目の勤務を終える",
+          "role": "goal",
+          "profile": "synthetic-demo-clear",
+          "mode": "rom-cassette",
+          "sha256": "86f2153512fe363ba9c5a42a38a80fc5bf8321e3528628486c613a67c5faa147",
+          "path": "media/metro-weave-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1つ目の勤務の自動デモ（8本を正しい駅へ）",
+        "profile": "synthetic-demo-clear",
+        "mode": "rom-cassette",
+        "seconds": 24.7,
+        "speed": 1.0,
+        "sha256": "a79a2dab8b3e55d231b6e86c9e81438d59a35f2dc0a8fdebf0fc473154660693",
+        "path": "media/metro-weave-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/metro-weave-main-f16a800-video.gif",
+          "sha256": "2dfd73093b185b8dd9616168b5db8867d5d26594743fcb5b4c5a1eba5d98683d"
+        }
+      },
+      "artifact_sha256": "8959e647c0dfc4da62dce69361ba88ad897e0f643d0c9f40b7931a3405b36d07"
+    },
+    "mirror-relic": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。壁、遺物、探検者、出口の並び",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "4c73fc9d5edbbe4819f69d9bc8fed4c7814ef635d576822cb55eac067d3f1111",
+          "path": "media/mirror-relic-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "d88b2622169309d270393e8ac90fcd7af25fc64d6eea1f6ffbbdff0587e18ae4",
+          "path": "media/mirror-relic-main-f16a800-help.png"
+        },
+        {
+          "caption": "時計回りに回転して位相Bの遺物を拾った場面",
+          "role": "play",
+          "profile": "synthetic-first-relic",
+          "mode": "rom-cassette",
+          "sha256": "8893381cf4aa7ab704e0fe6502070d304a779d3bdc37b4cc1ba76b303b840467",
+          "path": "media/mirror-relic-main-f16a800-play.png"
+        },
+        {
+          "caption": "3つの遺物を拾い、開いた出口で1広間クリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "038c1490f5074457984d79c445cbd21d13517d0fec993593c2ac1969d8df95d5",
+          "path": "media/mirror-relic-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1広間で3つの遺物を位相に合わせて拾い、出口でクリアして3声のジングルが鳴るまで（音付き）",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 10.8,
+        "speed": 1.0,
+        "sha256": "3bbf2c98d4d1d5a3c9466f319fbabe53f6275cd202ceaf23c30ac08ef7746e20",
+        "path": "media/mirror-relic-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/mirror-relic-main-f16a800-video.gif",
+          "sha256": "4d9a1d1e4f9adaabab32521ed7990a4fe6dd90e137095d53dd4c9c2431169653"
+        }
+      },
+      "artifact_sha256": "907c5813f39f98fbdfcd0d8313520a09e3b0809bfc8aa7231212794a3dfe074c"
+    },
+    "night-swarm": {
+      "scenes": [
+        {
+          "caption": "タイトル画面",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "69ccdab5ed1af1b826412a1113a2f9fc100ea2612c6ea88a46460ebbf4fc3ae5",
+          "path": "media/night-swarm-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "ff0feec10cd91d6377e015184d4032fc2cfb8982d5edb9c725db1215b314b91c",
+          "path": "media/night-swarm-main-f16a800-help.png"
+        },
+        {
+          "caption": "自動デモで群れを迎え撃つ場面",
+          "role": "play",
+          "profile": "synthetic-demo-play",
+          "mode": "rom-cassette",
+          "sha256": "9f0728fca5fc7437331f3057229172ecbf68ea7dd4cb345c0337e10d3cd013cc",
+          "path": "media/night-swarm-main-f16a800-play.png"
+        },
+        {
+          "caption": "12体を倒して1つ目の波をクリア",
+          "role": "goal",
+          "profile": "synthetic-demo-clear",
+          "mode": "rom-cassette",
+          "sha256": "12f183bb3d111534c3aaf34f568f57b9695ea9897e160010313d94ff2238755e",
+          "path": "media/night-swarm-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1つ目の波の自動デモ（12体を倒して夜明け）",
+        "profile": "synthetic-demo-clear",
+        "mode": "rom-cassette",
+        "seconds": 17.0,
+        "speed": 1.0,
+        "sha256": "552fbf8de4ebf50396738e5f7f25d96278e44621aa5f00e0d34b984c67227441",
+        "path": "media/night-swarm-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/night-swarm-main-f16a800-video.gif",
+          "sha256": "d1048847f52b275a1150fd891ec9004b64a864ebfb877c48dba948fb9630814d"
+        }
+      },
+      "artifact_sha256": "54f99e69fec89488fa5f7ef5316e3a4f19ee3564f8d9864520a565171ad8652e"
+    },
+    "number-vault": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。金庫の扉",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "synthetic-injection",
+          "sha256": "f5b885c1eccdc3796e188430d30040ed9608f2f25adaabb82cac456095473f2d",
+          "path": "media/number-vault-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "synthetic-injection",
+          "sha256": "57397a6d233e60e8a26914c297f32ec3247a5c2b0ba2bc8739ba51e90967fd05",
+          "path": "media/number-vault-main-f16a800-help.png"
+        },
+        {
+          "caption": "2回試した記録。EXACTとNEARが右に並ぶ",
+          "role": "play",
+          "profile": "synthetic-history",
+          "mode": "synthetic-injection",
+          "sha256": "b88d39b8ace9071a4755989a119083d457bfbc46617b542395afa5ca77e60fac",
+          "path": "media/number-vault-main-f16a800-play.png"
+        },
+        {
+          "caption": "4桁が合って扉が開き、1面クリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "synthetic-injection",
+          "sha256": "bc40fdb1fb375c708a98db78163d7e97ba27e2e4b42b33daa73aca70d8ff355c",
+          "path": "media/number-vault-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1面で矛盾しない番号を順に試し、扉を開けて3声のジングルが鳴るまで（音付き）",
+        "profile": "synthetic-first-clear",
+        "mode": "synthetic-injection",
+        "seconds": 9.4,
+        "speed": 1.0,
+        "sha256": "6e9ae3728f8a8f920eef1830c408ff8a89b1e7d089231bc8b15fcf09efe04419",
+        "path": "media/number-vault-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/number-vault-main-f16a800-video.gif",
+          "sha256": "4d7c0ef2d2bad46dc78a228a59c409e65a8d56f1a7856e5e01193c4c50600bf7"
+        }
+      },
+      "artifact_sha256": "5b8e21ed981cbbcc37f42917eaafd1747767c1b66eb20ef646e5e1c5b92e221d"
+    },
+    "orbit-dodge": {
+      "scenes": [
+        {
+          "caption": "タイトル画面",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "4ed4ab62668de757d59ff44c247a2ea9f81db182d25e545e7d5778594eb3f185",
+          "path": "media/orbit-dodge-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "c1c6daa4f95aaf048684e0b787fca02b6ba4b688ac4bf3d2e40cfcc607971be1",
+          "path": "media/orbit-dodge-main-f16a800-help.png"
+        },
+        {
+          "caption": "自動デモで光線が放たれる前の場面",
+          "role": "play",
+          "profile": "synthetic-demo-play",
+          "mode": "rom-cassette",
+          "sha256": "776c6c594fb65248a9abc5cd7a48da8397924c4be0edef8ed67859939203fb23",
+          "path": "media/orbit-dodge-main-f16a800-play.png"
+        },
+        {
+          "caption": "12波を越えて金の軌道で1つ目の宙域をクリア",
+          "role": "goal",
+          "profile": "synthetic-demo-clear",
+          "mode": "rom-cassette",
+          "sha256": "299f0f54ac0b7e3e06d3f86eab05d2ab482e43a8734fc8a516c60a65290dc781",
+          "path": "media/orbit-dodge-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1つ目の宙域の自動デモ（宝石を取り続けて金の軌道）",
+        "profile": "synthetic-demo-clear",
+        "mode": "rom-cassette",
+        "seconds": 23.2,
+        "speed": 1.0,
+        "sha256": "9f35f5b3d6a2d0f48eb0e97954250991839f2ee47f9c422771e40e7f7dad3ebd",
+        "path": "media/orbit-dodge-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/orbit-dodge-main-f16a800-video.gif",
+          "sha256": "d7ee2ea30375a8ee54973da7ce5fa6427acd2a68149665fef42f7284d6b70261"
+        }
+      },
+      "artifact_sha256": "40ccec4f4d7deb641f083a605fc7e85f396ed8e29a489764b86bc0815a2208d9"
+    },
+    "orbit-draft": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。5種類の札",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "bd9bd496bd71b8742efc5810fbc784d052b33896d44807e4af531f7b337ce7d2",
+          "path": "media/orbit-draft-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "50ea923ce4b7b492ea5ed97b839891f74b819d8482e0b52999142bb5c0d3ad9a",
+          "path": "media/orbit-draft-main-f16a800-help.png"
+        },
+        {
+          "caption": "2枚を落とした盤面とメニュー",
+          "role": "play",
+          "profile": "synthetic-first-moves",
+          "mode": "rom-cassette",
+          "sha256": "97105c9863bde75daf8b757afcb1482136ab647970ee8c39646d73fc6a08baba",
+          "path": "media/orbit-draft-main-f16a800-play.png"
+        },
+        {
+          "caption": "連鎖で目標に届いた1ラウンド目のクリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "f7a29cff371a4a2bca7306949022a83dae0733adbc4b42c2151adbc432ad3561",
+          "path": "media/orbit-draft-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "札を落として3つ並べ、1ラウンド目の目標に届くまで",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 12.5,
+        "speed": 1.0,
+        "sha256": "d702b21e612a04e022cfa2899e84873dd0ac1ab7b6d6d42b278d537f57e36fe9",
+        "path": "media/orbit-draft-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/orbit-draft-main-f16a800-video.gif",
+          "sha256": "875894f5baa8b3eaadaea14eb05b1ea490a95bb479b6125def6d27247045bbf5"
+        }
+      },
+      "artifact_sha256": "0e7d808eeb23a1a2cf5f6b94f0f25c897fb00d6ba4468673f2fb5cdb679654b8"
+    },
+    "orchard-days": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。畝、苗、ベリー、若木、リンゴ、水滴",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "04401612c9aafc885140a0affdf5ec8a3ab4d66c8d7fd1a26e78b9aa4a70483b",
+          "path": "media/orchard-days-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "6a6754fc3ac173b321848ba39567af466b985b515d3a4dc9687768507104ea91",
+          "path": "media/orchard-days-main-f16a800-help.png"
+        },
+        {
+          "caption": "リンゴとベリーが育つ畑",
+          "role": "play",
+          "profile": "synthetic-field",
+          "mode": "rom-cassette",
+          "sha256": "6b9f446eed6a638848497ac3322f47dd287ff10baadd8eb71680bb0c7bdeb4ff",
+          "path": "media/orchard-days-main-f16a800-play.png"
+        },
+        {
+          "caption": "実りが目標に届いた1季節目のクリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "720e5fa3f625b56aa64cdba4dad55393af553ce01b380531bb7302009c317947",
+          "path": "media/orchard-days-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1季節目にベリーを植えて育て、目標の実りに届くまで",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 19.7,
+        "speed": 1.0,
+        "sha256": "d4df6c80073b7cc47fbea6eea18bc033e94ac6e78323c0fe82dac00c93d74b81",
+        "path": "media/orchard-days-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/orchard-days-main-f16a800-video.gif",
+          "sha256": "63bcf62dd778d07c23813450514f80bc33c8ae54cc20405c2357542f7ee11cf9"
+        }
+      },
+      "artifact_sha256": "66c1e9887be71e40280de19f24d7f3f91521cac593aa0da3a50c69ba2dc2fa6a"
+    },
+    "peg-garden": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。ペグが隣のペグを飛び越える図",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "5988a6a4b96b2f5daf1e816d13f88cc3ed22f2566546f9b110dbbc5b7b663307",
+          "path": "media/peg-garden-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "bffcd2f51a43e668837cd820c191ea0f45ef1f17fe3928281ed7ea9b6b42caba",
+          "path": "media/peg-garden-main-f16a800-help.png"
+        },
+        {
+          "caption": "最初の1手。上の石が中央の穴へ飛び込み、間の石が消えた",
+          "role": "play",
+          "profile": "synthetic-first-jump",
+          "mode": "rom-cassette",
+          "sha256": "346bda1182e426319928006fc9dd3f77da230bb3c7c9e2efa407c7eb2caf60e9",
+          "path": "media/peg-garden-main-f16a800-play.png"
+        },
+        {
+          "caption": "15回飛び越して残り5個でクリア",
+          "role": "goal",
+          "profile": "synthetic-clear",
+          "mode": "rom-cassette",
+          "sha256": "d8a5e6cf230b9caff165e3a6dfbe4721512893ee6e6d2459cdaf3b293f4972e5",
+          "path": "media/peg-garden-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "開始から15回の飛び越しでクリアし、3声のジングルが鳴るまで（音付き）",
+        "profile": "synthetic-clear",
+        "mode": "rom-cassette",
+        "seconds": 16.6,
+        "speed": 1.0,
+        "sha256": "93c113851eb9d793b76853125f1a6103614afb7609487aea1c8321b7240e24dd",
+        "path": "media/peg-garden-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/peg-garden-main-f16a800-video.gif",
+          "sha256": "dce3352c08f2e5d48ec5f32e9972dd96f2a200e2033c99a1bb73f4010693653f"
+        }
+      },
+      "artifact_sha256": "504fcca74b39f606dfcc7a8abd4c25bdb34163c3004d651108e28d294892596c"
+    },
+    "pendulum-port": {
+      "scenes": [
+        {
+          "caption": "タイトル画面",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "25812c126b3978bd6bb7a068b63baba3352ca4f5d271be9aafa37c1189e686b6",
+          "path": "media/pendulum-port-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "95b0ace9cd57637f5ed6a1ed13d58c2f236d950057e021badef8cf234e2a8c5e",
+          "path": "media/pendulum-port-main-f16a800-help.png"
+        },
+        {
+          "caption": "自動デモで振り子が揺れる場面",
+          "role": "play",
+          "profile": "synthetic-demo-play",
+          "mode": "rom-cassette",
+          "sha256": "a6b96e5adb0511d5ddd7b8b5d1e6c2434ea0cb991d616baf5e145310671aeaa7",
+          "path": "media/pendulum-port-main-f16a800-play.png"
+        },
+        {
+          "caption": "6回目の着地で1つ目の航路をクリア",
+          "role": "goal",
+          "profile": "synthetic-demo-clear",
+          "mode": "rom-cassette",
+          "sha256": "92be8c32ee66b7d59ec300ebf1505a1c451292727696e6ec7153888c02d8c944",
+          "path": "media/pendulum-port-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1つ目の航路の自動デモ（6回着地してクリア）",
+        "profile": "synthetic-demo-clear",
+        "mode": "rom-cassette",
+        "seconds": 7.9,
+        "speed": 1.0,
+        "sha256": "7a3f59de76801d22a9b8aba627a73663c3772e790cf5b5fdf207accf70c18a3a",
+        "path": "media/pendulum-port-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/pendulum-port-main-f16a800-video.gif",
+          "sha256": "34ad1a48b0a3b3dce6b022805e9173b53829a1a42abd65376c9dfec2acc6303a"
+        }
+      },
+      "artifact_sha256": "5256d56f7073f7b1ad6a540c5b106473a5cf73cfc27313792613fe279ce7ab12"
+    },
+    "phase-pairs": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。3と7、4と6の札",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "162da5e054c59300384b6f355d81700c4edaf94714632a2ffc08edc02b384d76",
+          "path": "media/phase-pairs-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "d2562b17342e2a4d688087428170e76fdb3563719d8ec0f806398d8730698810",
+          "path": "media/phase-pairs-main-f16a800-help.png"
+        },
+        {
+          "caption": "2組を消した後の盤",
+          "role": "play",
+          "profile": "synthetic-two-pairs",
+          "mode": "rom-cassette",
+          "sha256": "9779189c67be7df1425e842c099b06f4b1683abba5d4e39ba6335c262338597e",
+          "path": "media/phase-pairs-main-f16a800-play.png"
+        },
+        {
+          "caption": "16個すべてを消した1面目のクリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "d0bedf79d6145b22b8ca4f1fc9449b5e03c6bce57aaa9fb83b41c75950d92a86",
+          "path": "media/phase-pairs-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1面目の8組を消してクリアするまで",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 17.8,
+        "speed": 1.0,
+        "sha256": "cbb66b2345ee41d5d8b6059dfd6ff7d770b82b0fb27c8c934d26e0a5366e70a5",
+        "path": "media/phase-pairs-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/phase-pairs-main-f16a800-video.gif",
+          "sha256": "b26e2401f814f167c7d06cbbf1d6c06c27f9e36d0f0af534f13efad1be06889c"
+        }
+      },
+      "artifact_sha256": "4d8467635f1be6d4268df91ddd81fe008bff198ad17053fe32a41d11afac8aec"
+    },
+    "potion-path": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。フラスコ、盤、毒、注文の星",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "8d0f5e68edda632408f106083e595ae79a3ff64d59d2eeb7df015cbac5419b64",
+          "path": "media/potion-path-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "5479d9dfdd8453dc3664af146eb962787493b4129a2ec65f3076b82a3f8599f9",
+          "path": "media/potion-path-main-f16a800-help.png"
+        },
+        {
+          "caption": "1回注いで薬が動いた場面",
+          "role": "play",
+          "profile": "synthetic-first-dose",
+          "mode": "rom-cassette",
+          "sha256": "57cf20790e965f1ad076824e3c10cf862fcc79d54ec6af7581cd6acf2a4a337b",
+          "path": "media/potion-path-main-f16a800-play.png"
+        },
+        {
+          "caption": "薬が注文の星に着いた1注文目のクリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "320daa6d7a27a3bd616a74624de58faa0ee3b4d7d84ef26f3ab919154d4e35fc",
+          "path": "media/potion-path-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1注文目で2種類の材料を注ぎ、薬を星へ届けるまで",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 4.2,
+        "speed": 1.0,
+        "sha256": "5303dfdfbe1104556e2594280ae7543aa2a64ce803884098dbb305342dd90337",
+        "path": "media/potion-path-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/potion-path-main-f16a800-video.gif",
+          "sha256": "01bbde6f6a325ea14182f48cc9419d0909edf9bc0cf4eb5e862c873e2c73bff7"
+        }
+      },
+      "artifact_sha256": "e04e817bc3f6bad216fb322f5c91a8daede728d517139bcc664c3ff0ca70845c"
+    },
+    "prism-trace": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。光源、鏡、受光器をつなぐ光",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "6c189d58c714823f5a1553ea8b49feb3515840cf6088769fd77328f5ee3f3f89",
+          "path": "media/prism-trace-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "1b6b00cba235f51d6db0f33d4b49200f4dcc44568d6b0b1e556a7cf0a536ed39",
+          "path": "media/prism-trace-main-f16a800-help.png"
+        },
+        {
+          "caption": "3枚回して光が伸びた途中",
+          "role": "play",
+          "profile": "synthetic-first-turns",
+          "mode": "rom-cassette",
+          "sha256": "cab13f17532093628de2eba9a0d8f4b0aa4b08eefed1dfc5cb791c8f55ecccd6",
+          "path": "media/prism-trace-main-f16a800-play.png"
+        },
+        {
+          "caption": "光が受光器に届いたクリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "db4726be849d9bcab262717a600b5763afacbffa7e87c2dacf9e402969cca6d7",
+          "path": "media/prism-trace-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "5枚の鏡を回して光を受光器へ届けるまで",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 7.8,
+        "speed": 1.0,
+        "sha256": "0064b3e9866374f54c123dbdc046713c9d2930315db7cb2039a64216a5dcbb2e",
+        "path": "media/prism-trace-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/prism-trace-main-f16a800-video.gif",
+          "sha256": "ea61753fa459d0914ea709a841163e3a13bfef93e15c9ea1a29a9c297e7c58c4"
+        }
+      },
+      "artifact_sha256": "1e7720d05b934c6fd04146b5a56d5c66fb86e0d8ecaccb0ab09d8cc6690579c4"
+    },
+    "quiet-route": {
+      "scenes": [
+        {
+          "caption": "所有ROM/FONTで通常MLOAD/USR後のタイトル画面（画面全体・無加工）",
+          "role": "title",
+          "profile": "local-rom-title",
+          "mode": "rom-cassette",
+          "sha256": "b472d4fe9da99f566b5f0ade1049c2fb3fce5ed12a30e99df75044551c3771a1",
+          "path": "media/quiet-route-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "synthetic-injection",
+          "sha256": "a8ac70f9ec1bb95c0dfc74f89dc359cac0f9bd72c62fec708710bcb0cc56c37b",
+          "path": "media/quiet-route-main-f16a800-help.png"
+        },
+        {
+          "caption": "所有ROM/FONTで通常MLOAD/USR後、1経路目の開始画面（画面全体・無加工）",
+          "role": "play",
+          "profile": "local-rom-play",
+          "mode": "rom-cassette",
+          "sha256": "e0eb40638a75dc96ac1fb198cc0c0d2f5082c89f23e04e7e43fcec9ee31fedd1",
+          "path": "media/quiet-route-main-f16a800-play.png"
+        },
+        {
+          "caption": "所有ROM/FONTで通常MLOAD/USR後、1経路目の機密取得と脱出（画面全体・無加工）",
+          "role": "goal",
+          "profile": "local-rom-goal",
+          "mode": "rom-cassette",
+          "sha256": "79dadd5ab0a20580eeaa887bbc8ff2424bb29c26e27eeaf8c98552c3ed3c8d13",
+          "path": "media/quiet-route-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "所有ROM/FONTで通常MLOAD/USR後、機密取得と1経路目の脱出までを音付きで記録（画面全体・無加工）",
+        "profile": "local-rom-goal",
+        "mode": "rom-cassette",
+        "seconds": 15.2,
+        "speed": 4.0,
+        "sha256": "c0cb0ae410dbc707880b7d8eafd979b16fec95a9df6eb84502a084cce0226d6e",
+        "path": "media/quiet-route-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/quiet-route-main-f16a800-video.gif",
+          "sha256": "4646142d04fe90d7eb82fb08a1cf64d931ed807c2a7d678b6908d8d2360009aa"
+        }
+      },
+      "artifact_sha256": "0c1ef79e72aceedd48f2f0d84155bbd9cc1bb8281d2c41e9fcc0df0d174914cf"
+    },
+    "relic-dive": {
+      "scenes": [
+        {
+          "caption": "所有ROM/FONTでMLOAD/USRしたタイトルと難易度選択。文字はゲーム内の自作字形",
+          "role": "title",
+          "profile": "local-rom-title",
+          "mode": "rom-cassette",
+          "sha256": "a72153755308d8432a86c298c4751d76e52bacfeb709cdc905b0310812fa7491",
+          "path": "media/relic-dive-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "synthetic-injection",
+          "sha256": "35e6f116cecfa75312ef66907de15103bea7e2b1606e40120c2301b1150d9306",
+          "path": "media/relic-dive-main-f16a800-help.png"
+        },
+        {
+          "caption": "1階開始直後。緑の主人公と紫の敵を形と色で識別できる",
+          "role": "play",
+          "profile": "local-rom-play",
+          "mode": "rom-cassette",
+          "sha256": "129e693663f78677728f8e080c507a14b710972e4d783cc34b6f2c796f2698b9",
+          "path": "media/relic-dive-main-f16a800-play.png"
+        },
+        {
+          "caption": "序盤に最初の敵を倒した直後。全階クリアの画面ではない",
+          "role": "goal",
+          "profile": "local-rom-goal",
+          "mode": "rom-cassette",
+          "sha256": "337b383981598364bf9d4e4d4841b5ff38722d1b2233b61c170b7b82a53cece5",
+          "path": "media/relic-dive-main-f16a800-combat.png"
+        }
+      ],
+      "video": {
+        "caption": "通常MLOAD/USR後の序盤の移動と最初の戦闘（実ゲームPCM付き、全階クリアではない）",
+        "profile": "local-rom-goal",
+        "mode": "rom-cassette",
+        "seconds": 27.5,
+        "speed": 1.0,
+        "sha256": "df2f819003ac5b051a988311457e618ce91d9f4e51183364d01ac61e0e1960e3",
+        "path": "media/relic-dive-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/relic-dive-main-f16a800-video.gif",
+          "sha256": "89c0935833c7b809bef12f163d6e4d9ce5855896b7ae3161178d9efe1cd38024"
+        }
+      },
+      "artifact_sha256": "c695e8e9662aea1d84a273e92a38d5bf74a99fb35c67639237e23c45897ac6cb"
+    },
+    "ribbon-snake": {
+      "scenes": [
+        {
+          "caption": "タイトル画面",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "70c537cfae231ffa9767bb91aed743089295770bd59234a8ee54c9776dccd81f",
+          "path": "media/ribbon-snake-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "9432a245e044873f9093d6f0d82395e4df1a00343444c7a8b788ab09d8c7f27c",
+          "path": "media/ribbon-snake-main-f16a800-help.png"
+        },
+        {
+          "caption": "自動デモで餌へ向かうリボン",
+          "role": "play",
+          "profile": "synthetic-demo-play",
+          "mode": "rom-cassette",
+          "sha256": "d286434dc92c31928b2e2337deaa90ac9d00c9383452cea2414d5d7c04ab221e",
+          "path": "media/ribbon-snake-main-f16a800-play.png"
+        },
+        {
+          "caption": "8個目を食べて1つ目の庭をクリア",
+          "role": "goal",
+          "profile": "synthetic-demo-clear",
+          "mode": "rom-cassette",
+          "sha256": "5e028cc11b13c3c87d2a4ae4ba2fb24c955d9297528fdd78010951f6c641c41f",
+          "path": "media/ribbon-snake-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1つ目の庭の自動デモ（8個食べてクリア）",
+        "profile": "synthetic-demo-clear",
+        "mode": "rom-cassette",
+        "seconds": 19.5,
+        "speed": 1.0,
+        "sha256": "29aa51cfc814a00390b5c30c195df326fb9359c3e7456dc689bdff26341d205a",
+        "path": "media/ribbon-snake-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/ribbon-snake-main-f16a800-video.gif",
+          "sha256": "9fbf823004689b71bc6ea6f9e9687c4765b06cab87b2a385d50237a6ae27ca30"
+        }
+      },
+      "artifact_sha256": "91b84a1a791fa44099c8706bf2c528806f8af6a3369a20c5ea8dda0c076d8b61"
+    },
+    "ruin-lexicon": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。柱と石板",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "87b1485cd7b0c71df3d026c18aaa85853cf3dca54151758cb08034c3c70f780b",
+          "path": "media/ruin-lexicon-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "a6553758a172a1a513c8971364f30e4af30e3910a0c6c007c6d79b757dd95170",
+          "path": "media/ruin-lexicon-main-f16a800-help.png"
+        },
+        {
+          "caption": "1回外して、合う和と合わない和に印が付いた場面",
+          "role": "play",
+          "profile": "synthetic-wrong-try",
+          "mode": "rom-cassette",
+          "sha256": "908af5270ee47d42487c080f59e63db715351544ab93881e0c285e6bce6701e2",
+          "path": "media/ruin-lexicon-main-f16a800-play.png"
+        },
+        {
+          "caption": "4文字がすべて合った1碑文目のクリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "1c5043d3a2f8a3607e7417786225973a21f2a44039aa32074e594f74b9c38bf5",
+          "path": "media/ruin-lexicon-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1碑文目の和から数字を割り当てて照合するまで",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 4.5,
+        "speed": 1.0,
+        "sha256": "7f48a29f30ba61dd02703cd9b266785b140ace6d68e4274f90cd54fc1a7d68fc",
+        "path": "media/ruin-lexicon-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/ruin-lexicon-main-f16a800-video.gif",
+          "sha256": "d041670bce82df59d96d1341410da469868a9ac89a56ce9013d11e502101f549"
+        }
+      },
+      "artifact_sha256": "284a385efd380644ceb039f13f3970ff33cfd6e2ff3ffeb955ca09be8cb3a751"
+    },
+    "sand-rescue": {
+      "scenes": [
+        {
+          "caption": "タイトル画面",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "b1af4d1ec064912fb62347ab5e54905732d75ba422fe01a7df8e6acb6cd7dc04",
+          "path": "media/sand-rescue-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "adef6b8d1b99bbb293495ecd65fa5bbe716b3f681723130a950e56d3238a7857",
+          "path": "media/sand-rescue-main-f16a800-help.png"
+        },
+        {
+          "caption": "自動デモで水槽に水がたまる場面",
+          "role": "play",
+          "profile": "synthetic-demo-play",
+          "mode": "rom-cassette",
+          "sha256": "3502b79094f5e5df6e179ad9ad6fe906435c1c6199ceea42203d9b91fdeacb46",
+          "path": "media/sand-rescue-main-f16a800-play.png"
+        },
+        {
+          "caption": "目標点に届いて1面を終える",
+          "role": "goal",
+          "profile": "synthetic-demo-clear",
+          "mode": "rom-cassette",
+          "sha256": "29388b16951666928b04a51e3cb3716797f01dedf0f68be2c2d61278fac2d959",
+          "path": "media/sand-rescue-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1面の自動デモ（水をためて流し目標点へ）",
+        "profile": "synthetic-demo-clear",
+        "mode": "rom-cassette",
+        "seconds": 14.6,
+        "speed": 1.0,
+        "sha256": "f1e01dacb2f0178a2ba0f6050dc92525f346b2f2dda30e115766f88e89aa7254",
+        "path": "media/sand-rescue-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/sand-rescue-main-f16a800-video.gif",
+          "sha256": "426e5d17d6195707b9aa1e48e08f22630cc44499ac32c62f25c0fba5116fcf77"
+        }
+      },
+      "artifact_sha256": "fcb7b5aa4f84374ab42d796f686acb2d747a953bbd1c1ed8d3ca09b11651d3f5"
+    },
+    "seed-merge": {
+      "scenes": [
+        {
+          "caption": "所有ROM/FONTで通常MLOAD/USR後のタイトル画面（画面全体・無加工）",
+          "role": "title",
+          "profile": "local-rom-title",
+          "mode": "rom-cassette",
+          "sha256": "98a902d4a47df972781320755d632c225484ee7602bf889c9fc8e2b7032c042f",
+          "path": "media/seed-merge-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "synthetic-injection",
+          "sha256": "9806b2496607445cb29f199bd018edda3d539ae4ef7c8f85800ffdf9469e0b6e",
+          "path": "media/seed-merge-main-f16a800-help.png"
+        },
+        {
+          "caption": "所有ROM/FONTで通常MLOAD/USR後、4×4盤面の2個の種から開始（画面全体・無加工）",
+          "role": "play",
+          "profile": "local-rom-play",
+          "mode": "rom-cassette",
+          "sha256": "f9a0294f2f8f8fb27f8ead838de378a3ffb16415cc6aee7d08e2a5dd9188a86f",
+          "path": "media/seed-merge-main-f16a800-play.png"
+        },
+        {
+          "caption": "所有ROM/FONTで通常MLOAD/USR後、35手で64に到達した盤面（画面全体・無加工）",
+          "role": "goal",
+          "profile": "local-rom-goal",
+          "mode": "rom-cassette",
+          "sha256": "5fd707cf2cc7581ab35401af5287d96d325b2b4a71c2119de94fb7c0a2c46d94",
+          "path": "media/seed-merge-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "所有ROM/FONTで通常MLOAD/USR後、35手で64に到達するまでを音付きで記録（画面全体・無加工）",
+        "profile": "local-rom-goal",
+        "mode": "rom-cassette",
+        "seconds": 28.3,
+        "speed": 4.0,
+        "sha256": "3168f65173fd11bce1f4905fac6bfacb751a365ab6d96d08bda908eb5c3e374b",
+        "path": "media/seed-merge-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/seed-merge-main-f16a800-video.gif",
+          "sha256": "86d697d7b6b864f8755d067e8d11329fcc6cef938553ad25c4d85db7f4364fbb"
+        }
+      },
+      "artifact_sha256": "888a1512e0256eb646114f565115a29d7dc91a20a97ca45019f565ab508a9dc6"
+    },
+    "shadow-archive": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。帽子・眼鏡・ネクタイの組み合わせの6つの顔",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "dd2f2c7602410f5f4f80e2d1e8f9fda11a8733d6a2efd0d94e93e5f2569f06ac",
+          "path": "media/shadow-archive-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "d1ad2603a9b5f3a88de8bb00d10b2a5d36fac0cb07948bcc2284cd0035d6e1c9",
+          "path": "media/shadow-archive-main-f16a800-help.png"
+        },
+        {
+          "caption": "調書を2冊開き、食い違う容疑者が赤くなった場面",
+          "role": "play",
+          "profile": "synthetic-files",
+          "mode": "rom-cassette",
+          "sha256": "59eb455c649869136b2b787a38a2c64a4e0cebeac677e50453f601355052caa1",
+          "path": "media/shadow-archive-main-f16a800-play.png"
+        },
+        {
+          "caption": "犯人を告発してGOLD DETECTIVEで解決",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "a47b42788fe8f9620ac826781e96c26a29f5f67d020359662cb8c9d2d703090a",
+          "path": "media/shadow-archive-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1件目で調書を2冊開き、犯人を告発してGOLDで解決し、3声のジングルが鳴るまで（音付き）",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 3.1,
+        "speed": 1.0,
+        "sha256": "e6126d3543cbf2c8629d185a13e4efa95951ebc8f55daabd59837b8ebee1350a",
+        "path": "media/shadow-archive-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/shadow-archive-main-f16a800-video.gif",
+          "sha256": "cb8ba63f38506f184237c13203c68991c486e4d89c9843988181d1be6ddcffbe"
+        }
+      },
+      "artifact_sha256": "bc90aa033528f189d2005341374e699acbabc1b9ad53d4ff03f6da2635a62f55"
+    },
+    "side-catch": {
+      "scenes": [
+        {
+          "caption": "所有ROM/FONTでMLOAD/USRした最初のラウンド。文字はゲーム内の自作字形",
+          "role": "title",
+          "profile": "local-rom-title",
+          "mode": "rom-cassette",
+          "sha256": "393335b320b194ddc65394c05147cff64c1b54f35348137d1a89e29bd877ccb0",
+          "path": "media/side-catch-main-f16a800-title.png"
+        },
+        {
+          "caption": "右のtargetを捕獲し、Rで左targetのラウンドに進んだ場面",
+          "role": "play",
+          "profile": "local-rom-play",
+          "mode": "rom-cassette",
+          "sha256": "ac197f8f6a598d13df053c9c9f436bfae9aad97086e2d4180c01e9cc2eaac4f0",
+          "path": "media/side-catch-main-f16a800-play.png"
+        },
+        {
+          "caption": "Dで最初の右targetを捕獲し、累計001を表示した場面",
+          "role": "goal",
+          "profile": "local-rom-goal",
+          "mode": "rom-cassette",
+          "sha256": "26cc7f69f0fc16ee25d1df9ed29d8e7755cded83fbe579452b08d7d1eeafc0a4",
+          "path": "media/side-catch-main-f16a800-goal.png"
+        }
+      ],
+      "video": {
+        "caption": "通常MLOAD/USR後の最初の捕獲と累計表示（実ゲームPCM付き、起動中のBASIC画面と音は除外）",
+        "profile": "local-rom-goal",
+        "mode": "rom-cassette",
+        "seconds": 0.9,
+        "speed": 1.0,
+        "sha256": "fa96e84e1d9a620cb26c6dd4f455965e345147bfe432ac712b7569243f4e8690",
+        "path": "media/side-catch-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/side-catch-main-f16a800-video.gif",
+          "sha256": "eb2404349040594ceabe30a646b00c8e1d654886800202d342e634919425071e"
+        }
+      },
+      "artifact_sha256": "4515fc9929275d99938280e5a854609259e8753f06c3022c2fa59a5306268f6d"
+    },
+    "sigil-deck": {
+      "scenes": [
+        {
+          "caption": "タイトル画面",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "synthetic-injection",
+          "sha256": "bafc3cbf65ec7d5919bd66baae16164acb3e49eacdbe197bc73babb45e41514f",
+          "path": "media/sigil-deck-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "synthetic-injection",
+          "sha256": "a455aa31db645b5dd75b40ef6bdb6457bbe04235d71cecfafb20c8e92592b3e1",
+          "path": "media/sigil-deck-main-f16a800-help.png"
+        },
+        {
+          "caption": "STRIKEで敵に斬りつける場面",
+          "role": "play",
+          "profile": "synthetic-strike",
+          "mode": "synthetic-injection",
+          "sha256": "63d581d0bc2a6dabbaa7486a4716cf4e528393cc7ccbed00e0cc1f96aaf91403",
+          "path": "media/sigil-deck-main-f16a800-play.png"
+        },
+        {
+          "caption": "勝利後に3枚の報酬から選ぶ画面",
+          "role": "play",
+          "profile": "synthetic-first-win",
+          "mode": "synthetic-injection",
+          "sha256": "f3fc3483d105c579dc3ba48ec60d8efbac082b7ccc6007db8c56dd31ac2e000d",
+          "path": "media/sigil-deck-main-f16a800-reward.png"
+        },
+        {
+          "caption": "10戦を勝ち抜いた結果画面",
+          "role": "goal",
+          "profile": "synthetic-victory",
+          "mode": "synthetic-injection",
+          "sha256": "b6a217cb72a6394b70d7fc578f45c7efa9de8eede7054a0a5ee4bc68e92e0a83",
+          "path": "media/sigil-deck-main-f16a800-goal.png"
+        }
+      ],
+      "video": {
+        "caption": "最初の敵ASH WRAITHに勝ち、報酬を選ぶ画面へ（等速）",
+        "profile": "synthetic-first-win",
+        "mode": "synthetic-injection",
+        "seconds": 10.4,
+        "speed": 1.0,
+        "sha256": "2860103ab289e7e4dd0eba3b5676d7642c7d54ef7974687ac84b7dd6ea206333",
+        "path": "media/sigil-deck-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/sigil-deck-main-f16a800-video.gif",
+          "sha256": "55c3175d43e1f532319a190f41a26c3f222b6443e787bea65aaa8bedb31bc3ef"
+        }
+      },
+      "artifact_sha256": "b0fb75743be09dbc6abcc057e01d63e757fb552319c2906dd7b2d6143b92298d"
+    },
+    "star-lance": {
+      "scenes": [
+        {
+          "caption": "タイトル画面",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "b5adff9cdaa3114c2a56228b8eba23e815ef2406c53907f11708678f6cc6a306",
+          "path": "media/star-lance-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "6007798eb094d66765ad5c30a4e47e7b274448f046c4089c5fd7754ace03fe0c",
+          "path": "media/star-lance-main-f16a800-help.png"
+        },
+        {
+          "caption": "自動デモで艦隊を撃つ場面",
+          "role": "play",
+          "profile": "synthetic-demo-play",
+          "mode": "rom-cassette",
+          "sha256": "ad474847f6d7c1222f366212aabbf149ea91e7bef5e9c4edbd3c9d913d21786f",
+          "path": "media/star-lance-main-f16a800-play.png"
+        },
+        {
+          "caption": "18隻を撃ち落として1つ目の波をクリア",
+          "role": "goal",
+          "profile": "synthetic-demo-clear",
+          "mode": "rom-cassette",
+          "sha256": "373c0efe35b45a40cb1ccc2611fa8c9b1ed10994bec3b7b005a63ff56a46a00c",
+          "path": "media/star-lance-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1つ目の波の自動デモ（18隻を撃ち落とす）",
+        "profile": "synthetic-demo-clear",
+        "mode": "rom-cassette",
+        "seconds": 19.2,
+        "speed": 1.0,
+        "sha256": "89384faeed411cbd15d361834b0a08458c8376d6d575fe5475b39fcce99a1508",
+        "path": "media/star-lance-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/star-lance-main-f16a800-video.gif",
+          "sha256": "0e0e40e1d8e847cc6762ff03b678b69429a3782b3d68112b5e1d84baaf492288"
+        }
+      },
+      "artifact_sha256": "f973078f23e989785e011bd1a24c8daa7a7cd51cad1bed3573528305b4cf531b"
+    },
+    "stone-balance": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。3つの山の石",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "1b007b720f792f0721445a2d6d9d4a90441493aca4afd296b8d40f32034140e4",
+          "path": "media/stone-balance-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "e7042c74aec59901d1264d0a4ff51d873fb00eef5be8ebf07cceb0512b903e85",
+          "path": "media/stone-balance-main-f16a800-help.png"
+        },
+        {
+          "caption": "左の山から2個取り、ライバルが1個取った後",
+          "role": "play",
+          "profile": "synthetic-first-move",
+          "mode": "rom-cassette",
+          "sha256": "570e1003f30be30565c3977bc52d13020dd7069dd81a5cbf6007769ff620e53f",
+          "path": "media/stone-balance-main-f16a800-play.png"
+        },
+        {
+          "caption": "最後の石を取って1面クリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "4ccea50c81c3ecdb75331b2dc5820a27d01dd2aa235ff300521ec4ddb7602070",
+          "path": "media/stone-balance-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1面で5手を指し、最後の石を取ってクリアし、3声のジングルが鳴るまで（音付き）",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 13.9,
+        "speed": 1.0,
+        "sha256": "77d9beeb5d0d6ac1a54923e55656d07b807923da2beb26ee130cee43e0b31439",
+        "path": "media/stone-balance-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/stone-balance-main-f16a800-video.gif",
+          "sha256": "5dfc8a99ee71341fb5bc08e020d5099629eafe8fb6d0a22eab323df644a9b3bf"
+        }
+      },
+      "artifact_sha256": "1da68ede0ba406539410a1c4fd24c1fb76b0f59287f1dcfbaf83bf6438129a57"
+    },
+    "tidal-nets": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。波と2つの群れ",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "f386a22866c83391040d400c36f4ff164ef55444b84405c9ddbc6f88484284ed",
+          "path": "media/tidal-nets-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "a63314a545939ab67fe0588039b6dadbae39b117cc4946d86e7d04f5529c352d",
+          "path": "media/tidal-nets-main-f16a800-help.png"
+        },
+        {
+          "caption": "広い網で最初の投網をした後",
+          "role": "play",
+          "profile": "synthetic-first-catch",
+          "mode": "rom-cassette",
+          "sha256": "1976da0d16e4fb45553267f9993f7f83c3ec57effa138088abb6a5f99c070ea3",
+          "path": "media/tidal-nets-main-f16a800-play.png"
+        },
+        {
+          "caption": "漁獲が目標に届いて1回目のクリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "8509af7539eb2ba452ab44bcb9eb6bb8a6ca287e99009e7ba5fba039e6ffc687",
+          "path": "media/tidal-nets-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1回目の漁で9回の投網で目標30に届き、3声のジングルが鳴るまで（音付き）",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 21.0,
+        "speed": 1.0,
+        "sha256": "2c373130d94d912fc013633f38dc9caaaaa74544350bf9bcf7a563d224afebd0",
+        "path": "media/tidal-nets-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/tidal-nets-main-f16a800-video.gif",
+          "sha256": "d197d6ab71f9772b009f8c7be46e7bcc17f18d9f4e4bd27de55e65537462aa42"
+        }
+      },
+      "artifact_sha256": "ded150e7f76a7a93cced2ab038d4f81c54cc746ed185893612a70890fefd96b7"
+    },
+    "tide-bridge": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。水面、橋板、主人公、門",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "dc08f1166fb3f2241010dfa13e859bf86ce46b2bfacb0981315d0e94b32e2dab",
+          "path": "media/tide-bridge-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "2d72124a725b5ce097b33aa346e7c8c814b3eb33be18af12bb506ebaf99af54e",
+          "path": "media/tide-bridge-main-f16a800-help.png"
+        },
+        {
+          "caption": "3本の行を反転した後、5行目を選んだ場面",
+          "role": "play",
+          "profile": "synthetic-first-changes",
+          "mode": "rom-cassette",
+          "sha256": "bc4a5845d0131d4abe66582b3e51fdda42f179f757c71369d16175a45cac0f6c",
+          "path": "media/tide-bridge-main-f16a800-play.png"
+        },
+        {
+          "caption": "道がつながり、主人公が門に着いた1面目のクリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "c839d781bc2bf1ecd6018454123b84c6e29192775578d1fdd0dcedd4fb8b35f8",
+          "path": "media/tide-bridge-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1面目で4本の行・列を反転し、主人公が門まで歩くまで",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 5.5,
+        "speed": 1.0,
+        "sha256": "de83c72062ceacbb4128a6213178da368c265e8ef803ee1a0d18e3de63b412f8",
+        "path": "media/tide-bridge-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/tide-bridge-main-f16a800-video.gif",
+          "sha256": "80e3fed009690bf4e9151fb9ee16963d91abbee69474b2482fdc9eeaecdc0a8c"
+        }
+      },
+      "artifact_sha256": "cc4542b788c6b665cda1234ee676e453200ec4c2ce84648bab59e4396caab347"
+    },
+    "trace-blade": {
+      "scenes": [
+        {
+          "caption": "タイトル画面",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "6901d9a8769a765307b9ae3fefa318e34524779ace3aa481e691920c754bade5",
+          "path": "media/trace-blade-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "184ece5e3c53b729d6b8e3c24d49aaf7c85527352d6b1171c4d1abeb2f250728",
+          "path": "media/trace-blade-main-f16a800-help.png"
+        },
+        {
+          "caption": "計画した経路を刀が走り、標的を斬る場面",
+          "role": "play",
+          "profile": "synthetic-cut-play",
+          "mode": "rom-cassette",
+          "sha256": "0f7832b209760364d63b2cef022e24cefaee1fb46c7c08ed925d41a176610178",
+          "path": "media/trace-blade-main-f16a800-play.png"
+        },
+        {
+          "caption": "経路を計画している場面（通った標的に四隅の印）",
+          "role": "play",
+          "profile": "synthetic-plan",
+          "mode": "rom-cassette",
+          "sha256": "d765b6b327d468b0400555b8e597313503252d10bae3f02b37a01c3c12d2f0c6",
+          "path": "media/trace-blade-main-f16a800-plan.png"
+        },
+        {
+          "caption": "全標的を斬って1つ目の部屋を突破する",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "fd2a2c1006906ae73a6fb60f727aedc01c8ac88cecc55e6440beccdc640941f4",
+          "path": "media/trace-blade-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1つ目の部屋の経路を計画して斬る（等速）",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 5.0,
+        "speed": 1.0,
+        "sha256": "53ae03df2317855bce8433298380aa17e424600960413cd8a68c327db3700386",
+        "path": "media/trace-blade-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/trace-blade-main-f16a800-video.gif",
+          "sha256": "1da02f0895c9ce4dcd35794babc38d90b79a8626dfd6366d00e9dc786ef5c3c9"
+        }
+      },
+      "artifact_sha256": "99e83b90bf7e7a8c4b140cb33b309f175c6af23efe7da3e7b2d6a7b39578dbc0"
+    },
+    "twenty-one": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。スペードのA、ハートのK、伏せ札",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "synthetic-injection",
+          "sha256": "7f8c16d7fa20eef126d1f58443d696535caeca1eca3288455f7935219621dcd4",
+          "path": "media/twenty-one-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "synthetic-injection",
+          "sha256": "28f09625fbfec734652b5b7e1157275ba0ab0d3adb04009416694c984a05a5ac",
+          "path": "media/twenty-one-main-f16a800-help.png"
+        },
+        {
+          "caption": "3回目の勝負の最初の2枚",
+          "role": "play",
+          "profile": "synthetic-first-hands",
+          "mode": "synthetic-injection",
+          "sha256": "43509b93c9dcbe0e4ca7aa877389cea15b4e20aa4a44bc0ff61448a77c32640a",
+          "path": "media/twenty-one-main-f16a800-play.png"
+        },
+        {
+          "caption": "7回を終えて持ち金が12以上になったクリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "synthetic-injection",
+          "sha256": "13a7ec426735951f7b96f02c8043e56c7022d8ff26432f62164ab5d12486306f",
+          "path": "media/twenty-one-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "7回の勝負で持ち金を12以上にするまで",
+        "profile": "synthetic-first-clear",
+        "mode": "synthetic-injection",
+        "seconds": 54.0,
+        "speed": 1.0,
+        "sha256": "be69464c0a6d4e1b1cef5642b8d9b612e5121de0d82077ee22ea2fccfa5cd257",
+        "path": "media/twenty-one-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/twenty-one-main-f16a800-video.gif",
+          "sha256": "e01a343a4d06a6ebb2cb993152f22d2a288b3ae5e8b916dbd1b02408aa77ad5e"
+        }
+      },
+      "artifact_sha256": "2412d97fed281f6e85acf63fb54b803fcac73520252a60f3b719e42b07f6b05e"
+    },
+    "word-foundry": {
+      "scenes": [
+        {
+          "caption": "タイトル画面。CATからDOGへの単語はしご",
+          "role": "title",
+          "profile": "synthetic-title",
+          "mode": "rom-cassette",
+          "sha256": "f5333fef6619e325d024307c045f590354e9040b105d6efc9970046b440a0988",
+          "path": "media/word-foundry-main-f16a800-title.png"
+        },
+        {
+          "caption": "タイトルから開く操作図解",
+          "role": "help",
+          "profile": "synthetic-help",
+          "mode": "rom-cassette",
+          "sha256": "a5fa1e8b6318a1262e0866ef319dcb69abd5d474a9d2b3939a25ce9f0bd76979",
+          "path": "media/word-foundry-main-f16a800-help.png"
+        },
+        {
+          "caption": "CATをCOTに置き換えてVIAに到達。次に選べる単語が緑になる",
+          "role": "play",
+          "profile": "synthetic-via",
+          "mode": "rom-cassette",
+          "sha256": "aba331c1886495440e741c8ccf0eead88de5842fb9f39a476437523cb285b236",
+          "path": "media/word-foundry-main-f16a800-play.png"
+        },
+        {
+          "caption": "5手でPIGに着いて1面クリア",
+          "role": "goal",
+          "profile": "synthetic-first-clear",
+          "mode": "rom-cassette",
+          "sha256": "e83b74a76fd30d507dbe1723ac924290d11335100cdf02c7da2d50b3723d6325",
+          "path": "media/word-foundry-main-f16a800-clear.png"
+        }
+      ],
+      "video": {
+        "caption": "1面でCATからVIAのCOTを通ってPIGまで5手でクリアし、3声のジングルが鳴るまで（音付き）",
+        "profile": "synthetic-first-clear",
+        "mode": "rom-cassette",
+        "seconds": 5.5,
+        "speed": 1.0,
+        "sha256": "b77a89af6e0908ba733f3f7aa5fae34bfd42e2857bd73be51b5a92a0d226b8d2",
+        "path": "media/word-foundry-main-f16a800-video.webm",
+        "inline_preview": {
+          "path": "media/word-foundry-main-f16a800-video.gif",
+          "sha256": "c88b93d6cb75636cbe8988bc15082a04fa58f4d8a16a16faf1c1efa44ae792f7"
+        }
+      },
+      "artifact_sha256": "853d8ca96d8e04ac20edb79ab1983bb956019012498228558d44f83b7a09598e"
+    }
+  }
+}

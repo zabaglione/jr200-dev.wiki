@@ -23,7 +23,35 @@
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=orchard-days&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 画面
+## 最新の画面・動画
+
+[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
+
+<img src="media/orchard-days-main-f16a800-title.png" alt="ORCHARD DAYS — タイトル画面。畝、苗、ベリー、若木、リンゴ、水滴" width="640">
+
+タイトル画面。畝、苗、ベリー、若木、リンゴ、水滴
+
+<img src="media/orchard-days-main-f16a800-help.png" alt="ORCHARD DAYS — タイトルから開く操作図解" width="640">
+
+タイトルから開く操作図解
+
+<img src="media/orchard-days-main-f16a800-play.png" alt="ORCHARD DAYS — リンゴとベリーが育つ畑" width="640">
+
+リンゴとベリーが育つ畑
+
+<img src="media/orchard-days-main-f16a800-clear.png" alt="ORCHARD DAYS — 実りが目標に届いた1季節目のクリア" width="640">
+
+実りが目標に届いた1季節目のクリア
+
+<img src="media/orchard-days-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
+
+[1季節目にベリーを植えて育て、目標の実りに届くまで](media/orchard-days-main-f16a800-video.webm)（ダウンロード、音付きWebM、19.7秒、等速）
+
+撮影方法はローカル実ROMで通常カセット起動です。
+
+## 配布版の画面・動画
+
+### 画面
 
 <img src="media/orchard-days-title.png" alt="ORCHARD DAYS: タイトル画面。畝、苗、ベリー、若木、リンゴ、水滴" width="640">
 
@@ -39,7 +67,7 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-## 動画
+### 動画
 
 [1季節目にベリーを植えて育て、目標の実りに届くまで](media/orchard-days-goal.webm)（WebM、音付き、19.7秒、等速）
 

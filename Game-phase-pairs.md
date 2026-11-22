@@ -23,7 +23,35 @@
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=phase-pairs&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 画面
+## 最新の画面・動画
+
+[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
+
+<img src="media/phase-pairs-main-f16a800-title.png" alt="PHASE PAIRS — タイトル画面。3と7、4と6の札" width="640">
+
+タイトル画面。3と7、4と6の札
+
+<img src="media/phase-pairs-main-f16a800-help.png" alt="PHASE PAIRS — タイトルから開く操作図解" width="640">
+
+タイトルから開く操作図解
+
+<img src="media/phase-pairs-main-f16a800-play.png" alt="PHASE PAIRS — 2組を消した後の盤" width="640">
+
+2組を消した後の盤
+
+<img src="media/phase-pairs-main-f16a800-clear.png" alt="PHASE PAIRS — 16個すべてを消した1面目のクリア" width="640">
+
+16個すべてを消した1面目のクリア
+
+<img src="media/phase-pairs-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
+
+[1面目の8組を消してクリアするまで](media/phase-pairs-main-f16a800-video.webm)（ダウンロード、音付きWebM、17.8秒、等速）
+
+撮影方法はローカル実ROMで通常カセット起動です。
+
+## 配布版の画面・動画
+
+### 画面
 
 <img src="media/phase-pairs-title.png" alt="PHASE PAIRS: タイトル画面。3と7、4と6の札" width="640">
 
@@ -39,7 +67,7 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-## 動画
+### 動画
 
 [1面目の8組を消してクリアするまで](media/phase-pairs-goal.webm)（WebM、音付き、17.8秒、等速）
 

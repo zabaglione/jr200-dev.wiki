@@ -23,7 +23,35 @@
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=word-foundry&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 画面
+## 最新の画面・動画
+
+[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
+
+<img src="media/word-foundry-main-f16a800-title.png" alt="WORD FOUNDRY — タイトル画面。CATからDOGへの単語はしご" width="640">
+
+タイトル画面。CATからDOGへの単語はしご
+
+<img src="media/word-foundry-main-f16a800-help.png" alt="WORD FOUNDRY — タイトルから開く操作図解" width="640">
+
+タイトルから開く操作図解
+
+<img src="media/word-foundry-main-f16a800-play.png" alt="WORD FOUNDRY — CATをCOTに置き換えてVIAに到達。次に選べる単語が緑になる" width="640">
+
+CATをCOTに置き換えてVIAに到達。次に選べる単語が緑になる
+
+<img src="media/word-foundry-main-f16a800-clear.png" alt="WORD FOUNDRY — 5手でPIGに着いて1面クリア" width="640">
+
+5手でPIGに着いて1面クリア
+
+<img src="media/word-foundry-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
+
+[1面でCATからVIAのCOTを通ってPIGまで5手でクリアし、3声のジングルが鳴るまで（音付き）](media/word-foundry-main-f16a800-video.webm)（ダウンロード、音付きWebM、5.5秒、等速）
+
+撮影方法はローカル実ROMで通常カセット起動です。
+
+## 配布版の画面・動画
+
+### 画面
 
 <img src="media/word-foundry-title.png" alt="WORD FOUNDRY: タイトル画面。CATからDOGへの単語はしご" width="640">
 
@@ -39,7 +67,7 @@ CATをCOTに置き換えてVIAに到達。次に選べる単語が緑になる
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-## 動画
+### 動画
 
 [1面でCATからVIAのCOTを通ってPIGまで5手でクリアし、3声のジングルが鳴るまで（音付き）](media/word-foundry-goal.webm)（WebM、音付き、5.5秒、等速）
 

@@ -23,7 +23,35 @@
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=prism-trace&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 画面
+## 最新の画面・動画
+
+[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
+
+<img src="media/prism-trace-main-f16a800-title.png" alt="PRISM TRACE — タイトル画面。光源、鏡、受光器をつなぐ光" width="640">
+
+タイトル画面。光源、鏡、受光器をつなぐ光
+
+<img src="media/prism-trace-main-f16a800-help.png" alt="PRISM TRACE — タイトルから開く操作図解" width="640">
+
+タイトルから開く操作図解
+
+<img src="media/prism-trace-main-f16a800-play.png" alt="PRISM TRACE — 3枚回して光が伸びた途中" width="640">
+
+3枚回して光が伸びた途中
+
+<img src="media/prism-trace-main-f16a800-clear.png" alt="PRISM TRACE — 光が受光器に届いたクリア" width="640">
+
+光が受光器に届いたクリア
+
+<img src="media/prism-trace-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
+
+[5枚の鏡を回して光を受光器へ届けるまで](media/prism-trace-main-f16a800-video.webm)（ダウンロード、音付きWebM、7.8秒、等速）
+
+撮影方法はローカル実ROMで通常カセット起動です。
+
+## 配布版の画面・動画
+
+### 画面
 
 <img src="media/prism-trace-title.png" alt="PRISM TRACE: タイトル画面。光源、鏡、受光器をつなぐ光" width="640">
 
@@ -39,7 +67,7 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-## 動画
+### 動画
 
 [5枚の鏡を回して光を受光器へ届けるまで](media/prism-trace-goal.webm)（WebM、音付き、7.8秒、等速）
 

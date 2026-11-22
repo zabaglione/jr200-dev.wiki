@@ -23,7 +23,35 @@
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=circuit-works&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 画面
+## 最新の画面・動画
+
+[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
+
+<img src="media/circuit-works-main-f16a800-title.png" alt="CIRCUIT WORKS — 所有ROM/FONTで通常MLOAD/USR後、タイトル画面（画面全体・無加工）" width="640">
+
+所有ROM/FONTで通常MLOAD/USR後、タイトル画面（画面全体・無加工）
+
+<img src="media/circuit-works-main-f16a800-help.png" alt="CIRCUIT WORKS — タイトルから開く操作図解" width="640">
+
+タイトルから開く操作図解
+
+<img src="media/circuit-works-main-f16a800-play.png" alt="CIRCUIT WORKS — 所有ROM/FONTで通常MLOAD/USR後、ステージ2の試験中。信号が配線を流れ、真理値表に結果が並ぶ（画面全体・無加工）" width="640">
+
+所有ROM/FONTで通常MLOAD/USR後、ステージ2の試験中。信号が配線を流れ、真理値表に結果が並ぶ（画面全体・無加工）
+
+<img src="media/circuit-works-main-f16a800-clear.png" alt="CIRCUIT WORKS — 所有ROM/FONTで通常MLOAD/USR後、ステージ1で8行すべてが一致（画面全体・無加工）" width="640">
+
+所有ROM/FONTで通常MLOAD/USR後、ステージ1で8行すべてが一致（画面全体・無加工）
+
+<img src="media/circuit-works-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
+
+[所有ROM/FONTで通常MLOAD/USR後、ステージ1の8行試験で全一致するまで（音付き）（画面全体・無加工）](media/circuit-works-main-f16a800-video.webm)（ダウンロード、音付きWebM、6.5秒、等速）
+
+動画の撮影方法はローカル実ROMで通常カセット起動です。操作図解には合成ROMによる撮影を含みます。
+
+## 配布版の画面・動画
+
+### 画面
 
 <img src="media/circuit-works-title.png" alt="CIRCUIT WORKS: 所有ROM/FONTで通常MLOAD/USR後、タイトル画面（画面全体・無加工）" width="640">
 
@@ -39,7 +67,7 @@
 
 所有ROM/FONTをローカルで読み込み、通常MLOAD/USRで実行した固定エミュレータの320×224画面を加工せず記録しました。メーカーFONTの字形が映る場合がありますが、ROM/FONTファイル自体は配布していません。物理JR-200での表示は未確認です。
 
-## 動画
+### 動画
 
 [所有ROM/FONTで通常MLOAD/USR後、ステージ1の8行試験で全一致するまで（音付き）（画面全体・無加工）](media/circuit-works-goal.webm)（WebM、音付き、6.5秒、等速）
 

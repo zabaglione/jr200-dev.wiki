@@ -23,7 +23,35 @@
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=tide-bridge&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 画面
+## 最新の画面・動画
+
+[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
+
+<img src="media/tide-bridge-main-f16a800-title.png" alt="TIDE BRIDGE — タイトル画面。水面、橋板、主人公、門" width="640">
+
+タイトル画面。水面、橋板、主人公、門
+
+<img src="media/tide-bridge-main-f16a800-help.png" alt="TIDE BRIDGE — タイトルから開く操作図解" width="640">
+
+タイトルから開く操作図解
+
+<img src="media/tide-bridge-main-f16a800-play.png" alt="TIDE BRIDGE — 3本の行を反転した後、5行目を選んだ場面" width="640">
+
+3本の行を反転した後、5行目を選んだ場面
+
+<img src="media/tide-bridge-main-f16a800-clear.png" alt="TIDE BRIDGE — 道がつながり、主人公が門に着いた1面目のクリア" width="640">
+
+道がつながり、主人公が門に着いた1面目のクリア
+
+<img src="media/tide-bridge-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
+
+[1面目で4本の行・列を反転し、主人公が門まで歩くまで](media/tide-bridge-main-f16a800-video.webm)（ダウンロード、音付きWebM、5.5秒、等速）
+
+撮影方法はローカル実ROMで通常カセット起動です。
+
+## 配布版の画面・動画
+
+### 画面
 
 <img src="media/tide-bridge-title.png" alt="TIDE BRIDGE: タイトル画面。水面、橋板、主人公、門" width="640">
 
@@ -39,7 +67,7 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-## 動画
+### 動画
 
 [1面目で4本の行・列を反転し、主人公が門まで歩くまで](media/tide-bridge-goal.webm)（WebM、音付き、5.5秒、等速）
 

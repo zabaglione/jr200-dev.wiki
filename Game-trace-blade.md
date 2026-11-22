@@ -23,7 +23,39 @@
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=trace-blade&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 画面
+## 最新の画面・動画
+
+[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
+
+<img src="media/trace-blade-main-f16a800-title.png" alt="TRACE BLADE — タイトル画面" width="640">
+
+タイトル画面
+
+<img src="media/trace-blade-main-f16a800-help.png" alt="TRACE BLADE — タイトルから開く操作図解" width="640">
+
+タイトルから開く操作図解
+
+<img src="media/trace-blade-main-f16a800-play.png" alt="TRACE BLADE — 計画した経路を刀が走り、標的を斬る場面" width="640">
+
+計画した経路を刀が走り、標的を斬る場面
+
+<img src="media/trace-blade-main-f16a800-plan.png" alt="TRACE BLADE — 経路を計画している場面（通った標的に四隅の印）" width="640">
+
+経路を計画している場面（通った標的に四隅の印）
+
+<img src="media/trace-blade-main-f16a800-clear.png" alt="TRACE BLADE — 全標的を斬って1つ目の部屋を突破する" width="640">
+
+全標的を斬って1つ目の部屋を突破する
+
+<img src="media/trace-blade-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
+
+[1つ目の部屋の経路を計画して斬る（等速）](media/trace-blade-main-f16a800-video.webm)（ダウンロード、音付きWebM、5秒、等速）
+
+撮影方法はローカル実ROMで通常カセット起動です。
+
+## 配布版の画面・動画
+
+### 画面
 
 <img src="media/trace-blade-title.png" alt="TRACE BLADE: タイトル画面" width="640">
 
@@ -43,7 +75,7 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-## 動画
+### 動画
 
 [1つ目の部屋の経路を計画して斬る（等速）](media/trace-blade-goal.webm)（WebM、音付き、5.0秒、等速）
 

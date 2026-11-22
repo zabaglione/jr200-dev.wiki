@@ -23,7 +23,35 @@
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=sand-rescue&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 画面
+## 最新の画面・動画
+
+[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
+
+<img src="media/sand-rescue-main-f16a800-title.png" alt="SAND RESCUE — タイトル画面" width="640">
+
+タイトル画面
+
+<img src="media/sand-rescue-main-f16a800-help.png" alt="SAND RESCUE — タイトルから開く操作図解" width="640">
+
+タイトルから開く操作図解
+
+<img src="media/sand-rescue-main-f16a800-play.png" alt="SAND RESCUE — 自動デモで水槽に水がたまる場面" width="640">
+
+自動デモで水槽に水がたまる場面
+
+<img src="media/sand-rescue-main-f16a800-clear.png" alt="SAND RESCUE — 目標点に届いて1面を終える" width="640">
+
+目標点に届いて1面を終える
+
+<img src="media/sand-rescue-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
+
+[1面の自動デモ（水をためて流し目標点へ）](media/sand-rescue-main-f16a800-video.webm)（ダウンロード、音付きWebM、14.6秒、等速）
+
+撮影方法はローカル実ROMで通常カセット起動です。
+
+## 配布版の画面・動画
+
+### 画面
 
 <img src="media/sand-rescue-title.png" alt="SAND RESCUE: タイトル画面" width="640">
 
@@ -39,7 +67,7 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-## 動画
+### 動画
 
 [1面の自動デモ（水をためて流し目標点へ）](media/sand-rescue-goal.webm)（WebM、音付き、14.6秒、等速）
 

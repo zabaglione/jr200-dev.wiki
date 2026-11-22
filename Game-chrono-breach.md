@@ -23,7 +23,39 @@
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=chrono-breach&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 画面
+## 最新の画面・動画
+
+[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
+
+<img src="media/chrono-breach-main-f16a800-title.png" alt="CHRONO BREACH — タイトル画面" width="640">
+
+タイトル画面
+
+<img src="media/chrono-breach-main-f16a800-help.png" alt="CHRONO BREACH — タイトルから開く操作図解" width="640">
+
+タイトルから開く操作図解
+
+<img src="media/chrono-breach-main-f16a800-play.png" alt="CHRONO BREACH — 射線をかわして撃ち、衛兵を倒した場面" width="640">
+
+射線をかわして撃ち、衛兵を倒した場面
+
+<img src="media/chrono-breach-main-f16a800-menu.png" alt="CHRONO BREACH — 戦術メニューで照準を選ぶ場面" width="640">
+
+戦術メニューで照準を選ぶ場面
+
+<img src="media/chrono-breach-main-f16a800-goal.png" alt="CHRONO BREACH — 20区画すべてを突破する" width="640">
+
+20区画すべてを突破する
+
+<img src="media/chrono-breach-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
+
+[最初の区画FIRST CONTACTを突破する（11行動、等速）](media/chrono-breach-main-f16a800-video.webm)（ダウンロード、音付きWebM、5.3秒、等速）
+
+撮影方法は合成ROMで再現した操作です。
+
+## 配布版の画面・動画
+
+### 画面
 
 <img src="media/chrono-breach-title.png" alt="CHRONO BREACH: タイトル画面" width="640">
 
@@ -43,7 +75,7 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-## 動画
+### 動画
 
 [最初の区画FIRST CONTACTを突破する（11行動、等速）](media/chrono-breach-goal.webm)（WebM、音付き、5.3秒、等速）
 

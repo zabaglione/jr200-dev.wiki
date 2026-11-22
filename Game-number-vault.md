@@ -23,7 +23,35 @@
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=number-vault&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 画面
+## 最新の画面・動画
+
+[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
+
+<img src="media/number-vault-main-f16a800-title.png" alt="NUMBER VAULT — タイトル画面。金庫の扉" width="640">
+
+タイトル画面。金庫の扉
+
+<img src="media/number-vault-main-f16a800-help.png" alt="NUMBER VAULT — タイトルから開く操作図解" width="640">
+
+タイトルから開く操作図解
+
+<img src="media/number-vault-main-f16a800-play.png" alt="NUMBER VAULT — 2回試した記録。EXACTとNEARが右に並ぶ" width="640">
+
+2回試した記録。EXACTとNEARが右に並ぶ
+
+<img src="media/number-vault-main-f16a800-clear.png" alt="NUMBER VAULT — 4桁が合って扉が開き、1面クリア" width="640">
+
+4桁が合って扉が開き、1面クリア
+
+<img src="media/number-vault-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
+
+[1面で矛盾しない番号を順に試し、扉を開けて3声のジングルが鳴るまで（音付き）](media/number-vault-main-f16a800-video.webm)（ダウンロード、音付きWebM、9.4秒、等速）
+
+撮影方法は合成ROMで再現した操作です。
+
+## 配布版の画面・動画
+
+### 画面
 
 <img src="media/number-vault-title.png" alt="NUMBER VAULT: タイトル画面。金庫の扉" width="640">
 
@@ -39,7 +67,7 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-## 動画
+### 動画
 
 [1面で矛盾しない番号を順に試し、扉を開けて3声のジングルが鳴るまで（音付き）](media/number-vault-goal.webm)（WebM、音付き、9.4秒、等速）
 

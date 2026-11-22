@@ -23,7 +23,35 @@
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=cargo-balance&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 画面
+## 最新の画面・動画
+
+[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
+
+<img src="media/cargo-balance-main-f16a800-title.png" alt="CARGO BALANCE — タイトル画面。重さ別の色の木箱とクレーン" width="640">
+
+タイトル画面。重さ別の色の木箱とクレーン
+
+<img src="media/cargo-balance-main-f16a800-help.png" alt="CARGO BALANCE — タイトルから開く操作図解" width="640">
+
+タイトルから開く操作図解
+
+<img src="media/cargo-balance-main-f16a800-play.png" alt="CARGO BALANCE — 最初の4個を外側の船倉へ積んだ後" width="640">
+
+最初の4個を外側の船倉へ積んだ後
+
+<img src="media/cargo-balance-main-f16a800-clear.png" alt="CARGO BALANCE — 12個を積み終えて1航海目のクリア" width="640">
+
+12個を積み終えて1航海目のクリア
+
+<img src="media/cargo-balance-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
+
+[1航海目の12個を積み終えて出航するまで](media/cargo-balance-main-f16a800-video.webm)（ダウンロード、音付きWebM、15秒、等速）
+
+撮影方法はローカル実ROMで通常カセット起動です。
+
+## 配布版の画面・動画
+
+### 画面
 
 <img src="media/cargo-balance-title.png" alt="CARGO BALANCE: タイトル画面。重さ別の色の木箱とクレーン" width="640">
 
@@ -39,7 +67,7 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-## 動画
+### 動画
 
 [1航海目の12個を積み終えて出航するまで](media/cargo-balance-goal.webm)（WebM、音付き、15.0秒、等速）
 

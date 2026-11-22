@@ -23,7 +23,31 @@
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=side-catch&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 画面
+## 最新の画面・動画
+
+[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
+
+<img src="media/side-catch-main-f16a800-title.png" alt="SIDE CATCH — 所有ROM/FONTでMLOAD/USRした最初のラウンド。文字はゲーム内の自作字形" width="640">
+
+所有ROM/FONTでMLOAD/USRした最初のラウンド。文字はゲーム内の自作字形
+
+<img src="media/side-catch-main-f16a800-play.png" alt="SIDE CATCH — 右のtargetを捕獲し、Rで左targetのラウンドに進んだ場面" width="640">
+
+右のtargetを捕獲し、Rで左targetのラウンドに進んだ場面
+
+<img src="media/side-catch-main-f16a800-goal.png" alt="SIDE CATCH — Dで最初の右targetを捕獲し、累計001を表示した場面" width="640">
+
+Dで最初の右targetを捕獲し、累計001を表示した場面
+
+<img src="media/side-catch-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
+
+[通常MLOAD/USR後の最初の捕獲と累計表示（実ゲームPCM付き、起動中のBASIC画面と音は除外）](media/side-catch-main-f16a800-video.webm)（ダウンロード、音付きWebM、0.9秒、等速）
+
+撮影方法はローカル実ROMで通常カセット起動です。
+
+## 配布版の画面・動画
+
+### 画面
 
 <img src="media/side-catch-title.png" alt="SIDE CATCH: 所有ROM/FONTでMLOAD/USRした最初のラウンド。文字はゲーム内の自作字形" width="640">
 
@@ -39,7 +63,7 @@ Dで最初の右targetを捕獲し、累計001を表示した場面
 
 所有ROM/FONTをローカルで読み込み、通常MLOAD/USRで実行した固定エミュレータの320×224画面を加工せず記録しました。メーカーFONTの字形が映る場合がありますが、ROM/FONTファイル自体は配布していません。物理JR-200での表示は未確認です。
 
-## 動画
+### 動画
 
 [通常MLOAD/USR後の最初の捕獲と累計表示（実ゲームPCM付き、起動中のBASIC画面と音は除外）](media/side-catch-goal.webm)（WebM、音付き、0.9秒、等速）
 

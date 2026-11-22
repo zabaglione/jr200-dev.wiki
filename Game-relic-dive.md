@@ -23,7 +23,35 @@
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=relic-dive&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 画面
+## 最新の画面・動画
+
+[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
+
+<img src="media/relic-dive-main-f16a800-title.png" alt="RELIC DIVE — 所有ROM/FONTでMLOAD/USRしたタイトルと難易度選択。文字はゲーム内の自作字形" width="640">
+
+所有ROM/FONTでMLOAD/USRしたタイトルと難易度選択。文字はゲーム内の自作字形
+
+<img src="media/relic-dive-main-f16a800-help.png" alt="RELIC DIVE — タイトルから開く操作図解" width="640">
+
+タイトルから開く操作図解
+
+<img src="media/relic-dive-main-f16a800-play.png" alt="RELIC DIVE — 1階開始直後。緑の主人公と紫の敵を形と色で識別できる" width="640">
+
+1階開始直後。緑の主人公と紫の敵を形と色で識別できる
+
+<img src="media/relic-dive-main-f16a800-combat.png" alt="RELIC DIVE — 序盤に最初の敵を倒した直後。全階クリアの画面ではない" width="640">
+
+序盤に最初の敵を倒した直後。全階クリアの画面ではない
+
+<img src="media/relic-dive-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
+
+[通常MLOAD/USR後の序盤の移動と最初の戦闘（実ゲームPCM付き、全階クリアではない）](media/relic-dive-main-f16a800-video.webm)（ダウンロード、音付きWebM、27.5秒、等速）
+
+動画の撮影方法はローカル実ROMで通常カセット起動です。操作図解には合成ROMによる撮影を含みます。
+
+## 配布版の画面・動画
+
+### 画面
 
 <img src="media/relic-dive-title.png" alt="RELIC DIVE: 所有ROM/FONTでMLOAD/USRしたタイトルと難易度選択。文字はゲーム内の自作字形" width="640">
 
@@ -39,7 +67,7 @@
 
 所有ROM/FONTをローカルで読み込み、通常MLOAD/USRで実行した固定エミュレータの320×224画面を加工せず記録しました。メーカーFONTの字形が映る場合がありますが、ROM/FONTファイル自体は配布していません。物理JR-200での表示は未確認です。
 
-## 動画
+### 動画
 
 [通常MLOAD/USR後の序盤の移動と最初の戦闘（実ゲームPCM付き、全階クリアではない）](media/relic-dive-goal.webm)（WebM、音付き、15.6秒、等速）
 

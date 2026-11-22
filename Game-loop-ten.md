@@ -23,7 +23,35 @@
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=loop-ten&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 画面
+## 最新の画面・動画
+
+[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
+
+<img src="media/loop-ten-main-f16a800-title.png" alt="LOOP TEN — タイトル画面" width="640">
+
+タイトル画面
+
+<img src="media/loop-ten-main-f16a800-help.png" alt="LOOP TEN — タイトルから開く操作図解" width="640">
+
+タイトルから開く操作図解
+
+<img src="media/loop-ten-main-f16a800-play.png" alt="LOOP TEN — 自動デモで封印へ向かう場面" width="640">
+
+自動デモで封印へ向かう場面
+
+<img src="media/loop-ten-main-f16a800-goal.png" alt="LOOP TEN — 12番目の封印を点灯させ、ループから脱出する" width="640">
+
+12番目の封印を点灯させ、ループから脱出する
+
+<img src="media/loop-ten-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
+
+[自動デモで12の封印を点灯させて脱出する（等速）](media/loop-ten-main-f16a800-video.webm)（ダウンロード、音付きWebM、32秒、等速）
+
+撮影方法はローカル実ROMで通常カセット起動です。
+
+## 配布版の画面・動画
+
+### 画面
 
 <img src="media/loop-ten-title.png" alt="LOOP TEN: タイトル画面" width="640">
 
@@ -39,7 +67,7 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-## 動画
+### 動画
 
 [自動デモで12の封印を点灯させて脱出する（等速）](media/loop-ten-goal.webm)（WebM、音付き、32.0秒、等速）
 

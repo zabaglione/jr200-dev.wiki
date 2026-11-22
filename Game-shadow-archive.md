@@ -23,7 +23,35 @@
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=shadow-archive&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 画面
+## 最新の画面・動画
+
+[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
+
+<img src="media/shadow-archive-main-f16a800-title.png" alt="SHADOW ARCHIVE — タイトル画面。帽子・眼鏡・ネクタイの組み合わせの6つの顔" width="640">
+
+タイトル画面。帽子・眼鏡・ネクタイの組み合わせの6つの顔
+
+<img src="media/shadow-archive-main-f16a800-help.png" alt="SHADOW ARCHIVE — タイトルから開く操作図解" width="640">
+
+タイトルから開く操作図解
+
+<img src="media/shadow-archive-main-f16a800-play.png" alt="SHADOW ARCHIVE — 調書を2冊開き、食い違う容疑者が赤くなった場面" width="640">
+
+調書を2冊開き、食い違う容疑者が赤くなった場面
+
+<img src="media/shadow-archive-main-f16a800-clear.png" alt="SHADOW ARCHIVE — 犯人を告発してGOLD DETECTIVEで解決" width="640">
+
+犯人を告発してGOLD DETECTIVEで解決
+
+<img src="media/shadow-archive-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
+
+[1件目で調書を2冊開き、犯人を告発してGOLDで解決し、3声のジングルが鳴るまで（音付き）](media/shadow-archive-main-f16a800-video.webm)（ダウンロード、音付きWebM、3.1秒、等速）
+
+撮影方法はローカル実ROMで通常カセット起動です。
+
+## 配布版の画面・動画
+
+### 画面
 
 <img src="media/shadow-archive-title.png" alt="SHADOW ARCHIVE: タイトル画面。帽子・眼鏡・ネクタイの組み合わせの6つの顔" width="640">
 
@@ -39,7 +67,7 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-## 動画
+### 動画
 
 [1件目で調書を2冊開き、犯人を告発してGOLDで解決し、3声のジングルが鳴るまで（音付き）](media/shadow-archive-goal.webm)（WebM、音付き、3.1秒、等速）
 
