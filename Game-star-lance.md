@@ -2,21 +2,26 @@
 
 [Home](Home) › [アクション](Genre-Action) › STAR LANCE
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 左右に行進しながら迫る18隻の艦隊を、軽い弾と重い弾で撃ち落とすシューティングゲームです。全6波です。JR100devの`STAR LANCE 4.0.0`（`games/star_lance/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。艦隊の行進と降下、装甲のある前列、狙って撃つ敵の充填と誘導弾（3波目から3発）、軽い弾・重い弾、武器の熱と過熱、撃つ直前の敵を倒したときの冷却、船体とシールドは上流と同じで、上流の1 tickをこの版の1 tickとして移しています。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/star-lance/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `star-lance.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `d11120711eb72ca10623c6f3a5f9e7885e2974397346e53f503a70ebcba58f8a` |
+| Package SHA-256 | `9226a1dd73a4c06a136c80ade07da33f46162a9df7c7fb0953500f16ee926075` |
+| 起動 | `star-lance.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/star-lance-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/star-lance/0.1.0/star-lance.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=star-lance&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面
 
-<img src="media/star-lance.png" alt="STAR LANCE: 自動デモで艦隊を撃つ場面" width="640">
+<img src="media/star-lance-play.png" alt="STAR LANCE: 自動デモで艦隊を撃つ場面" width="640">
 
 自動デモで艦隊を撃つ場面
 
@@ -129,7 +134,7 @@ tickとキーの時間関係はcycleに依存するため、ルールの一致�
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始直後の状態、`A`押し続けでの左端までの移動、無操作での撃墜と原因表示、やり直し、自己試験（34件のfixtureと6波の通し遊び）、自動デモでの1波目のクリア、BASIC復帰を確認。タイトル曲とクリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施（キーボードMCUの走査手順は固定エミュレータの実装に基づく） |
 
 ### ライセンス
@@ -143,8 +148,13 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 10 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `bf63de40a78324457c379d6a9959c52483d15623fdb198721aec7dd7e41c7753`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

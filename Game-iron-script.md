@@ -2,21 +2,26 @@
 
 [Home](Home) › [タクティクス](Genre-Tactics) › IRON SCRIPT
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 8種類の命令を並べてロボットのプログラムを組み、扉・見張り・レーザーを越えて端末（ひし形）まで動かすパズルです。全24部屋です。JR100devの`IRON SCRIPT 2.0.1`（`games/iron_script/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。24部屋（上流`levels.json`）、12枠のプログラム、1 tickに1命令の実行、扉とスイッチ、見張りと装甲の見張り、1手ごとに切り替わるレーザー、直前2命令の繰り返し（L）、止まった理由は上流と同じです。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [タクティクス](Genre-Tactics) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/iron-script/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `iron-script.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `90125c5f56abb7e699865e5da93055ca49423493b00ea24b3313f5742b551035` |
+| Package SHA-256 | `3d6380ed499079f9181f97299c0abe0b0890b2db837bb86ad18d9e5dfd7a3515` |
+| 起動 | `iron-script.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/iron-script-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/iron-script/0.1.0/iron-script.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=iron-script&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面
 
-<img src="media/iron-script.png" alt="IRON SCRIPT: 自動デモでプログラムを実行する場面" width="640">
+<img src="media/iron-script-play.png" alt="IRON SCRIPT: 自動デモでプログラムを実行する場面" width="640">
 
 自動デモでプログラムを実行する場面
 
@@ -123,7 +128,7 @@
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始直後の状態、命令の編集、空のプログラムの実行と`PROGRAM ENDED`、やり直し確認、自己試験（31件のfixtureと24部屋の打ち込み・実行）、自動デモでの1部屋目のクリア、BASIC復帰を確認。タイトル曲とクリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -137,8 +142,13 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 10 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `3efd82cc26e580855cf52b3e5685c24eac73133f81055996a88c2b9ed5fda5cd`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

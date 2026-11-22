@@ -2,21 +2,26 @@
 
 [Home](Home) › [アクション](Genre-Action) › LUNAR TOUCHDOWN
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 噴射と左右の操作で着陸船を降ろし、速さ2以下で着陸台に降り立つアクションゲームです。全6か所の着陸地です。JR100devの`LUNAR TOUCHDOWN 2.0.0`（`games/lunar_touchdown/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。重力（3 tickごとに落下速度+1、最大5）、噴射と燃料、2か所目からの横風、広い台と`*`の狭い台、着陸速度の条件、得点は上流と同じで、上流の1 tickをこの版の1 tickとして移しています。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/lunar-touchdown/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `lunar-touchdown.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `13da9b60d160434652aa7b2ae66313c7855f922643675538d451b806f38d1d67` |
+| Package SHA-256 | `739b44ea62e536ce7e4ca1b7611296db45a13f7ac0f6467de4da84dccfea4608` |
+| 起動 | `lunar-touchdown.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/lunar-touchdown-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/lunar-touchdown/0.1.0/lunar-touchdown.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=lunar-touchdown&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面
 
-<img src="media/lunar-touchdown.png" alt="LUNAR TOUCHDOWN: 自動デモで降下中の着陸船" width="640">
+<img src="media/lunar-touchdown-play.png" alt="LUNAR TOUCHDOWN: 自動デモで降下中の着陸船" width="640">
 
 自動デモで降下中の着陸船
 
@@ -122,7 +127,7 @@ tickとキーの時間関係はcycleに依存するため、ルールの一致�
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始直後の状態、左右の操作、無操作での墜落と原因表示、やり直し、自己試験（23件のfixtureと6か所の通し遊び）、自動デモでの1か所目の着陸、BASIC復帰を確認。タイトル曲とクリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -136,8 +141,13 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 10 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `bd02fb77215aaf31779f18bdffbca7fab9dd5ba8739acff708d85ef2570c5d8c`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

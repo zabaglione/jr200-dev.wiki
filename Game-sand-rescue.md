@@ -2,21 +2,26 @@
 
 [Home](Home) › [タクティクス](Genre-Tactics) › SAND RESCUE
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 砂漠の畑で、少しずつたまる水槽の水を3本の水路（A・B・C）のどれかへ流し、作物を実らせる水やりのゲームです。全6面です。JR100devの`SAND RESCUE 2.0.0`（`games/sand_rescue/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。面ごとの水路の表（近い作物・遠い作物の必要量、ひび割れの吸水量、位置）、水槽の補給と溢れ、ひび割れでの損失、面の目標点、残った水と合計点の次の面への持ち越し、最終面の勲章は上流と同じで、上流の1 tickをこの版の1 tickとして移しています。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [タクティクス](Genre-Tactics) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/sand-rescue/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `sand-rescue.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `ee8544b769df5ed9ad42d631ce6a0925330c576f52890b538b9ce40b6643368d` |
+| Package SHA-256 | `b08207c6bf686d886821a75efd9b98958481c01d18a5910ccf5723b86735c935` |
+| 起動 | `sand-rescue.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/sand-rescue-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/sand-rescue/0.1.0/sand-rescue.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=sand-rescue&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面
 
-<img src="media/sand-rescue.png" alt="SAND RESCUE: 自動デモで水槽に水がたまる場面" width="640">
+<img src="media/sand-rescue-play.png" alt="SAND RESCUE: 自動デモで水槽に水がたまる場面" width="640">
 
 自動デモで水槽に水がたまる場面
 
@@ -129,7 +134,7 @@ tickとキーの時間関係はcycleに依存するため、ルールの一致�
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始直後の状態、水門の選択、水槽を溢れさせて貯水を使い切り1回だけ流したときの失敗（11点）と原因表示、やり直し、自己試験（21件のfixtureと6面の通し遊び）、自動デモでの1面のクリア、BASIC復帰を確認。タイトル曲とクリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -143,8 +148,13 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 10 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `a0ae06b90d69f48277630fbd56239c827210fc3f097e245548431fdbab946d9e`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

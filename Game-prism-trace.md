@@ -2,21 +2,26 @@
 
 [Home](Home) › [パズル](Genre-Puzzle) › PRISM TRACE
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 7×7の盤にある6枚の鏡の向きを変え、左から入る光を右上の受光器へ届けるパズルです。1面です。JR100devの`PRISM TRACE 1.6.1`（`games/prism_trace/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。鏡の配置、光の進み方と反射、同じ入り方を2度たどったら止まる規則、受光器は上流と同じです。光の線は上流の`src/optics.asm`（JR-100の文字の組み合わせ）ではなく、JR-200の色付きタイルで描きます。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/prism-trace/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `prism-trace.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `63636f604f08773a8cff8ac7647f48ced0db9b85aa8337ab072da7efd13bfc15` |
+| Package SHA-256 | `46d84d4053b1db005dd654321c3905b37296f92d7fdf083e4e357426d342a50a` |
+| 起動 | `prism-trace.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/prism-trace-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/prism-trace/0.1.0/prism-trace.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=prism-trace&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面。光源、鏡、受光器をつなぐ光
 
-<img src="media/prism-trace.png" alt="PRISM TRACE: 3枚回して光が伸びた途中" width="640">
+<img src="media/prism-trace-play.png" alt="PRISM TRACE: 3枚回して光が伸びた途中" width="640">
 
 3枚回して光が伸びた途中
 
@@ -109,7 +114,7 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始、カーソル移動と鏡のないマス、3枚回した途中、同じ鏡を2回回して元に戻る、5枚目でのクリア、全面クリア、やり直し確認、BASIC復帰を確認。タイトル曲とクリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -123,8 +128,13 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 10 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `d0255c8b896f0cbea49d82a5f100b58ba8c51d27c62e17fc2320f5d6cf677607`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

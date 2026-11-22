@@ -6,6 +6,15 @@
 
 ## 公開作品
 
+### [CHRONO BREACH](Game-chrono-breach)
+
+<a href="Game-chrono-breach"><img src="media/chrono-breach.png" alt="CHRONO BREACHのゲーム画面" width="320"></a>
+
+動いたときだけ時間が進む、20区画の戦術パズルです。
+
+- ジャンル: [タクティクス](Genre-Tactics) / 版: `0.1.0` / 状態: 公開
+- [遊び方と画面](Game-chrono-breach) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=chrono-breach&launch=1)
+
 ### [CIRCUIT WORKS](Game-circuit-works)
 
 <a href="Game-circuit-works"><img src="media/circuit-works.png" alt="CIRCUIT WORKSのゲーム画面" width="320"></a>
@@ -15,27 +24,14 @@
 - ジャンル: [タクティクス](Genre-Tactics) / 版: `0.1.0` / 状態: 公開
 - [遊び方と画面](Game-circuit-works) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=circuit-works&launch=1)
 
-## 開発中（CJR未公開）
-
-> 公開作品ではありません。CJRとパッケージは配布していません。
-
-### [CHRONO BREACH](Game-chrono-breach)
-
-<a href="Game-chrono-breach"><img src="media/chrono-breach.png" alt="CHRONO BREACHのゲーム画面" width="320"></a>
-
-動いたときだけ時間が進む、20区画の戦術パズルです。
-
-- ジャンル: [タクティクス](Genre-Tactics) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
-- [遊び方と画面](Game-chrono-breach)
-
 ### [IRON SCRIPT](Game-iron-script)
 
 <a href="Game-iron-script"><img src="media/iron-script.png" alt="IRON SCRIPTのゲーム画面" width="320"></a>
 
 8種類の命令を並べてロボットのプログラムを組み、扉・見張り・レーザーを越えて端末（ひし形）まで動かすパズルです。
 
-- ジャンル: [タクティクス](Genre-Tactics) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
-- [遊び方と画面](Game-iron-script)
+- ジャンル: [タクティクス](Genre-Tactics) / 版: `0.1.0` / 状態: 公開
+- [遊び方と画面](Game-iron-script) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=iron-script&launch=1)
 
 ### [METRO WEAVE](Game-metro-weave)
 
@@ -43,8 +39,8 @@
 
 2つの分岐器と停止信号を操り、次々に来る列車を行き先の駅（A・B・C）へ届ける配車のゲームです。
 
-- ジャンル: [タクティクス](Genre-Tactics) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
-- [遊び方と画面](Game-metro-weave)
+- ジャンル: [タクティクス](Genre-Tactics) / 版: `0.1.0` / 状態: 公開
+- [遊び方と画面](Game-metro-weave) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=metro-weave&launch=1)
 
 ### [SAND RESCUE](Game-sand-rescue)
 
@@ -52,5 +48,5 @@
 
 砂漠の畑で、少しずつたまる水槽の水を3本の水路（A・B・C）のどれかへ流し、作物を実らせる水やりのゲームです。
 
-- ジャンル: [タクティクス](Genre-Tactics) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
-- [遊び方と画面](Game-sand-rescue)
+- ジャンル: [タクティクス](Genre-Tactics) / 版: `0.1.0` / 状態: 公開
+- [遊び方と画面](Game-sand-rescue) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=sand-rescue&launch=1)

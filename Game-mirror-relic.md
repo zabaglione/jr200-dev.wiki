@@ -2,21 +2,26 @@
 
 [Home](Home) › [探索](Genre-Exploration) › MIRROR RELIC
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 縦横の壁で4つに区切られた広間を歩き、鏡の回転で位置を移しながら、3つの遺物を合った位相（A〜D）で拾って出口へ向かう探索パズルです。全6広間です。JR100devの`MIRROR RELIC 3.0.0`（`games/mirror_relic/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。広間の形、通路、遺物の位置と位相、回転の規則、20回の上限は上流と同じです。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [探索](Genre-Exploration) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/mirror-relic/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `mirror-relic.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `ff301c4ef9e342438093b2d24d85f38c08a93bcc0b3c62b98f71e75130f82f05` |
+| Package SHA-256 | `49a1978d5a0135bc8523856dd3d38987df7e166bb93f051d86db683031058624` |
+| 起動 | `mirror-relic.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/mirror-relic-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/mirror-relic/0.1.0/mirror-relic.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=mirror-relic&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面。壁、遺物、探検者、出口の並び
 
-<img src="media/mirror-relic.png" alt="MIRROR RELIC: 時計回りに回転して位相Bの遺物を拾った場面" width="640">
+<img src="media/mirror-relic-play.png" alt="MIRROR RELIC: 時計回りに回転して位相Bの遺物を拾った場面" width="640">
 
 時計回りに回転して位相Bの遺物を拾った場面
 
@@ -117,7 +122,7 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始、壁、回転の往復、最初の遺物、1広間クリア、回転切れと再挑戦、全6広間のクリア、やり直し確認、BASIC復帰を確認。タイトル曲と1広間クリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -131,8 +136,13 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 12 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `71f254752ecad81c1bdcb735e29ea8f4dc658968c3c9d3982a6dc98b30f9422d`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

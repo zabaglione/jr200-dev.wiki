@@ -2,21 +2,26 @@
 
 [Home](Home) › [アクション](Genre-Action) › PENDULUM PORT
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 振り子のロープにつかまって揺れ、手を離して港の足場へ飛び移るアクションゲームです。全6航路です。JR100devの`PENDULUM PORT 2.0.0`（`games/pendulum_port/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。揺れ方（1 tickに1段、0〜15で折り返し）、3段階のロープの長さ、着地点の予測、足場の位置と幅、得点、残りロープ（ライフ）は上流と同じで、上流の1 tickをこの版の1 tickとして移しています。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/pendulum-port/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `pendulum-port.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `274885990b17909519a4e545711f1c97b8279d9741fd00998d33cb702b0c0c6c` |
+| Package SHA-256 | `65c67d2e32361e632872ee3fd87c4c1da4eb61729c8cf2fe0a5c27da49760b68` |
+| 起動 | `pendulum-port.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/pendulum-port-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/pendulum-port/0.1.0/pendulum-port.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=pendulum-port&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面
 
-<img src="media/pendulum-port.png" alt="PENDULUM PORT: 自動デモで振り子が揺れる場面" width="640">
+<img src="media/pendulum-port-play.png" alt="PENDULUM PORT: 自動デモで振り子が揺れる場面" width="640">
 
 自動デモで振り子が揺れる場面
 
@@ -122,7 +127,7 @@ tickとキーの時間関係はcycleに依存するため、ルールの一致�
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始直後の状態、ロープの短縮、3回の着地失敗と原因表示、やり直し、自己試験（19件のfixtureと6航路の通し遊び）、自動デモでの1つ目の航路のクリア、BASIC復帰を確認。タイトル曲とクリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -136,8 +141,13 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 10 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `cbb81a3d2437acb143a65a5e764ad227f5d8201b7c965f53e3be8e9f813f938c`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

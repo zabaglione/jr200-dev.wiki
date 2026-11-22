@@ -2,21 +2,26 @@
 
 [Home](Home) › [経営・運営](Genre-Management) › CARGO BALANCE
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 12個の荷物を4つの船倉へ積み、船を傾けずに出航させるゲームです。全6航海です。JR100devの`CARGO BALANCE 2.0.0`（`games/cargo_balance/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。荷物の順番、船倉ごとの力（トルク）、風、許容差（LIMIT）、運賃は上流と同じです。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [経営・運営](Genre-Management) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/cargo-balance/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `cargo-balance.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `074f77f10b16354e469db6096785433832406cf0e46b2f2dfa233416185998c3` |
+| Package SHA-256 | `a2d40c318432cb34c58db3e4fb79eb522c8b13ce53e9195107b4a692a8738eb5` |
+| 起動 | `cargo-balance.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/cargo-balance-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/cargo-balance/0.1.0/cargo-balance.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=cargo-balance&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面。重さ別の色の木箱とクレーン
 
-<img src="media/cargo-balance.png" alt="CARGO BALANCE: 最初の4個を外側の船倉へ積んだ後" width="640">
+<img src="media/cargo-balance-play.png" alt="CARGO BALANCE: 最初の4個を外側の船倉へ積んだ後" width="640">
 
 最初の4個を外側の船倉へ積んだ後
 
@@ -114,7 +119,7 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始、クレーン移動、最初の4個の積み込み、満杯の船倉の拒否、1航海目のクリア、転覆の失敗と再挑戦、全6航海のクリア、やり直し確認、BASIC復帰を確認。タイトル曲と1航海目のクリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -128,8 +133,13 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 12 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `1cbf9aa15cf1af5eee18a8396d3469bdbacd58cb714030f08ef5ad6e0a0171e8`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

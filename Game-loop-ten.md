@@ -2,21 +2,26 @@
 
 [Home](Home) › [探索](Genre-Exploration) › LOOP TEN
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 10秒ごとに最初の部屋の出発点へ戻される時間ループから、12の部屋の封印をすべて点灯させて脱出する探索パズルです。JR100devの`LOOP TEN 1.6.1`（`games/loop_ten`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。上流はJR-100向けの手書きアセンブリで、Pythonのルールモデルがありません。この版の`tests/model.py`は上流のアセンブリ（`REWIND`、`GAME_INPUT`、`MOVE_TEST`、`GATE`、`HAZARD`、`INTERACT`、`TIMER_TICK`と押し続けの反復）と`check_rules.py`／`replay.py`から作った検証用モデルです。12部屋の地図と名前は上流の`rooms.json`です。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [探索](Genre-Exploration) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/loop-ten/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `loop-ten.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `794b9c79d777b1c015bb5c6c4d5685eee5ff6925f13bf97c48cb61660a8682e1` |
+| Package SHA-256 | `2ff427fd016f5444c80944df18b573e52c993fa85968008097fc53533c70b7f5` |
+| 起動 | `loop-ten.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/loop-ten-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/loop-ten/0.1.0/loop-ten.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=loop-ten&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面
 
-<img src="media/loop-ten.png" alt="LOOP TEN: 自動デモで封印へ向かう場面" width="640">
+<img src="media/loop-ten-play.png" alt="LOOP TEN: 自動デモで封印へ向かう場面" width="640">
 
 自動デモで封印へ向かう場面
 
@@ -127,7 +132,7 @@ tickとキーの時間関係はcycleに依存するため、ルールの一致�
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始、歩行、押し続けの反復、SPACEの巻き戻し、時間切れの巻き戻し、自己試験（18件のfixtureと12部屋の通し）、自動デモでの脱出、BASIC復帰を確認。タイトル曲と脱出のジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -141,8 +146,13 @@ CJRに組み込むjr200-dev SDKはBSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](h
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 11 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `2566cfc69bcbf3af45e811f61f247df9a7cba5d59797fadf803dd51390137703`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

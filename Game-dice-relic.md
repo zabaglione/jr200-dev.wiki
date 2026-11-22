@@ -2,21 +2,26 @@
 
 [Home](Home) › [テーブル](Genre-Tabletop) › DICE RELIC
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 3個のダイスを振り、出目を攻撃・防御・回復へ割り当てて、8体の守護者と最後の王を倒すゲームです。勝利ごとに工房で金貨を使い、ダイスの面を作り替えます。JR100devの`DICE RELIC 1.7.1`（`games/dice_relic`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。上流はJR-100向けの手書きアセンブリで、戦闘・価格・乱数は上流の`model.py`（Pythonの独立モデル）と一致します。この版の`tests/model.py`はその規則をそのまま持ち、上流`src/main.asm`の選択操作、次のダイスへの自動移動、工房とそのメニューを加えた検証用モデルです。9体の守護者は上流の`enemies.json`です。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [テーブル](Genre-Tabletop) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/dice-relic/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `dice-relic.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `21e30ccc8ce70ed4fc1bc7644d050b042bbbdb0bf91adc8648a98f08409986fd` |
+| Package SHA-256 | `8ab2c3d2776a07317cb8f74ed6c19aa69e732ab4420ddbbd52d875aba7871bae` |
+| 起動 | `dice-relic.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/dice-relic-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/dice-relic/0.1.0/dice-relic.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=dice-relic&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面
 
-<img src="media/dice-relic.png" alt="DICE RELIC: 攻撃に使ったダイスと、使用済みダイスの拒否" width="640">
+<img src="media/dice-relic-play.png" alt="DICE RELIC: 攻撃に使ったダイスと、使用済みダイスの拒否" width="640">
 
 攻撃に使ったダイスと、使用済みダイスの拒否
 
@@ -134,7 +139,7 @@ HPが0になる規則はモデルの試験（`tests/test_dice_relic.py`）で確
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始、ダイスと割当先の選択、攻撃と使用済みダイスの拒否、防御と回復、振り直しと2回目の拒否、敵の反撃と次のターン、最初の勝利、工房の鍛造・満タン時の回復の拒否、9戦の完走、BASIC復帰を確認。タイトル曲と成功のジングルでPCMのpeak 21000（3系統の同時発音）を確認。敗北はreplayでは起こせないため未確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -149,8 +154,13 @@ CJRに組み込むjr200-dev SDKはBSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](h
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 12 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `228f7314a4738413dd15f8b0976057819c56cf43be852be41a7f041460090856`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

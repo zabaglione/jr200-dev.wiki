@@ -2,21 +2,26 @@
 
 [Home](Home) › [経営・運営](Genre-Management) › POTION PATH
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 4種類の材料を注いで薬を盤面上で動かし、毒のマスを避けて注文の位置へ届ける錬金術のパズルです。全20注文です。JR100devの`POTION PATH 3.0.0`（`games/potion_path/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。注文の位置、毒のマス、最短手数（PAR）、材料ごとの動きと在庫、12回の上限は上流と同じです。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [経営・運営](Genre-Management) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/potion-path/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `potion-path.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `f637da392a7f7af7da7cf38b99c8011b18e7a5484ec6da4cf5c2e72f15b9528f` |
+| Package SHA-256 | `6cc230f7263294ed4f04b4b5386715ec04e3427d14ace635c0e60828fa214dc5` |
+| 起動 | `potion-path.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/potion-path-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/potion-path/0.1.0/potion-path.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=potion-path&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面。フラスコ、盤、毒、注文の星
 
-<img src="media/potion-path.png" alt="POTION PATH: 1回注いで薬が動いた場面" width="640">
+<img src="media/potion-path-play.png" alt="POTION PATH: 1回注いで薬が動いた場面" width="640">
 
 1回注いで薬が動いた場面
 
@@ -115,7 +120,7 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始、材料の選択、最初の1回、1注文目のクリア、在庫切れ、12回での失敗と再挑戦、全20注文のクリア、やり直し確認、BASIC復帰を確認。タイトル曲と1注文目のクリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -129,8 +134,13 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 12 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `ae13d2650e1ebf69263548acf710f6f2cfa2531c0bc0646100a34e50f318f368`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

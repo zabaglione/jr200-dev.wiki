@@ -2,21 +2,26 @@
 
 [Home](Home) › [テーブル](Genre-Tabletop) › STONE BALANCE
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 3つの山から、交互に1〜3個の石を取るライバルとの対戦ゲームです。全10面で、1〜5面は「最後の石を取った方が勝ち」、6〜10面は「最後の石を取った方が負け」です。JR100devの`STONE BALANCE 2.0.0`（`games/stone_balance/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。山の数、勝ち局面の表、ライバルの手の選び方は上流と同じです。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [テーブル](Genre-Tabletop) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/stone-balance/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `stone-balance.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `5c4b304073510d0acebc66c9ed6753bff6eaed964a31ebf1f4d59e4d1052009a` |
+| Package SHA-256 | `16fb7418102dfadb029aef02a1b1249b30207b3e2549802a01f1156227fc78a9` |
+| 起動 | `stone-balance.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/stone-balance-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/stone-balance/0.1.0/stone-balance.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=stone-balance&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面。3つの山の石
 
-<img src="media/stone-balance.png" alt="STONE BALANCE: 左の山から2個取り、ライバルが1個取った後" width="640">
+<img src="media/stone-balance-play.png" alt="STONE BALANCE: 左の山から2個取り、ライバルが1個取った後" width="640">
 
 左の山から2個取り、ライバルが1個取った後
 
@@ -113,7 +118,7 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始、山と数の選択、多すぎる数の無視、最初の手、1面クリア、ライバルの勝ち、6面（逆の条件）のクリア、全10面のクリア、やり直し確認、BASIC復帰を確認。タイトル曲と1面クリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -127,8 +132,13 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 12 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `c38c26f0c9c83336d4037da323df342bd627a157a4ea0147fec39ea6e1c09319`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

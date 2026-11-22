@@ -2,21 +2,26 @@
 
 [Home](Home) › [アクション](Genre-Action) › NIGHT SWARM
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 8方向に動く船で、四方の入口から迫る群れを自動射撃と範囲パルスで倒し続けるアクションゲームです。全6波です。JR100devの`NIGHT SWARM 3.0.0`（`games/night_swarm/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。入口の予告と順番、敵の出現間隔と装甲、3 tickごとの行進、4 tickごとの自動射撃、パルスの範囲と再使用までの時間、4体ごとに残る回収物、船体は上流と同じで、上流の1 tickをこの版の1 tickとして移しています。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/night-swarm/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `night-swarm.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `de7242be9242c799bf16e4a31c346515349f615c88b5767d46c75e58c9e0cf16` |
+| Package SHA-256 | `907b4c48313dbcc660a99a3adca18949b923c13dfacdf8c9bf07723cff37500a` |
+| 起動 | `night-swarm.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/night-swarm-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/night-swarm/0.1.0/night-swarm.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=night-swarm&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面
 
-<img src="media/night-swarm.png" alt="NIGHT SWARM: 自動デモで群れを迎え撃つ場面" width="640">
+<img src="media/night-swarm-play.png" alt="NIGHT SWARM: 自動デモで群れを迎え撃つ場面" width="640">
 
 自動デモで群れを迎え撃つ場面
 
@@ -127,7 +132,7 @@ tickとキーの時間関係はcycleに依存するため、ルールの一致�
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始直後の状態、斜め移動、無操作での船体の喪失と原因表示、やり直し、自己試験（27件のfixtureと6波の通し遊び）、自動デモでの1波目のクリア、BASIC復帰を確認。タイトル曲とクリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -141,8 +146,13 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 10 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `605aa46d2ba37ce056c6ef4d3bd73ac5bb7e78b0b4100111edbc84fcaefea526`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

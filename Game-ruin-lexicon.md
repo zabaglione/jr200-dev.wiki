@@ -2,21 +2,26 @@
 
 [Home](Home) › [探索](Genre-Exploration) › RUIN LEXICON
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 遺跡の碑文に刻まれた3つの和と1つの大小関係から、4つの文字（A〜D）に1〜4の数字を1つずつ割り当てる謎解きです。全20碑文です。JR100devの`RUIN LEXICON 2.1.0`（`games/ruin_lexicon/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。碑文の表、数字の回し方、1文字ずつの照合、5回の試行は上流と同じです。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [探索](Genre-Exploration) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/ruin-lexicon/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `ruin-lexicon.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `5427ac931ae8a5ee54ebc92f754d0a004cc9f7b0b07b1028fd12bc05400468be` |
+| Package SHA-256 | `20c67c0af01a7b462bf369aa03116aaaedd196e69b79ab11269bd4785d8a22b4` |
+| 起動 | `ruin-lexicon.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/ruin-lexicon-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/ruin-lexicon/0.1.0/ruin-lexicon.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=ruin-lexicon&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面。柱と石板
 
-<img src="media/ruin-lexicon.png" alt="RUIN LEXICON: 1回外して、合う和と合わない和に印が付いた場面" width="640">
+<img src="media/ruin-lexicon-play.png" alt="RUIN LEXICON: 1回外して、合う和と合わない和に印が付いた場面" width="640">
 
 1回外して、合う和と合わない和に印が付いた場面
 
@@ -110,7 +115,7 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始、文字の選択と数字の回転、外れの印、1碑文目のクリア、5回外しての失敗と再挑戦、全20碑文のクリア、やり直し確認、BASIC復帰を確認。タイトル曲と1碑文目のクリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -124,8 +129,13 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 11 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `d127bf5f5b5f64b12eb85a395f14fb950990e05541d9c97f5ee121fb1ea76e15`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

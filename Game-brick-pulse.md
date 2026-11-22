@@ -18,6 +18,8 @@ A／Dを押し続けてパドルを動かし、ボールで12面のブロック�
 
 [固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/brick-pulse-0.1.1/brick-pulse-0.1.1.zip)
 
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/brick-pulse/0.1.1/brick-pulse.cjr)
+
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=brick-pulse&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 

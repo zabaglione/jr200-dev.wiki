@@ -2,21 +2,26 @@
 
 [Home](Home) › [アクション](Genre-Action) › ECHO PARRY
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 騎士の攻撃に合わせて上段・下段の構えを取り、攻撃の瞬間に受け流して反撃する決闘のアクションゲームです。全6戦です。JR100devの`ECHO PARRY 2.0.0`（`games/echo_parry/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。構え→攻撃→隙のリズム、受け流しの時間枠、連鎖と2点反撃、後退、3戦目からのフェイント、攻撃の型の表（上流`game.json`の`pattern`）は上流と同じで、上流の1 tickをこの版の1 tickとして移しています。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/echo-parry/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `echo-parry.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `77bf62a0e99f8cb047cc1df34563067cc3fefceb891095261c2f29a4ad54f6e3` |
+| Package SHA-256 | `69ecb660de51e0012972621c40eda52bdb02e3b16660d3221968c6eebf636532` |
+| 起動 | `echo-parry.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/echo-parry-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/echo-parry/0.1.0/echo-parry.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=echo-parry&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面
 
-<img src="media/echo-parry.png" alt="ECHO PARRY: 自動デモで攻撃を待つ場面" width="640">
+<img src="media/echo-parry-play.png" alt="ECHO PARRY: 自動デモで攻撃を待つ場面" width="640">
 
 自動デモで攻撃を待つ場面
 
@@ -123,7 +128,7 @@ tickとキーの時間関係はcycleに依存するため、ルールの一致�
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始直後の状態、構えの変更、無操作でのハート4つの喪失と原因表示、やり直し、自己試験（21件のfixtureと6戦の通し遊び）、自動デモでの1戦目の勝利、BASIC復帰を確認。タイトル曲とクリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -137,8 +142,13 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 10 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `d13a24a3fc57393aa48373a512e951c634ea9a9db3665079fb37920dd30f4eb1`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

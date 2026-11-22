@@ -6,6 +6,42 @@
 
 ## 公開作品
 
+### [FROST STEPS](Game-frost-steps)
+
+<a href="Game-frost-steps"><img src="media/frost-steps.png" alt="FROST STEPSのゲーム画面" width="320"></a>
+
+氷の部屋を壁まで滑り、ダイヤ形のクリスタルをすべて集めるパズルです。
+
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0` / 状態: 公開
+- [遊び方と画面](Game-frost-steps) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=frost-steps&launch=1)
+
+### [FUSE BOX](Game-fuse-box)
+
+<a href="Game-fuse-box"><img src="media/fuse-box.png" alt="FUSE BOXのゲーム画面" width="320"></a>
+
+5×5のスイッチ盤で、行と列ごとに指定された個数だけヒューズを入れるパズルです。
+
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0` / 状態: 公開
+- [遊び方と画面](Game-fuse-box) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=fuse-box&launch=1)
+
+### [GLYPH SHIFT](Game-glyph-shift)
+
+<a href="Game-glyph-shift"><img src="media/glyph-shift.png" alt="GLYPH SHIFTのゲーム画面" width="320"></a>
+
+「箱が壁」と「敵が壁」の規則を書き換えながら通り道を作り、菱形の門へたどり着くパズルです。
+
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0` / 状態: 公開
+- [遊び方と画面](Game-glyph-shift) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=glyph-shift&launch=1)
+
+### [GRAVITY WELL](Game-gravity-well)
+
+<a href="Game-gravity-well"><img src="media/gravity-well.png" alt="GRAVITY WELLのゲーム画面" width="320"></a>
+
+部屋を傾けて2つの球を同時に転がし、2つの受け口（菱形）の両方に球を入れるパズルです。
+
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0` / 状態: 公開
+- [遊び方と画面](Game-gravity-well) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=gravity-well&launch=1)
+
 ### [LUMEN CROSS](Game-lumen-cross)
 
 <a href="Game-lumen-cross"><img src="media/lumen-cross.png" alt="LUMEN CROSSのゲーム画面" width="320"></a>
@@ -15,54 +51,14 @@
 - ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0` / 状態: 公開
 - [遊び方と画面](Game-lumen-cross) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=lumen-cross&launch=1)
 
-## 開発中（CJR未公開）
-
-> 公開作品ではありません。CJRとパッケージは配布していません。
-
-### [FROST STEPS](Game-frost-steps)
-
-<a href="Game-frost-steps"><img src="media/frost-steps.png" alt="FROST STEPSのゲーム画面" width="320"></a>
-
-氷の部屋を壁まで滑り、ダイヤ形のクリスタルをすべて集めるパズルです。
-
-- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
-- [遊び方と画面](Game-frost-steps)
-
-### [FUSE BOX](Game-fuse-box)
-
-<a href="Game-fuse-box"><img src="media/fuse-box.png" alt="FUSE BOXのゲーム画面" width="320"></a>
-
-5×5のスイッチ盤で、行と列ごとに指定された個数だけヒューズを入れるパズルです。
-
-- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
-- [遊び方と画面](Game-fuse-box)
-
-### [GLYPH SHIFT](Game-glyph-shift)
-
-<a href="Game-glyph-shift"><img src="media/glyph-shift.png" alt="GLYPH SHIFTのゲーム画面" width="320"></a>
-
-「箱が壁」と「敵が壁」の規則を書き換えながら通り道を作り、菱形の門へたどり着くパズルです。
-
-- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
-- [遊び方と画面](Game-glyph-shift)
-
-### [GRAVITY WELL](Game-gravity-well)
-
-<a href="Game-gravity-well"><img src="media/gravity-well.png" alt="GRAVITY WELLのゲーム画面" width="320"></a>
-
-部屋を傾けて2つの球を同時に転がし、2つの受け口（菱形）の両方に球を入れるパズルです。
-
-- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
-- [遊び方と画面](Game-gravity-well)
-
 ### [MAGNET VAULT](Game-magnet-vault)
 
 <a href="Game-magnet-vault"><img src="media/magnet-vault.png" alt="MAGNET VAULTのゲーム画面" width="320"></a>
 
 磁石で箱を引き寄せ、2つの受け口（菱形）の両方に箱を入れるパズルです。
 
-- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
-- [遊び方と画面](Game-magnet-vault)
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0` / 状態: 公開
+- [遊び方と画面](Game-magnet-vault) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=magnet-vault&launch=1)
 
 ### [NUMBER VAULT](Game-number-vault)
 
@@ -70,8 +66,8 @@
 
 4つのダイヤル（数字1〜4）の暗証番号を、EXACTとNEARの手がかりから10回以内に当てて金庫を開けるパズルです。
 
-- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
-- [遊び方と画面](Game-number-vault)
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0` / 状態: 公開
+- [遊び方と画面](Game-number-vault) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=number-vault&launch=1)
 
 ### [PEG GARDEN](Game-peg-garden)
 
@@ -79,8 +75,8 @@
 
 十字形の庭に並んだ石（ペグ）を、隣の石を飛び越して取り除き、5個以下に減らすパズルです。
 
-- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
-- [遊び方と画面](Game-peg-garden)
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0` / 状態: 公開
+- [遊び方と画面](Game-peg-garden) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=peg-garden&launch=1)
 
 ### [PHASE PAIRS](Game-phase-pairs)
 
@@ -88,8 +84,8 @@
 
 4×4の盤で、上下左右に隣り合い合計が10になる2つの数を組にして消していくパズルです。
 
-- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
-- [遊び方と画面](Game-phase-pairs)
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0` / 状態: 公開
+- [遊び方と画面](Game-phase-pairs) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=phase-pairs&launch=1)
 
 ### [PRISM TRACE](Game-prism-trace)
 
@@ -97,8 +93,8 @@
 
 7×7の盤にある6枚の鏡の向きを変え、左から入る光を右上の受光器へ届けるパズルです。
 
-- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
-- [遊び方と画面](Game-prism-trace)
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0` / 状態: 公開
+- [遊び方と画面](Game-prism-trace) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=prism-trace&launch=1)
 
 ### [SEED MERGE](Game-seed-merge)
 
@@ -106,8 +102,8 @@
 
 JR100devの同名パズルをJR-200用に再実装した第2弾の候補作品です。
 
-- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0` / 状態: 開発中（CJR未公開）
-- [遊び方と画面](Game-seed-merge)
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0` / 状態: 公開
+- [遊び方と画面](Game-seed-merge) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=seed-merge&launch=1)
 
 ### [TIDE BRIDGE](Game-tide-bridge)
 
@@ -115,8 +111,8 @@ JR100devの同名パズルをJR-200用に再実装した第2弾の候補作品�
 
 潮の満ち引きで沈む橋板を、行や列ごとに上げ下げして、岸から門までの道をつなぐパズルです。
 
-- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
-- [遊び方と画面](Game-tide-bridge)
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0` / 状態: 公開
+- [遊び方と画面](Game-tide-bridge) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=tide-bridge&launch=1)
 
 ### [TRACE BLADE](Game-trace-blade)
 
@@ -124,8 +120,8 @@ JR100devの同名パズルをJR-200用に再実装した第2弾の候補作品�
 
 30の部屋を、一筆の刀筋で突破するパズルです。
 
-- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
-- [遊び方と画面](Game-trace-blade)
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0` / 状態: 公開
+- [遊び方と画面](Game-trace-blade) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=trace-blade&launch=1)
 
 ### [WORD FOUNDRY](Game-word-foundry)
 
@@ -133,5 +129,5 @@ JR100devの同名パズルをJR-200用に再実装した第2弾の候補作品�
 
 3文字の英単語を1文字ずつ変えて、中継点（VIA）を通ってから目標（TARGET）へたどり着く単語はしごのパズルです。
 
-- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0-dev` / 状態: 開発中（CJR未公開）
-- [遊び方と画面](Game-word-foundry)
+- ジャンル: [パズル](Genre-Puzzle) / 版: `0.1.0` / 状態: 公開
+- [遊び方と画面](Game-word-foundry) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=word-foundry&launch=1)

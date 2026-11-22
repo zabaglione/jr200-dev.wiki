@@ -2,21 +2,26 @@
 
 [Home](Home) › [アクション](Genre-Action) › GATE RUNNER
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 奥から迫る門（壁・穴・低い梁）を左右の移動とジャンプでかわし、結晶を拾いながら走り抜けるアクションゲームです。全6コースです。JR100devの`GATE RUNNER 3.0.0`（`games/gate_runner/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。門の種類と位置・結晶の表（上流`game.json`の`dataTables`）、偶数コースの左右反転、1歩移動と押し続けの走り、ジャンプの高さの変化、当たり判定、3回の被弾、金・銀・銅の結果は上流と同じで、上流の1 tickをこの版の1 tickとして移しています。道路の遠近の描き方はこの版独自です（上流の`widths`／`floors`表を使います）。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/gate-runner/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `gate-runner.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `6a909e8b42ed3f151afa6ab809a582fe3247209947d814e6d418a3d75a94cbf8` |
+| Package SHA-256 | `c349aa958aabf8d1f21b4d49273fcf3d36324269c13b2be535fe72d90cd26f91` |
+| 起動 | `gate-runner.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/gate-runner-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/gate-runner/0.1.0/gate-runner.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=gate-runner&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面
 
-<img src="media/gate-runner.png" alt="GATE RUNNER: 自動デモで門へ走る場面" width="640">
+<img src="media/gate-runner-play.png" alt="GATE RUNNER: 自動デモで門へ走る場面" width="640">
 
 自動デモで門へ走る場面
 
@@ -126,7 +131,7 @@ tickとキーの時間関係はcycleに依存するため、ルールの一致�
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始直後の状態、`D`押し続けでの右端までの走り、無操作での穴への落下と原因表示、やり直し、自己試験（26件のfixtureと6コースの通し遊び）、自動デモでの1つ目のコースのクリア（金）、BASIC復帰を確認。タイトル曲とクリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施（キーボードMCUの走査手順は固定エミュレータの実装に基づく） |
 
 ### ライセンス
@@ -140,8 +145,13 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 10 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `41236202563d2e410837dd013ab20fdf39d28da861f62e2f658b0a928ecb7ec8`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

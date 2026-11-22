@@ -2,21 +2,26 @@
 
 [Home](Home) › [テーブル](Genre-Tabletop) › FIVE FORGE
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 8×8の盤で、縦・横・斜めのどれかに自分の石を5つ並べる五目並べです。1面です。JR100devの`FIVE FORGE 1.6.1`（`games/five_forge/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。五連の判定、相手の手の選び方（攻め×3＋守り、すぐの五連を最優先で防ぐ）、石の落下と五連の点滅は上流と同じです。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [テーブル](Genre-Tabletop) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/five-forge/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `five-forge.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `a0002d227154b40035c9c283a149d304555102d3837dd9d0c9be4be4f04628c7` |
+| Package SHA-256 | `fc77686c738d47cb8d65a3fb902d069f8024c20dd13b31e4b028e7f1001b495a` |
+| 起動 | `five-forge.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/five-forge-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/five-forge/0.1.0/five-forge.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=five-forge&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面。白い石の五連と黒い石
 
-<img src="media/five-forge.png" alt="FIVE FORGE: 3手目を置き、相手が打ち返した場面" width="640">
+<img src="media/five-forge-play.png" alt="FIVE FORGE: 3手目を置き、相手が打ち返した場面" width="640">
 
 3手目を置き、相手が打ち返した場面
 
@@ -113,7 +118,7 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始、カーソル移動、最初の3手、石のあるマスの無視、五連でのクリア、相手の五連での失敗と再挑戦、全面クリア、やり直し確認、BASIC復帰を確認。タイトル曲とクリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認。盤が埋まる失敗（`BOARD FULL - NO FIVE`）は、あなたの手で64個目が埋まることがないため通常の進行では起きず、リプレイでは確認していません |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -127,8 +132,13 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 12 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `08ec4765e1480d47ce65fa0ae482a2d73c8682acd7dbf7a4ca6c22c83b7ba1fd`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

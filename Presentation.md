@@ -6,13 +6,13 @@
 
 ## [ABYSS SIGNAL](Game-abyss-signal)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/abyss-signal-title.png" alt="ABYSS SIGNAL: タイトル画面" width="320">
 
 タイトル画面
 
-<img src="media/abyss-signal.png" alt="ABYSS SIGNAL: ソナーの走査線が視界を横切る場面" width="320">
+<img src="media/abyss-signal-play.png" alt="ABYSS SIGNAL: ソナーの走査線が視界を横切る場面" width="320">
 
 ソナーの走査線が視界を横切る場面
 
@@ -24,17 +24,17 @@
 
 5地点を記録して基地へ帰還する
 
-[動画: 5地点を記録して基地へ帰還する（117行動、等速）](media/abyss-signal-goal.webm)（34.5秒）
+[動画: 5地点を記録して基地へ帰還する（117行動、2倍速）](media/abyss-signal-goal.webm)（34.5秒）
 
 ## [AUCTION HOUSE](Game-auction-house)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/auction-house-title.png" alt="AUCTION HOUSE: タイトル画面。木槌、壺、コイン" width="320">
 
 タイトル画面。木槌、壺、コイン
 
-<img src="media/auction-house.png" alt="AUCTION HOUSE: 鑑定で価値を確かめてから入札し、相手が+2で応じた場面" width="320">
+<img src="media/auction-house-play.png" alt="AUCTION HOUSE: 鑑定で価値を確かめてから入札し、相手が+2で応じた場面" width="320">
 
 鑑定で価値を確かめてから入札し、相手が+2で応じた場面
 
@@ -64,13 +64,13 @@
 
 ## [CARGO BALANCE](Game-cargo-balance)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/cargo-balance-title.png" alt="CARGO BALANCE: タイトル画面。重さ別の色の木箱とクレーン" width="320">
 
 タイトル画面。重さ別の色の木箱とクレーン
 
-<img src="media/cargo-balance.png" alt="CARGO BALANCE: 最初の4個を外側の船倉へ積んだ後" width="320">
+<img src="media/cargo-balance-play.png" alt="CARGO BALANCE: 最初の4個を外側の船倉へ積んだ後" width="320">
 
 最初の4個を外側の船倉へ積んだ後
 
@@ -82,13 +82,13 @@
 
 ## [CHAIN SUIT](Game-chain-suit)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/chain-suit-title.png" alt="CHAIN SUIT: タイトル画面。4つのスート" width="320">
 
 タイトル画面。4つのスート
 
-<img src="media/chain-suit.png" alt="CHAIN SUIT: 1枚目と3枚目を引き直してスリーカードになった手札" width="320">
+<img src="media/chain-suit-play.png" alt="CHAIN SUIT: 1枚目と3枚目を引き直してスリーカードになった手札" width="320">
 
 1枚目と3枚目を引き直してスリーカードになった手札
 
@@ -100,13 +100,13 @@
 
 ## [CHRONO BREACH](Game-chrono-breach)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/chrono-breach-title.png" alt="CHRONO BREACH: タイトル画面" width="320">
 
 タイトル画面
 
-<img src="media/chrono-breach.png" alt="CHRONO BREACH: 射線をかわして撃ち、衛兵を倒した場面" width="320">
+<img src="media/chrono-breach-play.png" alt="CHRONO BREACH: 射線をかわして撃ち、衛兵を倒した場面" width="320">
 
 射線をかわして撃ち、衛兵を倒した場面
 
@@ -140,13 +140,13 @@
 
 ## [COMPASS ROSE](Game-compass-rose)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/compass-rose-title.png" alt="COMPASS ROSE: タイトル画面。砂地、足跡、探検家、岩、光" width="320">
 
 タイトル画面。砂地、足跡、探検家、岩、光
 
-<img src="media/compass-rose.png" alt="COMPASS ROSE: 岩にぶつかった後、東へ2歩進んで測り直した場面" width="320">
+<img src="media/compass-rose-play.png" alt="COMPASS ROSE: 岩にぶつかった後、東へ2歩進んで測り直した場面" width="320">
 
 岩にぶつかった後、東へ2歩進んで測り直した場面
 
@@ -176,13 +176,13 @@
 
 ## [DICE RELIC](Game-dice-relic)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/dice-relic-title.png" alt="DICE RELIC: タイトル画面" width="320">
 
 タイトル画面
 
-<img src="media/dice-relic.png" alt="DICE RELIC: 攻撃に使ったダイスと、使用済みダイスの拒否" width="320">
+<img src="media/dice-relic-play.png" alt="DICE RELIC: 攻撃に使ったダイスと、使用済みダイスの拒否" width="320">
 
 攻撃に使ったダイスと、使用済みダイスの拒否
 
@@ -198,13 +198,13 @@
 
 ## [ECHO PARRY](Game-echo-parry)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/echo-parry-title.png" alt="ECHO PARRY: タイトル画面" width="320">
 
 タイトル画面
 
-<img src="media/echo-parry.png" alt="ECHO PARRY: 自動デモで攻撃を待つ場面" width="320">
+<img src="media/echo-parry-play.png" alt="ECHO PARRY: 自動デモで攻撃を待つ場面" width="320">
 
 自動デモで攻撃を待つ場面
 
@@ -216,13 +216,13 @@
 
 ## [FIVE FORGE](Game-five-forge)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/five-forge-title.png" alt="FIVE FORGE: タイトル画面。白い石の五連と黒い石" width="320">
 
 タイトル画面。白い石の五連と黒い石
 
-<img src="media/five-forge.png" alt="FIVE FORGE: 3手目を置き、相手が打ち返した場面" width="320">
+<img src="media/five-forge-play.png" alt="FIVE FORGE: 3手目を置き、相手が打ち返した場面" width="320">
 
 3手目を置き、相手が打ち返した場面
 
@@ -234,13 +234,13 @@
 
 ## [FROST STEPS](Game-frost-steps)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/frost-steps-title.png" alt="FROST STEPS: タイトル画面。氷、滑る人、クリスタル、ルーン、壁" width="320">
 
 タイトル画面。氷、滑る人、クリスタル、ルーン、壁
 
-<img src="media/frost-steps.png" alt="FROST STEPS: 40部屋のステージマップと星の記録" width="320">
+<img src="media/frost-steps-play.png" alt="FROST STEPS: 40部屋のステージマップと星の記録" width="320">
 
 40部屋のステージマップと星の記録
 
@@ -252,13 +252,13 @@
 
 ## [FUSE BOX](Game-fuse-box)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/fuse-box-title.png" alt="FUSE BOX: タイトル画面。入と切のヒューズと切り替え中の形" width="320">
 
 タイトル画面。入と切のヒューズと切り替え中の形
 
-<img src="media/fuse-box.png" alt="FUSE BOX: 1面で4個のスイッチを入れた途中。合った行と列の数字が緑に反転" width="320">
+<img src="media/fuse-box-play.png" alt="FUSE BOX: 1面で4個のスイッチを入れた途中。合った行と列の数字が緑に反転" width="320">
 
 1面で4個のスイッチを入れた途中。合った行と列の数字が緑に反転
 
@@ -270,13 +270,13 @@
 
 ## [GATE RUNNER](Game-gate-runner)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/gate-runner-title.png" alt="GATE RUNNER: タイトル画面" width="320">
 
 タイトル画面
 
-<img src="media/gate-runner.png" alt="GATE RUNNER: 自動デモで門へ走る場面" width="320">
+<img src="media/gate-runner-play.png" alt="GATE RUNNER: 自動デモで門へ走る場面" width="320">
 
 自動デモで門へ走る場面
 
@@ -288,13 +288,13 @@
 
 ## [GLYPH SHIFT](Game-glyph-shift)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/glyph-shift-title.png" alt="GLYPH SHIFT: タイトル画面。壁、歩く人、箱、敵、ルーン、門" width="320">
 
 タイトル画面。壁、歩く人、箱、敵、ルーン、門
 
-<img src="media/glyph-shift.png" alt="GLYPH SHIFT: 規則を書き換えて進む途中" width="320">
+<img src="media/glyph-shift-play.png" alt="GLYPH SHIFT: 規則を書き換えて進む途中" width="320">
 
 規則を書き換えて進む途中
 
@@ -306,13 +306,13 @@
 
 ## [GRAVITY WELL](Game-gravity-well)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/gravity-well-title.png" alt="GRAVITY WELL: タイトル画面" width="320">
 
 タイトル画面
 
-<img src="media/gravity-well.png" alt="GRAVITY WELL: 部屋を傾けて球を転がしたあと" width="320">
+<img src="media/gravity-well-play.png" alt="GRAVITY WELL: 部屋を傾けて球を転がしたあと" width="320">
 
 部屋を傾けて球を転がしたあと
 
@@ -342,13 +342,13 @@
 
 ## [IRON SCRIPT](Game-iron-script)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/iron-script-title.png" alt="IRON SCRIPT: タイトル画面" width="320">
 
 タイトル画面
 
-<img src="media/iron-script.png" alt="IRON SCRIPT: 自動デモでプログラムを実行する場面" width="320">
+<img src="media/iron-script-play.png" alt="IRON SCRIPT: 自動デモでプログラムを実行する場面" width="320">
 
 自動デモでプログラムを実行する場面
 
@@ -360,13 +360,13 @@
 
 ## [LOOP TEN](Game-loop-ten)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/loop-ten-title.png" alt="LOOP TEN: タイトル画面" width="320">
 
 タイトル画面
 
-<img src="media/loop-ten.png" alt="LOOP TEN: 自動デモで封印へ向かう場面" width="320">
+<img src="media/loop-ten-play.png" alt="LOOP TEN: 自動デモで封印へ向かう場面" width="320">
 
 自動デモで封印へ向かう場面
 
@@ -396,13 +396,13 @@
 
 ## [LUNAR TOUCHDOWN](Game-lunar-touchdown)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/lunar-touchdown-title.png" alt="LUNAR TOUCHDOWN: タイトル画面" width="320">
 
 タイトル画面
 
-<img src="media/lunar-touchdown.png" alt="LUNAR TOUCHDOWN: 自動デモで降下中の着陸船" width="320">
+<img src="media/lunar-touchdown-play.png" alt="LUNAR TOUCHDOWN: 自動デモで降下中の着陸船" width="320">
 
 自動デモで降下中の着陸船
 
@@ -414,13 +414,13 @@
 
 ## [MAGNET VAULT](Game-magnet-vault)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/magnet-vault-title.png" alt="MAGNET VAULT: タイトル画面" width="320">
 
 タイトル画面
 
-<img src="media/magnet-vault.png" alt="MAGNET VAULT: 箱を引き寄せたあと" width="320">
+<img src="media/magnet-vault-play.png" alt="MAGNET VAULT: 箱を引き寄せたあと" width="320">
 
 箱を引き寄せたあと
 
@@ -432,13 +432,13 @@
 
 ## [MEMORY MOSAIC](Game-memory-mosaic)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/memory-mosaic-title.png" alt="MEMORY MOSAIC: タイトル画面。8種類の絵柄と色" width="320">
 
 タイトル画面。8種類の絵柄と色
 
-<img src="media/memory-mosaic.png" alt="MEMORY MOSAIC: 最初の2枚が同じ絵柄でそろった場面" width="320">
+<img src="media/memory-mosaic-play.png" alt="MEMORY MOSAIC: 最初の2枚が同じ絵柄でそろった場面" width="320">
 
 最初の2枚が同じ絵柄でそろった場面
 
@@ -450,13 +450,13 @@
 
 ## [METRO WEAVE](Game-metro-weave)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/metro-weave-title.png" alt="METRO WEAVE: タイトル画面" width="320">
 
 タイトル画面
 
-<img src="media/metro-weave.png" alt="METRO WEAVE: 自動デモで分岐を切り替える場面" width="320">
+<img src="media/metro-weave-play.png" alt="METRO WEAVE: 自動デモで分岐を切り替える場面" width="320">
 
 自動デモで分岐を切り替える場面
 
@@ -468,13 +468,13 @@
 
 ## [MIRROR RELIC](Game-mirror-relic)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/mirror-relic-title.png" alt="MIRROR RELIC: タイトル画面。壁、遺物、探検者、出口の並び" width="320">
 
 タイトル画面。壁、遺物、探検者、出口の並び
 
-<img src="media/mirror-relic.png" alt="MIRROR RELIC: 時計回りに回転して位相Bの遺物を拾った場面" width="320">
+<img src="media/mirror-relic-play.png" alt="MIRROR RELIC: 時計回りに回転して位相Bの遺物を拾った場面" width="320">
 
 時計回りに回転して位相Bの遺物を拾った場面
 
@@ -486,13 +486,13 @@
 
 ## [NIGHT SWARM](Game-night-swarm)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/night-swarm-title.png" alt="NIGHT SWARM: タイトル画面" width="320">
 
 タイトル画面
 
-<img src="media/night-swarm.png" alt="NIGHT SWARM: 自動デモで群れを迎え撃つ場面" width="320">
+<img src="media/night-swarm-play.png" alt="NIGHT SWARM: 自動デモで群れを迎え撃つ場面" width="320">
 
 自動デモで群れを迎え撃つ場面
 
@@ -504,13 +504,13 @@
 
 ## [NUMBER VAULT](Game-number-vault)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/number-vault-title.png" alt="NUMBER VAULT: タイトル画面。金庫の扉" width="320">
 
 タイトル画面。金庫の扉
 
-<img src="media/number-vault.png" alt="NUMBER VAULT: 2回試した記録。EXACTとNEARが右に並ぶ" width="320">
+<img src="media/number-vault-play.png" alt="NUMBER VAULT: 2回試した記録。EXACTとNEARが右に並ぶ" width="320">
 
 2回試した記録。EXACTとNEARが右に並ぶ
 
@@ -522,13 +522,13 @@
 
 ## [ORBIT DODGE](Game-orbit-dodge)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/orbit-dodge-title.png" alt="ORBIT DODGE: タイトル画面" width="320">
 
 タイトル画面
 
-<img src="media/orbit-dodge.png" alt="ORBIT DODGE: 自動デモで光線が放たれる前の場面" width="320">
+<img src="media/orbit-dodge-play.png" alt="ORBIT DODGE: 自動デモで光線が放たれる前の場面" width="320">
 
 自動デモで光線が放たれる前の場面
 
@@ -540,13 +540,13 @@
 
 ## [ORBIT DRAFT](Game-orbit-draft)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/orbit-draft-title.png" alt="ORBIT DRAFT: タイトル画面。5種類の札" width="320">
 
 タイトル画面。5種類の札
 
-<img src="media/orbit-draft.png" alt="ORBIT DRAFT: 2枚を落とした盤面とメニュー" width="320">
+<img src="media/orbit-draft-play.png" alt="ORBIT DRAFT: 2枚を落とした盤面とメニュー" width="320">
 
 2枚を落とした盤面とメニュー
 
@@ -558,13 +558,13 @@
 
 ## [ORCHARD DAYS](Game-orchard-days)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/orchard-days-title.png" alt="ORCHARD DAYS: タイトル画面。畝、苗、ベリー、若木、リンゴ、水滴" width="320">
 
 タイトル画面。畝、苗、ベリー、若木、リンゴ、水滴
 
-<img src="media/orchard-days.png" alt="ORCHARD DAYS: リンゴとベリーが育つ畑" width="320">
+<img src="media/orchard-days-play.png" alt="ORCHARD DAYS: リンゴとベリーが育つ畑" width="320">
 
 リンゴとベリーが育つ畑
 
@@ -576,13 +576,13 @@
 
 ## [PEG GARDEN](Game-peg-garden)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/peg-garden-title.png" alt="PEG GARDEN: タイトル画面。ペグが隣のペグを飛び越える図" width="320">
 
 タイトル画面。ペグが隣のペグを飛び越える図
 
-<img src="media/peg-garden.png" alt="PEG GARDEN: 最初の1手。上の石が中央の穴へ飛び込み、間の石が消えた" width="320">
+<img src="media/peg-garden-play.png" alt="PEG GARDEN: 最初の1手。上の石が中央の穴へ飛び込み、間の石が消えた" width="320">
 
 最初の1手。上の石が中央の穴へ飛び込み、間の石が消えた
 
@@ -594,13 +594,13 @@
 
 ## [PENDULUM PORT](Game-pendulum-port)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/pendulum-port-title.png" alt="PENDULUM PORT: タイトル画面" width="320">
 
 タイトル画面
 
-<img src="media/pendulum-port.png" alt="PENDULUM PORT: 自動デモで振り子が揺れる場面" width="320">
+<img src="media/pendulum-port-play.png" alt="PENDULUM PORT: 自動デモで振り子が揺れる場面" width="320">
 
 自動デモで振り子が揺れる場面
 
@@ -612,13 +612,13 @@
 
 ## [PHASE PAIRS](Game-phase-pairs)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/phase-pairs-title.png" alt="PHASE PAIRS: タイトル画面。3と7、4と6の札" width="320">
 
 タイトル画面。3と7、4と6の札
 
-<img src="media/phase-pairs.png" alt="PHASE PAIRS: 2組を消した後の盤" width="320">
+<img src="media/phase-pairs-play.png" alt="PHASE PAIRS: 2組を消した後の盤" width="320">
 
 2組を消した後の盤
 
@@ -630,13 +630,13 @@
 
 ## [POTION PATH](Game-potion-path)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/potion-path-title.png" alt="POTION PATH: タイトル画面。フラスコ、盤、毒、注文の星" width="320">
 
 タイトル画面。フラスコ、盤、毒、注文の星
 
-<img src="media/potion-path.png" alt="POTION PATH: 1回注いで薬が動いた場面" width="320">
+<img src="media/potion-path-play.png" alt="POTION PATH: 1回注いで薬が動いた場面" width="320">
 
 1回注いで薬が動いた場面
 
@@ -648,13 +648,13 @@
 
 ## [PRISM TRACE](Game-prism-trace)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/prism-trace-title.png" alt="PRISM TRACE: タイトル画面。光源、鏡、受光器をつなぐ光" width="320">
 
 タイトル画面。光源、鏡、受光器をつなぐ光
 
-<img src="media/prism-trace.png" alt="PRISM TRACE: 3枚回して光が伸びた途中" width="320">
+<img src="media/prism-trace-play.png" alt="PRISM TRACE: 3枚回して光が伸びた途中" width="320">
 
 3枚回して光が伸びた途中
 
@@ -666,13 +666,13 @@
 
 ## [QUIET ROUTE](Game-quiet-route)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/quiet-route-title.png" alt="QUIET ROUTE: 所有ROM/FONTで通常MLOAD/USR後のタイトル画面（画面全体・無加工）" width="320">
 
 所有ROM/FONTで通常MLOAD/USR後のタイトル画面（画面全体・無加工）
 
-<img src="media/quiet-route.png" alt="QUIET ROUTE: 所有ROM/FONTで通常MLOAD/USR後、1経路目の開始画面（画面全体・無加工）" width="320">
+<img src="media/quiet-route-play.png" alt="QUIET ROUTE: 所有ROM/FONTで通常MLOAD/USR後、1経路目の開始画面（画面全体・無加工）" width="320">
 
 所有ROM/FONTで通常MLOAD/USR後、1経路目の開始画面（画面全体・無加工）
 
@@ -702,13 +702,13 @@
 
 ## [RIBBON SNAKE](Game-ribbon-snake)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/ribbon-snake-title.png" alt="RIBBON SNAKE: タイトル画面" width="320">
 
 タイトル画面
 
-<img src="media/ribbon-snake.png" alt="RIBBON SNAKE: 自動デモで餌へ向かうリボン" width="320">
+<img src="media/ribbon-snake-play.png" alt="RIBBON SNAKE: 自動デモで餌へ向かうリボン" width="320">
 
 自動デモで餌へ向かうリボン
 
@@ -720,13 +720,13 @@
 
 ## [RUIN LEXICON](Game-ruin-lexicon)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/ruin-lexicon-title.png" alt="RUIN LEXICON: タイトル画面。柱と石板" width="320">
 
 タイトル画面。柱と石板
 
-<img src="media/ruin-lexicon.png" alt="RUIN LEXICON: 1回外して、合う和と合わない和に印が付いた場面" width="320">
+<img src="media/ruin-lexicon-play.png" alt="RUIN LEXICON: 1回外して、合う和と合わない和に印が付いた場面" width="320">
 
 1回外して、合う和と合わない和に印が付いた場面
 
@@ -738,13 +738,13 @@
 
 ## [SAND RESCUE](Game-sand-rescue)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/sand-rescue-title.png" alt="SAND RESCUE: タイトル画面" width="320">
 
 タイトル画面
 
-<img src="media/sand-rescue.png" alt="SAND RESCUE: 自動デモで水槽に水がたまる場面" width="320">
+<img src="media/sand-rescue-play.png" alt="SAND RESCUE: 自動デモで水槽に水がたまる場面" width="320">
 
 自動デモで水槽に水がたまる場面
 
@@ -756,13 +756,13 @@
 
 ## [SEED MERGE](Game-seed-merge)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/seed-merge-title.png" alt="SEED MERGE: 所有ROM/FONTで通常MLOAD/USR後のタイトル画面（画面全体・無加工）" width="320">
 
 所有ROM/FONTで通常MLOAD/USR後のタイトル画面（画面全体・無加工）
 
-<img src="media/seed-merge.png" alt="SEED MERGE: 所有ROM/FONTで通常MLOAD/USR後、4×4盤面の2個の種から開始（画面全体・無加工）" width="320">
+<img src="media/seed-merge-play.png" alt="SEED MERGE: 所有ROM/FONTで通常MLOAD/USR後、4×4盤面の2個の種から開始（画面全体・無加工）" width="320">
 
 所有ROM/FONTで通常MLOAD/USR後、4×4盤面の2個の種から開始（画面全体・無加工）
 
@@ -774,13 +774,13 @@
 
 ## [SHADOW ARCHIVE](Game-shadow-archive)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/shadow-archive-title.png" alt="SHADOW ARCHIVE: タイトル画面。帽子・眼鏡・ネクタイの組み合わせの6つの顔" width="320">
 
 タイトル画面。帽子・眼鏡・ネクタイの組み合わせの6つの顔
 
-<img src="media/shadow-archive.png" alt="SHADOW ARCHIVE: 調書を2冊開き、食い違う容疑者が赤くなった場面" width="320">
+<img src="media/shadow-archive-play.png" alt="SHADOW ARCHIVE: 調書を2冊開き、食い違う容疑者が赤くなった場面" width="320">
 
 調書を2冊開き、食い違う容疑者が赤くなった場面
 
@@ -810,13 +810,13 @@ Dで最初の右targetを捕獲し、累計001を表示した場面
 
 ## [SIGIL DECK](Game-sigil-deck)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/sigil-deck-title.png" alt="SIGIL DECK: タイトル画面" width="320">
 
 タイトル画面
 
-<img src="media/sigil-deck.png" alt="SIGIL DECK: STRIKEで敵に斬りつける場面" width="320">
+<img src="media/sigil-deck-play.png" alt="SIGIL DECK: STRIKEで敵に斬りつける場面" width="320">
 
 STRIKEで敵に斬りつける場面
 
@@ -832,13 +832,13 @@ STRIKEで敵に斬りつける場面
 
 ## [STAR LANCE](Game-star-lance)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/star-lance-title.png" alt="STAR LANCE: タイトル画面" width="320">
 
 タイトル画面
 
-<img src="media/star-lance.png" alt="STAR LANCE: 自動デモで艦隊を撃つ場面" width="320">
+<img src="media/star-lance-play.png" alt="STAR LANCE: 自動デモで艦隊を撃つ場面" width="320">
 
 自動デモで艦隊を撃つ場面
 
@@ -850,13 +850,13 @@ STRIKEで敵に斬りつける場面
 
 ## [STONE BALANCE](Game-stone-balance)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/stone-balance-title.png" alt="STONE BALANCE: タイトル画面。3つの山の石" width="320">
 
 タイトル画面。3つの山の石
 
-<img src="media/stone-balance.png" alt="STONE BALANCE: 左の山から2個取り、ライバルが1個取った後" width="320">
+<img src="media/stone-balance-play.png" alt="STONE BALANCE: 左の山から2個取り、ライバルが1個取った後" width="320">
 
 左の山から2個取り、ライバルが1個取った後
 
@@ -868,13 +868,13 @@ STRIKEで敵に斬りつける場面
 
 ## [TIDAL NETS](Game-tidal-nets)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/tidal-nets-title.png" alt="TIDAL NETS: タイトル画面。波と2つの群れ" width="320">
 
 タイトル画面。波と2つの群れ
 
-<img src="media/tidal-nets.png" alt="TIDAL NETS: 広い網で最初の投網をした後" width="320">
+<img src="media/tidal-nets-play.png" alt="TIDAL NETS: 広い網で最初の投網をした後" width="320">
 
 広い網で最初の投網をした後
 
@@ -886,13 +886,13 @@ STRIKEで敵に斬りつける場面
 
 ## [TIDE BRIDGE](Game-tide-bridge)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/tide-bridge-title.png" alt="TIDE BRIDGE: タイトル画面。水面、橋板、主人公、門" width="320">
 
 タイトル画面。水面、橋板、主人公、門
 
-<img src="media/tide-bridge.png" alt="TIDE BRIDGE: 3本の行を反転した後、5行目を選んだ場面" width="320">
+<img src="media/tide-bridge-play.png" alt="TIDE BRIDGE: 3本の行を反転した後、5行目を選んだ場面" width="320">
 
 3本の行を反転した後、5行目を選んだ場面
 
@@ -904,13 +904,13 @@ STRIKEで敵に斬りつける場面
 
 ## [TRACE BLADE](Game-trace-blade)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/trace-blade-title.png" alt="TRACE BLADE: タイトル画面" width="320">
 
 タイトル画面
 
-<img src="media/trace-blade.png" alt="TRACE BLADE: 計画した経路を刀が走り、標的を斬る場面" width="320">
+<img src="media/trace-blade-play.png" alt="TRACE BLADE: 計画した経路を刀が走り、標的を斬る場面" width="320">
 
 計画した経路を刀が走り、標的を斬る場面
 
@@ -926,13 +926,13 @@ STRIKEで敵に斬りつける場面
 
 ## [TWENTY ONE](Game-twenty-one)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/twenty-one-title.png" alt="TWENTY ONE: タイトル画面。スペードのA、ハートのK、伏せ札" width="320">
 
 タイトル画面。スペードのA、ハートのK、伏せ札
 
-<img src="media/twenty-one.png" alt="TWENTY ONE: 3回目の勝負の最初の2枚" width="320">
+<img src="media/twenty-one-play.png" alt="TWENTY ONE: 3回目の勝負の最初の2枚" width="320">
 
 3回目の勝負の最初の2枚
 
@@ -944,13 +944,13 @@ STRIKEで敵に斬りつける場面
 
 ## [WORD FOUNDRY](Game-word-foundry)
 
-状態: 開発中（CJR未公開）
+状態: 公開
 
 <img src="media/word-foundry-title.png" alt="WORD FOUNDRY: タイトル画面。CATからDOGへの単語はしご" width="320">
 
 タイトル画面。CATからDOGへの単語はしご
 
-<img src="media/word-foundry.png" alt="WORD FOUNDRY: CATをCOTに置き換えてVIAに到達。次に選べる単語が緑になる" width="320">
+<img src="media/word-foundry-play.png" alt="WORD FOUNDRY: CATをCOTに置き換えてVIAに到達。次に選べる単語が緑になる" width="320">
 
 CATをCOTに置き換えてVIAに到達。次に選べる単語が緑になる
 

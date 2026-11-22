@@ -2,21 +2,26 @@
 
 [Home](Home) › [タクティクス](Genre-Tactics) › METRO WEAVE
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 2つの分岐器と停止信号を操り、次々に来る列車を行き先の駅（A・B・C）へ届ける配車のゲームです。全3勤務です。JR100devの`METRO WEAVE 2.0.0`（`games/metro_weave/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。行き先の山札（乱数）、分岐と停止、自動ブレーキ、ホームの降車待ち、急行と締め切り、連続配達のボーナス、ハート、目標点と勲章は上流と同じで、上流の1 tickをこの版の1 tickとして移しています。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [タクティクス](Genre-Tactics) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/metro-weave/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `metro-weave.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `41401e6fb286d8845c82a8a63556b9052cc1275655dd9501933a09d4f10ba954` |
+| Package SHA-256 | `707f349fada616b6e7fa59f2aa1d61a7d5fc2d27749c6d308fa2463857d22675` |
+| 起動 | `metro-weave.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/metro-weave-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/metro-weave/0.1.0/metro-weave.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=metro-weave&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面
 
-<img src="media/metro-weave.png" alt="METRO WEAVE: 自動デモで分岐を切り替える場面" width="640">
+<img src="media/metro-weave-play.png" alt="METRO WEAVE: 自動デモで分岐を切り替える場面" width="640">
 
 自動デモで分岐を切り替える場面
 
@@ -127,7 +132,7 @@ tickとキーの時間関係はcycleに依存するため、ルールの一致�
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始直後の状態、分岐の選択、無操作でのハート3つの喪失と原因表示、やり直し、自己試験（30件のfixtureと3勤務の通し遊び）、自動デモでの1つ目の勤務のクリア、BASIC復帰を確認。タイトル曲とクリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -141,8 +146,13 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 10 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `392fa6241235c20d9a444e4d2eb369eeca3e4f25cc610dac2d21eeb0c731e1d4`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

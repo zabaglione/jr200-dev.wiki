@@ -2,21 +2,26 @@
 
 [Home](Home) › [経営・運営](Genre-Management) › ORCHARD DAYS
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 ベリーとリンゴを植え、水をやり、雨を待って収穫し、28日以内に目標の実り（QUOTA）を集めるゲームです。全3季節です。JR100devの`ORCHARD DAYS 2.0.0`（`games/orchard_days/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。種と水の数、井戸、雨の周期、ベリーとリンゴの育ち方、収穫、目標は上流と同じです。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [経営・運営](Genre-Management) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/orchard-days/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `orchard-days.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `9fd2aa23f9f69d459bafa19cc545a116de026db379529603086079ba1ceba3c4` |
+| Package SHA-256 | `326e786997a4f21fb9a521933948196afe910325d7f2feae9263fc66ae17a28b` |
+| 起動 | `orchard-days.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/orchard-days-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/orchard-days/0.1.0/orchard-days.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=orchard-days&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面。畝、苗、ベリー、若木、リンゴ、水滴
 
-<img src="media/orchard-days.png" alt="ORCHARD DAYS: リンゴとベリーが育つ畑" width="640">
+<img src="media/orchard-days-play.png" alt="ORCHARD DAYS: リンゴとベリーが育つ畑" width="640">
 
 リンゴとベリーが育つ畑
 
@@ -122,7 +127,7 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始、カーソル移動、ベリーとリンゴの混ざった畑、1季節目のクリア、28日待機の失敗と再挑戦、種切れ（`NO SEEDS`）、全3季節のクリア、やり直し確認、BASIC復帰を確認。タイトル曲と1季節目のクリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認。水切れ（`WELL IS EMPTY`）は、雨が水を戻すため1・2季節目では起きず、3季節目もモデル上の探索で起きる手順が見つからなかったので、リプレイでは確認していません |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -136,8 +141,13 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 12 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `4b93cda7f0286b4df047ac3cca4e0b5ab8e4ed03caf89613208cd3d300c3a41e`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

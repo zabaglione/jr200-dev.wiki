@@ -2,21 +2,26 @@
 
 [Home](Home) › [パズル](Genre-Puzzle) › MAGNET VAULT
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 磁石で箱を引き寄せ、2つの受け口（菱形）の両方に箱を入れるパズルです。全40の金庫室です。JR100devの`MAGNET VAULT 1.6.1`（`games/magnet_vault/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。40の金庫室（上流`levels.json`）、歩行と向き、前の箱を引く動き、2つの受け口、任意のルーン、手数とPAR、星の評価は上流と同じです。ステージマップ、各金庫室の最高評価、パスワードは、上流の評価つきキャンペーンを写したSDKの`sdk/ranked.inc`で動きます（操作はFROST STEPSと共通です）。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/magnet-vault/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `magnet-vault.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `f9c8f6c4170eaad13bd9799108f61ec8c1160ea326f421660132124b0a8af5c8` |
+| Package SHA-256 | `c45b282c7f31c80867f0e7282276b92745332fdc109a9d75bf0ea20dda615b35` |
+| 起動 | `magnet-vault.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/magnet-vault-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/magnet-vault/0.1.0/magnet-vault.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=magnet-vault&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面
 
-<img src="media/magnet-vault.png" alt="MAGNET VAULT: 箱を引き寄せたあと" width="640">
+<img src="media/magnet-vault-play.png" alt="MAGNET VAULT: 箱を引き寄せたあと" width="640">
 
 箱を引き寄せたあと
 
@@ -126,7 +131,7 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始、歩行と引き寄せ、1室目の星3つと星2つのクリア、やり直し、マップ（タイトル・金庫室・クリア後から）、マップでの選択と開始、パスワードでの復元と誤ったパスワードの拒否、全40室の星3つ、BASIC復帰を確認。タイトル曲と1室目のクリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -140,8 +145,13 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 19 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `e4ad404965e7808479bfa7bd080247eab2f75492eb57fb1275ce0ebf9da931ca`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

@@ -2,21 +2,26 @@
 
 [Home](Home) › [タクティクス](Genre-Tactics) › CHRONO BREACH
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 動いたときだけ時間が進む、20区画の戦術パズルです。衛兵の射線を読み、踏み込んでの攻撃と4マスの射撃で全員を倒し、出口へ抜けます。JR100devの`CHRONO BREACH 1.6.1`（`games/chrono_breach`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。上流はJR-100向けの手書きアセンブリで、規則は上流`src/turn.asm`と、それを独立に写した上流`solve.py`に従います。この版の`tests/model.py`は上流`solve.py`と全323行動で同じ結果になることを確かめた規則に、上流`src/main.asm`のメニューと確認を加えた検証用モデルです。20の区画、弾数、目標行動数は上流の`levels.json`、通しの手順は上流の`solutions.json`です。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [タクティクス](Genre-Tactics) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/chrono-breach/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `chrono-breach.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `87f662f87d1544a261820f37be08792f321230a1fb419b3e6d19f286288fae50` |
+| Package SHA-256 | `48983f4b8825b0b3c86089c567db5165a4a9d50c1c9e7678608fc58f0192e4c6` |
+| 起動 | `chrono-breach.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/chrono-breach-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/chrono-breach/0.1.0/chrono-breach.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=chrono-breach&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面
 
-<img src="media/chrono-breach.png" alt="CHRONO BREACH: 射線をかわして撃ち、衛兵を倒した場面" width="640">
+<img src="media/chrono-breach-play.png" alt="CHRONO BREACH: 射線をかわして撃ち、衛兵を倒した場面" width="640">
 
 射線をかわして撃ち、衛兵を倒した場面
 
@@ -130,7 +135,7 @@
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始、移動と壁での向き変え、待機と最初の一斉射撃、射撃と弾切れ、メニューと照準、メニューからの待機、RESET（YES／NO）、タイトルへ戻る、最初の撃破、最初の区画の突破、射線上での失敗とやり直し、20区画の突破、BASIC復帰を確認。タイトル曲、突破と失敗のジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -144,8 +149,13 @@ CJRに組み込むjr200-dev SDKはBSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](h
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 17 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `1a55ef238ca6e724dbc5b15f757a65e60b92890493c9faa0f01486a3028b097f`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

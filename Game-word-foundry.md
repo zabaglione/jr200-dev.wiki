@@ -2,21 +2,26 @@
 
 [Home](Home) › [パズル](Genre-Puzzle) › WORD FOUNDRY
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 3文字の英単語を1文字ずつ変えて、中継点（VIA）を通ってから目標（TARGET）へたどり着く単語はしごのパズルです。全16面です。JR100devの`WORD FOUNDRY 2.0.0`（`games/word_foundry/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。16語、面ごとの開始・中継・目標の単語、最短手数（PAR）と手数の上限（PAR＋2）は上流と同じです。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/word-foundry/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `word-foundry.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `108ab38ffbdaf809d30d40cd0245f99f0749826d65ea2e40f72bf43d0300f726` |
+| Package SHA-256 | `e7318843eec1a03a80ae130716dde5ef217fb52cb22726e085de63c9a7fe32bf` |
+| 起動 | `word-foundry.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/word-foundry-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/word-foundry/0.1.0/word-foundry.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=word-foundry&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面。CATからDOGへの単語はしご
 
-<img src="media/word-foundry.png" alt="WORD FOUNDRY: CATをCOTに置き換えてVIAに到達。次に選べる単語が緑になる" width="640">
+<img src="media/word-foundry-play.png" alt="WORD FOUNDRY: CATをCOTに置き換えてVIAに到達。次に選べる単語が緑になる" width="640">
 
 CATをCOTに置き換えてVIAに到達。次に選べる単語が緑になる
 
@@ -111,7 +116,7 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始、端、選べない単語、VIA到達、1面クリア、手数切れと再挑戦、全16面のクリア、やり直し確認、BASIC復帰を確認。タイトル曲と1面クリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -125,8 +130,13 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 12 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `f20ad209d37b05b1d7c2a11a3df6487218d5cd151cfabfecaee456339ae0b24c`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

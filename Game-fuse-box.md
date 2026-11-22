@@ -2,21 +2,26 @@
 
 [Home](Home) › [パズル](Genre-Puzzle) › FUSE BOX
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 5×5のスイッチ盤で、行と列ごとに指定された個数だけヒューズを入れるパズルです。全10面です。JR100devの`FUSE BOX 1.6.1`（`games/fuse_box/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。面の生成式、行・列の個数の規則、5段階の切り替え演出は上流と同じです。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/fuse-box/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `fuse-box.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `42fa53a2367527ed1efa250b0f9cecb0f653ce53575cbaabd73da03be8112644` |
+| Package SHA-256 | `c8fe35ea040128311297ff7b29b5589b72861dbef507ab66c22a8de6de9f4084` |
+| 起動 | `fuse-box.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/fuse-box-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/fuse-box/0.1.0/fuse-box.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=fuse-box&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面。入と切のヒューズと切り替え中の形
 
-<img src="media/fuse-box.png" alt="FUSE BOX: 1面で4個のスイッチを入れた途中。合った行と列の数字が緑に反転" width="640">
+<img src="media/fuse-box-play.png" alt="FUSE BOX: 1面で4個のスイッチを入れた途中。合った行と列の数字が緑に反転" width="640">
 
 1面で4個のスイッチを入れた途中。合った行と列の数字が緑に反転
 
@@ -106,7 +111,7 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始、端、入／切の往復、途中、1面クリア、全10面のクリア、やり直し確認、BASIC復帰を確認。タイトル曲と1面クリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -120,8 +125,13 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 10 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `2102554922faedf4f085bb7195868a170f80eeb52675962333f5a339c93fb7e5`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

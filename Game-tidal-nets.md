@@ -2,21 +2,26 @@
 
 [Home](Home) › [経営・運営](Genre-Management) › TIDAL NETS
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 潮の流れを読んで網を投げ、9回の投網と12本のロープで漁獲の目標（QUOTA）を目指す漁のゲームです。全3回の漁です。JR100devの`TIDAL NETS 3.0.0`（`games/tidal_nets/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。潮の向きと強さ、浅い群れと深い群れの流され方、網の幅とロープ、目標の数は上流と同じです。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [経営・運営](Genre-Management) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/tidal-nets/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `tidal-nets.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `75a46f287d4e132dddf3513fac8b610bef9cb33c370150539f4a0bff9abaabbb` |
+| Package SHA-256 | `7c03c7426f32e6881bdc5d0634242a9bb667ac91c85de46ecf1b6b11f00420ec` |
+| 起動 | `tidal-nets.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/tidal-nets-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/tidal-nets/0.1.0/tidal-nets.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=tidal-nets&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面。波と2つの群れ
 
-<img src="media/tidal-nets.png" alt="TIDAL NETS: 広い網で最初の投網をした後" width="640">
+<img src="media/tidal-nets-play.png" alt="TIDAL NETS: 広い網で最初の投網をした後" width="640">
 
 広い網で最初の投網をした後
 
@@ -115,7 +120,7 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始、網の位置と幅、最初の投網、1回目のクリア、ロープ切れの失敗と再挑戦、全3回のクリア、やり直し確認、BASIC復帰を確認。タイトル曲と1回目のクリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -129,8 +134,13 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 11 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `e19d672e61be92186b2b6acecb5b3234cbd8a220eb67bb779077a92bbe18b4df`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

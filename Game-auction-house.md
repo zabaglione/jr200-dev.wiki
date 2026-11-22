@@ -2,21 +2,26 @@
 
 [Home](Home) › [経営・運営](Genre-Management) › AUCTION HOUSE
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 鑑定額と相手の入札を読み、6品の競りで持ち金40を増やすゲームです。全3市場です。JR100devの`AUCTION HOUSE 3.0.0`（`games/auction_house/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。品物の表、市場の乱数、相手が降りる基準、鑑定、目標額は上流と同じです。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [経営・運営](Genre-Management) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/auction-house/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `auction-house.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `5c710b2224b5ae1d589cf001b9ceb9e5ea4308a3d978e76e19983e8cf7ddc653` |
+| Package SHA-256 | `e13d6c98346baef572536cc2f04b1d93bd7c8ca4414a9fcf99ea4ee7468b0d96` |
+| 起動 | `auction-house.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/auction-house-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/auction-house/0.1.0/auction-house.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=auction-house&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面。木槌、壺、コイン
 
-<img src="media/auction-house.png" alt="AUCTION HOUSE: 鑑定で価値を確かめてから入札し、相手が+2で応じた場面" width="640">
+<img src="media/auction-house-play.png" alt="AUCTION HOUSE: 鑑定で価値を確かめてから入札し、相手が+2で応じた場面" width="640">
 
 鑑定で価値を確かめてから入札し、相手が+2で応じた場面
 
@@ -124,7 +129,7 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始、選択肢の移動、鑑定（2回目は無効）と相手の応答、最初の2品、1市場目のクリア、全品見送りの失敗と再挑戦、全3市場のクリア、やり直し確認、BASIC復帰を確認。タイトル曲と1市場目のクリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認。持ち金不足（`NO CASH`）は通常の進行では起きないため、リプレイでは確認していません |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -138,8 +143,13 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 12 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `80a38b74cf60ca064e6fc3a8b3438fd125807da4bbe275067ca182a0853a7f6f`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

@@ -2,21 +2,26 @@
 
 [Home](Home) › [探索](Genre-Exploration) › QUIET ROUTE
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 JR100devの同名ステルスゲームをJR-200用に再実装した第2弾の候補作品です。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
+| 状態 | 公開 |
 | 版 | `0.1.0` |
 | ジャンル | [探索](Genre-Exploration) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/quiet-route/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `quiet-route.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `f8f89697a5ed0e255c4ff3f392b216853ec82d2306deb48287f90446229bf574` |
+| Package SHA-256 | `bbe29dc05f58c03ffb011a46439159e2d7188c3ab3db7c6ef4d974fe803a0aae` |
+| 起動 | `quiet-route.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/quiet-route-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/quiet-route/0.1.0/quiet-route.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=quiet-route&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@ JR100devの同名ステルスゲームをJR-200用に再実装した第2弾の�
 
 所有ROM/FONTで通常MLOAD/USR後のタイトル画面（画面全体・無加工）
 
-<img src="media/quiet-route.png" alt="QUIET ROUTE: 所有ROM/FONTで通常MLOAD/USR後、1経路目の開始画面（画面全体・無加工）" width="640">
+<img src="media/quiet-route-play.png" alt="QUIET ROUTE: 所有ROM/FONTで通常MLOAD/USR後、1経路目の開始画面（画面全体・無加工）" width="640">
 
 所有ROM/FONTで通常MLOAD/USR後、1経路目の開始画面（画面全体・無加工）
 
@@ -36,7 +41,7 @@ JR100devの同名ステルスゲームをJR-200用に再実装した第2弾の�
 
 ## 動画
 
-[所有ROM/FONTで通常MLOAD/USR後、機密取得と1経路目の脱出までを音付きで記録（画面全体・無加工）](media/quiet-route-goal.webm)（WebM、音付き、15.2秒、4倍速）
+[所有ROM/FONTで通常MLOAD/USR後、機密取得と1経路目の脱出までを音付きで記録（画面全体・無加工）](media/quiet-route-goal.webm)（WebM、音付き、15.2秒、4.0倍速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -87,7 +92,7 @@ MLOAD/USRを分けて実施しました。全6経路のクリア、補給、電�
 RAM状態を独立ルールモデルと照合しました。合成profileではやり直しのNO/YES、
 CTRL+C後の画面・属性・FONT・PCG・stack guardも照合しました。所有ROM/FONTを
 使ったローカルブラウザでは通常MLOAD/USR、移動、BASIC復帰、画面復元と外部要求0件を
-確認。物理JR-200と公開版の動作は未確認です。
+確認。物理JR-200は未確認です。
 
 ### ライセンス
 
@@ -96,17 +101,18 @@ CTRL+C後の画面・属性・FONT・PCG・stack guardも照合しました。�
 SHA-256は[UPSTREAM.md](https://github.com/zabaglione/jr200-dev/blob/main/games/quiet-route/UPSTREAM.md)、移植固有コードのMIT全文は[LICENSE](https://github.com/zabaglione/jr200-dev/blob/main/games/quiet-route/LICENSE)、
 共通SDKのBSD-3-Clause表示は[THIRD_PARTY_NOTICES.md](https://github.com/zabaglione/jr200-dev/blob/main/games/quiet-route/THIRD_PARTY_NOTICES.md)を参照してください。
 
-この0.1.0は開発中です。公開Wikiには紹介と画面を掲載しますが、CJR・ZIPは
-Releaseや公開Webで配信していません。CJR・ZIPの公開には作品版と配信先について
-別の承認が必要です。
-
 ## 版と検証
 
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 12 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | ギャラリー撮影記録あり（3画面・動画）、固定パッケージ未作成 |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `116343efd82a9dbc34e035ebe9b8f049196596893e78748fe3066be3b72d3452`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

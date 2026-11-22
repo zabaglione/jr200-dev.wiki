@@ -2,21 +2,26 @@
 
 [Home](Home) › [探索](Genre-Exploration) › ABYSS SIGNAL
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 32×32マスの暗い海で小さな潜水艇を操り、5つの観測地点を記録して基地へ帰還する海底探索ゲームです。JR100devの`ABYSS SIGNAL 1.6.1`（`games/abyss_signal`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。上流はJR-100向けの手書きアセンブリで、ルールは上流の`model.py`（Pythonの独立モデル）と一致します。この版の`tests/model.py`はその`advance()`をそのまま持ち、上流`src/main.asm`の操作パネル・観測画面・確認を加えた検証用モデルです。海域の地図と5地点は上流の`world.json`です。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [探索](Genre-Exploration) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/abyss-signal/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `abyss-signal.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `5e5344a286642d6ad248885aad694ad43ceb5fe9ff053f3e9c017b4c2f94c70c` |
+| Package SHA-256 | `80e2251961f535cf016b68c5a9fa98a078ec25f4bd03f3851fe47c2436e17482` |
+| 起動 | `abyss-signal.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/abyss-signal-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/abyss-signal/0.1.0/abyss-signal.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=abyss-signal&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面
 
-<img src="media/abyss-signal.png" alt="ABYSS SIGNAL: ソナーの走査線が視界を横切る場面" width="640">
+<img src="media/abyss-signal-play.png" alt="ABYSS SIGNAL: ソナーの走査線が視界を横切る場面" width="640">
 
 ソナーの走査線が視界を横切る場面
 
@@ -40,7 +45,7 @@
 
 ## 動画
 
-[5地点を記録して基地へ帰還する（117行動、等速）](media/abyss-signal-goal.webm)（WebM、音付き、34.5秒、等速）
+[5地点を記録して基地へ帰還する（117行動、2倍速）](media/abyss-signal-goal.webm)（WebM、音付き、34.5秒、2.0倍速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -95,6 +100,8 @@
 | 酸素バー | 水色（30以下で赤） | 帯 |
 | 船体 | 黄 | 丸 |
 
+移動と海流での移動では、途中で半マス（1文字）分ずらした画面を1コマはさんでから、新しいマスを表示します。視界が動くときは視界全体が1文字ずつ流れ、視界の端では潜水艇が半マス進みます。
+
 観測画面は5地点それぞれに、海底の上に遺構（中継塔、門、結晶、アンテナ群、黒い球）を自作のPCGで描き、一行の説明を添えています。
 
 ### 音
@@ -118,7 +125,7 @@
 2. BASICから`A=USR($1000)`を実行します。
 3. 終了後はBASICへ戻り、画面・ユーザー文字・文字RAM・キー制御ポートは起動前の状態に戻り、3つの音源は止まります。
 
-標準のRAM構成で、ロード先は`$1000-$2FFF`、作業領域は`$3000-$4FFF`（専用stackを含む）です。
+標準のRAM構成で、ロード先は`$1000-$3FFF`、作業領域は`$4000-$5FFF`（専用stackを含む）です。
 海域の地図は1マス4bitで収め（`src/world.inc`）、行の番地表で引きます。
 
 ### 開発と検証
@@ -126,7 +133,7 @@
 ターン制なので、タイトル・パネル・各規則・通しの成功と失敗を固定エミュレータのキーreplayで確かめます。
 `tests/expectations.json`の期待値は`tests/model.py`が計算した値で、エミュレータの出力を写したものではありません。
 `synthetic-survey`は上流`replay.py`と同じ手順（各区間でソナー、最短経路、パネルから記録、最後に基地）で117行動を再生し、
-酸素80・船体4を残して成功します（上流の試験と同じ結果）。キーの間隔は1行動30万cycle、ソナーは130万cycleです。
+酸素80・船体4を残して成功します（上流の試験と同じ結果）。キーの間隔は1行動65万cycle、ソナーは165万cycleです（半マスのコマの描画を含みます）。
 ソナーの走査線は、描画全体をやり直さず線だけを画面へ書くため、1段ごとに1フレームです。
 `src/world.inc`は`python3 games/abyss-signal/tests/make_world.py`で生成します。
 
@@ -135,7 +142,7 @@
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始、移動と待機、岩礁への衝突、パネルの移動と開閉、範囲外の記録、静音、ソナー、RESTARTとTITLEの確認、最初の地点の記録と観測画面、117行動の通しでの帰還、船体の喪失と失敗、やり直し、BASIC復帰を確認。タイトル曲と成功・失敗のジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル、最初の地点の記録、117行動の通しで5地点を記録して基地へ帰還するまでを確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -150,8 +157,13 @@ CJRに組み込むjr200-dev SDKはBSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](h
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 16 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `1058871641714198784c23a336f374bb6dc15937765bbf929ee0627d9d20fb92`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 

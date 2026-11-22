@@ -2,21 +2,26 @@
 
 [Home](Home) › [パズル](Genre-Puzzle) › PHASE PAIRS
 
-> 開発中の版の紹介です。CJRとパッケージは配布していません。
-
 4×4の盤で、上下左右に隣り合い合計が10になる2つの数を組にして消していくパズルです。全10面です。JR100devの`PHASE PAIRS 1.6.1`（`games/phase_pairs/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。10面の盤（上流`levels.json`）、組の条件、合体の演出、誤りの種類、6回の上限は上流と同じです。
 
 | 項目 | 内容 |
 | --- | --- |
-| 状態 | 開発中（CJR未公開） |
-| 版 | `0.1.0-dev` |
+| 状態 | 公開 |
+| 版 | `0.1.0` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/phase-pairs/LICENSE)。組み込むSDKはBSD-3-Clause |
-| 想定する起動 | `phase-pairs.cjr`を`MLOAD`し、`A=USR($1000)` |
+| CJR SHA-256 | `93cf4bc488d3d41175fd5caad3ea6f76af69cc885d45b116d46a860afa2d5ef0` |
+| Package SHA-256 | `545e236af7067de2ce8b19ed7a1d72290eef736c12b31fc16930d4a90458139c` |
+| 起動 | `phase-pairs.cjr`を`MLOAD`し、`A=USR($1000)` |
 
-## 開発者向け試用
+## 遊ぶ
 
-配布前の開発版です。開発者は[作品プロジェクトの手順](https://github.com/zabaglione/jr200-dev/blob/main/docs/PROJECTS.md)でCJRをbuildし、ローカルで確認できます。
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/phase-pairs-0.1.0.zip)
+
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/phase-pairs/0.1.0/phase-pairs.cjr)
+
+[遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=phase-pairs&launch=1)
+保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
 ## 画面
 
@@ -24,7 +29,7 @@
 
 タイトル画面。3と7、4と6の札
 
-<img src="media/phase-pairs.png" alt="PHASE PAIRS: 2組を消した後の盤" width="640">
+<img src="media/phase-pairs-play.png" alt="PHASE PAIRS: 2組を消した後の盤" width="640">
 
 2組を消した後の盤
 
@@ -113,7 +118,7 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | タイトル、説明、開始、カーソル移動、1つ目と候補の表示、2組の合体、2種類の誤り、1面目のクリア、6回の誤りでの失敗と再挑戦、全10面のクリア、やり直し確認、BASIC復帰を確認。タイトル曲と1面目のクリアのジングルでPCMのpeak 21000（3系統の同時発音）を確認 |
-| 所有ROM/FONTでの通常`MLOAD`/`USR` | 未実施 |
+| 所有ROM/FONTでの通常`MLOAD`/`USR`（固定エミュレータ） | タイトル画面と開始入力後のプレイ画面を確認 |
 | 物理JR-200 | 未実施 |
 
 ### ライセンス
@@ -127,8 +132,13 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 区分 | 状態 |
 | --- | --- |
 | ROMなし合成実行（固定エミュレータ） | 13 profileの期待値 |
-| 所有ROM/FONTでの通常MLOAD/USR | profileなし |
+| 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
+
+- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
+- Source snapshot SHA-256: `9acac5c637b3ace84147768c5458f07f3d0b88c6c6ea37d6b807739ec40c518c`
+- Runner: `0.3.0`
+- Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
 ## ソース
 
