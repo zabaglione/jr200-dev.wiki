@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [経営・運営](Genre-Management) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/orchard-days/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `9fd2aa23f9f69d459bafa19cc545a116de026db379529603086079ba1ceba3c4` |
-| Package SHA-256 | `326e786997a4f21fb9a521933948196afe910325d7f2feae9263fc66ae17a28b` |
+| CJR SHA-256 | `e9daf61fe958a5b2d6af3d9bf0414c9b26ce72b27a323f41dd5af152063dda56` |
+| Package SHA-256 | `b3804a9d8600f92f408c65e6abcbb49b3627837d986b21e293c9b903db2c2672` |
 | 起動 | `orchard-days.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/orchard-days-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/orchard-days-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/orchard-days/0.1.0/orchard-days.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/orchard-days/0.1.1/orchard-days.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=orchard-days&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/orchard-days-main-f16a800-title.png" alt="ORCHARD DAYS — タイトル画面。畝、苗、ベリー、若木、リンゴ、水滴" width="640">
-
-タイトル画面。畝、苗、ベリー、若木、リンゴ、水滴
-
-<img src="media/orchard-days-main-f16a800-help.png" alt="ORCHARD DAYS — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/orchard-days-main-f16a800-play.png" alt="ORCHARD DAYS — リンゴとベリーが育つ畑" width="640">
-
-リンゴとベリーが育つ畑
-
-<img src="media/orchard-days-main-f16a800-clear.png" alt="ORCHARD DAYS — 実りが目標に届いた1季節目のクリア" width="640">
-
-実りが目標に届いた1季節目のクリア
-
-<img src="media/orchard-days-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1季節目にベリーを植えて育て、目標の実りに届くまで](media/orchard-days-main-f16a800-video.webm)（ダウンロード、音付きWebM、19.7秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/orchard-days-title.png" alt="ORCHARD DAYS: タイトル画面。畝、苗、ベリー、若木、リンゴ、水滴" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1季節目にベリーを植えて育て、目標の実りに届くまで](media/orchard-days-goal.webm)（WebM、音付き、19.7秒、等速）
+[1季節目にベリーを植えて育て、目標の実りに届くまで](media/orchard-days-goal.webm)（WebM、音付き、19.8秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -172,8 +144,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `4b93cda7f0286b4df047ac3cca4e0b5ab8e4ed03caf89613208cd3d300c3a41e`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `6353494697d90651ee960761c29502730f71d48e3b5281321801c7da3eda6866`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

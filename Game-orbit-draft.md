@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [テーブル](Genre-Tabletop) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/orbit-draft/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `d130b79e4486490cf2658a5838fd05b607cb4f06d9c975092bb9ca0d56ead070` |
-| Package SHA-256 | `1f87571c392f1050a527d4cfab5c4b9355058440945db05956214298babd028d` |
+| CJR SHA-256 | `20ccd588632b8771b1b22f77e36dc7c0b64d6630115bc6112b0803af2b115657` |
+| Package SHA-256 | `7b53024f6b8391bf669c606de70ed7ae8d5da597efda755bebcff55ed1ddc6a5` |
 | 起動 | `orbit-draft.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/orbit-draft-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/orbit-draft-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/orbit-draft/0.1.0/orbit-draft.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/orbit-draft/0.1.1/orbit-draft.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=orbit-draft&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/orbit-draft-main-f16a800-title.png" alt="ORBIT DRAFT — タイトル画面。5種類の札" width="640">
-
-タイトル画面。5種類の札
-
-<img src="media/orbit-draft-main-f16a800-help.png" alt="ORBIT DRAFT — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/orbit-draft-main-f16a800-play.png" alt="ORBIT DRAFT — 2枚を落とした盤面とメニュー" width="640">
-
-2枚を落とした盤面とメニュー
-
-<img src="media/orbit-draft-main-f16a800-clear.png" alt="ORBIT DRAFT — 連鎖で目標に届いた1ラウンド目のクリア" width="640">
-
-連鎖で目標に届いた1ラウンド目のクリア
-
-<img src="media/orbit-draft-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[札を落として3つ並べ、1ラウンド目の目標に届くまで](media/orbit-draft-main-f16a800-video.webm)（ダウンロード、音付きWebM、12.5秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/orbit-draft-title.png" alt="ORBIT DRAFT: タイトル画面。5種類の札" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[札を落として3つ並べ、1ラウンド目の目標に届くまで](media/orbit-draft-goal.webm)（WebM、音付き、12.5秒、等速）
+[札を落として3つ並べ、1ラウンド目の目標に届くまで](media/orbit-draft-goal.webm)（WebM、音付き、12.6秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -92,12 +64,12 @@
 | key | 動作 |
 | --- | --- |
 | `A` / `D` | 候補の札を選ぶ。盤では列（`COL`）や落とす位置を選ぶ |
-| `W` / `S` | 盤では行（`ROW`）を選ぶ。`S`で下のメニュー（CARD・ROW・COL）へ |
+| `W` / `S` | 盤では行を選ぶ。`S`で下のメニュー（札を落とす・行を回す・列を回す）へ |
 | `RETURN` | 候補の決定、札を落とす、行・列を回す、メニューの決定 |
 | `SPACE` | 新しいゲームの確認。初期選択はNO、`A`/`D`で選び`RETURN`で確定（盤面と得点をリセット） |
 | `ESC` / `CTRL+C` | ゲームを終えてBASICへ戻る |
 
-`ROW`・`COL`は、メニューで`CARD`を選び直すまで続けて使えます。札が落ちる、回る、光って消える演出が終わってから次のキーを押してください。
+行・列の回転は、札を落とすアイコンを選び直すまで続けて使えます。札が落ちる、回る、光って消える演出が終わってから次のキーを押してください。
 
 ### 最初の目標と序盤のコツ
 
@@ -174,8 +146,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `bcdb1de511f4185f11579bcb064797652258fc517a84562b7998c44ac272b414`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `163814c8fc7dece80f1c79ef7e0add63288248a077d549ea01267e5e8799d8ee`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

@@ -7,55 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [タクティクス](Genre-Tactics) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/chrono-breach/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `87f662f87d1544a261820f37be08792f321230a1fb419b3e6d19f286288fae50` |
-| Package SHA-256 | `48983f4b8825b0b3c86089c567db5165a4a9d50c1c9e7678608fc58f0192e4c6` |
+| CJR SHA-256 | `9999c2132415cdfffedbe4deae37c5e83da0e481b035647c227532a713668c0c` |
+| Package SHA-256 | `c90b7e83ada444d6c91903893087ec62577a4ef3ca2b4cbb993fd586896632dc` |
 | 起動 | `chrono-breach.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/chrono-breach-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/chrono-breach-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/chrono-breach/0.1.0/chrono-breach.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/chrono-breach/0.1.1/chrono-breach.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=chrono-breach&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/chrono-breach-main-f16a800-title.png" alt="CHRONO BREACH — タイトル画面" width="640">
-
-タイトル画面
-
-<img src="media/chrono-breach-main-f16a800-help.png" alt="CHRONO BREACH — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/chrono-breach-main-f16a800-play.png" alt="CHRONO BREACH — 射線をかわして撃ち、衛兵を倒した場面" width="640">
-
-射線をかわして撃ち、衛兵を倒した場面
-
-<img src="media/chrono-breach-main-f16a800-menu.png" alt="CHRONO BREACH — 戦術メニューで照準を選ぶ場面" width="640">
-
-戦術メニューで照準を選ぶ場面
-
-<img src="media/chrono-breach-main-f16a800-goal.png" alt="CHRONO BREACH — 20区画すべてを突破する" width="640">
-
-20区画すべてを突破する
-
-<img src="media/chrono-breach-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[最初の区画FIRST CONTACTを突破する（11行動、等速）](media/chrono-breach-main-f16a800-video.webm)（ダウンロード、音付きWebM、5.3秒、等速）
-
-撮影方法は合成ROMで再現した操作です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/chrono-breach-title.png" alt="CHRONO BREACH: タイトル画面" width="640">
 
@@ -75,9 +43,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[最初の区画FIRST CONTACTを突破する（11行動、等速）](media/chrono-breach-goal.webm)（WebM、音付き、5.3秒、等速）
+[最初の区画FIRST CONTACTを突破する（11行動、等速）](media/chrono-breach-goal.webm)（WebM、音付き、5.4秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -184,8 +152,8 @@ CJRに組み込むjr200-dev SDKはBSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](h
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `1a55ef238ca6e724dbc5b15f757a65e60b92890493c9faa0f01486a3028b097f`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `443bead91be3beeebe3e667a0dbbb86865fe3cc4e351a0baaf777a4f24f526c3`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

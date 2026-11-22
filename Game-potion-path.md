@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [経営・運営](Genre-Management) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/potion-path/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `f637da392a7f7af7da7cf38b99c8011b18e7a5484ec6da4cf5c2e72f15b9528f` |
-| Package SHA-256 | `6cc230f7263294ed4f04b4b5386715ec04e3427d14ace635c0e60828fa214dc5` |
+| CJR SHA-256 | `71f88897eadf7276c69133289fadbe95ca2207beb09ee34508732983bbb15b7d` |
+| Package SHA-256 | `bcd165e253ca3b82e396c16d4ba831de36e3476352c0e8b77f14bd9ce775183a` |
 | 起動 | `potion-path.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/potion-path-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/potion-path-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/potion-path/0.1.0/potion-path.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/potion-path/0.1.1/potion-path.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=potion-path&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/potion-path-main-f16a800-title.png" alt="POTION PATH — タイトル画面。フラスコ、盤、毒、注文の星" width="640">
-
-タイトル画面。フラスコ、盤、毒、注文の星
-
-<img src="media/potion-path-main-f16a800-help.png" alt="POTION PATH — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/potion-path-main-f16a800-play.png" alt="POTION PATH — 1回注いで薬が動いた場面" width="640">
-
-1回注いで薬が動いた場面
-
-<img src="media/potion-path-main-f16a800-clear.png" alt="POTION PATH — 薬が注文の星に着いた1注文目のクリア" width="640">
-
-薬が注文の星に着いた1注文目のクリア
-
-<img src="media/potion-path-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1注文目で2種類の材料を注ぎ、薬を星へ届けるまで](media/potion-path-main-f16a800-video.webm)（ダウンロード、音付きWebM、4.2秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/potion-path-title.png" alt="POTION PATH: タイトル画面。フラスコ、盤、毒、注文の星" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1注文目で2種類の材料を注ぎ、薬を星へ届けるまで](media/potion-path-goal.webm)（WebM、音付き、4.2秒、等速）
+[1注文目で2種類の材料を注ぎ、薬を星へ届けるまで](media/potion-path-goal.webm)（WebM、音付き、4.3秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -165,8 +137,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `ae13d2650e1ebf69263548acf710f6f2cfa2531c0bc0646100a34e50f318f368`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `6b8ffa50f73308c6acb78a8ea543470966a2b498fe8642b678c492bfb855c7d5`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

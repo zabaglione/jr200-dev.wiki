@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [探索](Genre-Exploration) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/shadow-archive/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `3539c47ee6caf0ebe87b38ba63dbd78cc23a3f2f0547c8bf8deaf3979ed8689c` |
-| Package SHA-256 | `a7431860ed8be42ae3889a94ccc549aada55781fd25864767d598fb6a5fbac56` |
+| CJR SHA-256 | `12d8ededc230694da0e81187c7e6cf3d4063aa6ba5787a54e276ee7c533956e8` |
+| Package SHA-256 | `0c8298d01a096433b2ecb0071d7974274b05259d91324c00e9639ad648110354` |
 | 起動 | `shadow-archive.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/shadow-archive-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/shadow-archive-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/shadow-archive/0.1.0/shadow-archive.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/shadow-archive/0.1.1/shadow-archive.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=shadow-archive&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/shadow-archive-main-f16a800-title.png" alt="SHADOW ARCHIVE — タイトル画面。帽子・眼鏡・ネクタイの組み合わせの6つの顔" width="640">
-
-タイトル画面。帽子・眼鏡・ネクタイの組み合わせの6つの顔
-
-<img src="media/shadow-archive-main-f16a800-help.png" alt="SHADOW ARCHIVE — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/shadow-archive-main-f16a800-play.png" alt="SHADOW ARCHIVE — 調書を2冊開き、食い違う容疑者が赤くなった場面" width="640">
-
-調書を2冊開き、食い違う容疑者が赤くなった場面
-
-<img src="media/shadow-archive-main-f16a800-clear.png" alt="SHADOW ARCHIVE — 犯人を告発してGOLD DETECTIVEで解決" width="640">
-
-犯人を告発してGOLD DETECTIVEで解決
-
-<img src="media/shadow-archive-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1件目で調書を2冊開き、犯人を告発してGOLDで解決し、3声のジングルが鳴るまで（音付き）](media/shadow-archive-main-f16a800-video.webm)（ダウンロード、音付きWebM、3.1秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/shadow-archive-title.png" alt="SHADOW ARCHIVE: タイトル画面。帽子・眼鏡・ネクタイの組み合わせの6つの顔" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1件目で調書を2冊開き、犯人を告発してGOLDで解決し、3声のジングルが鳴るまで（音付き）](media/shadow-archive-goal.webm)（WebM、音付き、3.1秒、等速）
+[1件目で調書を2冊開き、犯人を告発してGOLDで解決し、3声のジングルが鳴るまで（音付き）](media/shadow-archive-goal.webm)（WebM、音付き、3.2秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -160,8 +132,8 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `211a94c153b3b1588bd6c0a89457e83c6775fed2f631479646934b7e2ab3dcc6`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `91dd7c4e29b76daa5d65c581b5238f9ae3fef23d037de6b1f950b7fa79bbc40b`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

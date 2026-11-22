@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/pendulum-port/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `274885990b17909519a4e545711f1c97b8279d9741fd00998d33cb702b0c0c6c` |
-| Package SHA-256 | `65c67d2e32361e632872ee3fd87c4c1da4eb61729c8cf2fe0a5c27da49760b68` |
+| CJR SHA-256 | `46680f9fc3cd5dc9c61e2b23c38a6517e6a64c7534c6e5d0645d1d2fbb3f9cb5` |
+| Package SHA-256 | `642dcfc5550d72122ff730b36f6413a1d55a1cee96969a8dee6048dacaf9a3d8` |
 | 起動 | `pendulum-port.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/pendulum-port-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/pendulum-port-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/pendulum-port/0.1.0/pendulum-port.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/pendulum-port/0.1.1/pendulum-port.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=pendulum-port&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/pendulum-port-main-f16a800-title.png" alt="PENDULUM PORT — タイトル画面" width="640">
-
-タイトル画面
-
-<img src="media/pendulum-port-main-f16a800-help.png" alt="PENDULUM PORT — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/pendulum-port-main-f16a800-play.png" alt="PENDULUM PORT — 自動デモで振り子が揺れる場面" width="640">
-
-自動デモで振り子が揺れる場面
-
-<img src="media/pendulum-port-main-f16a800-clear.png" alt="PENDULUM PORT — 6回目の着地で1つ目の航路をクリア" width="640">
-
-6回目の着地で1つ目の航路をクリア
-
-<img src="media/pendulum-port-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1つ目の航路の自動デモ（6回着地してクリア）](media/pendulum-port-main-f16a800-video.webm)（ダウンロード、音付きWebM、7.9秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/pendulum-port-title.png" alt="PENDULUM PORT: タイトル画面" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1つ目の航路の自動デモ（6回着地してクリア）](media/pendulum-port-goal.webm)（WebM、音付き、7.9秒、等速）
+[1つ目の航路の自動デモ（6回着地してクリア）](media/pendulum-port-goal.webm)（WebM、音付き、8.0秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -172,8 +144,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `cbb81a3d2437acb143a65a5e764ad227f5d8201b7c965f53e3be8e9f813f938c`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `bceab1dcddf7f0634db74c7b7cbe890ee542435aa4d5193983ed7cf485368314`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

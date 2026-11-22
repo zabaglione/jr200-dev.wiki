@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/magnet-vault/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `f9c8f6c4170eaad13bd9799108f61ec8c1160ea326f421660132124b0a8af5c8` |
-| Package SHA-256 | `c45b282c7f31c80867f0e7282276b92745332fdc109a9d75bf0ea20dda615b35` |
+| CJR SHA-256 | `aa5b3ed87fea23f7511bedcbb9eaf5bd37d86e288c5b81a33e7746acd9f2e257` |
+| Package SHA-256 | `567487c8ff8346e495c12f0d2d2c3c79fdcd9001c49586622748071d1e7c4bcb` |
 | 起動 | `magnet-vault.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/magnet-vault-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/magnet-vault-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/magnet-vault/0.1.0/magnet-vault.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/magnet-vault/0.1.1/magnet-vault.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=magnet-vault&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/magnet-vault-main-f16a800-title.png" alt="MAGNET VAULT — タイトル画面" width="640">
-
-タイトル画面
-
-<img src="media/magnet-vault-main-f16a800-help.png" alt="MAGNET VAULT — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/magnet-vault-main-f16a800-play.png" alt="MAGNET VAULT — 箱を引き寄せたあと" width="640">
-
-箱を引き寄せたあと
-
-<img src="media/magnet-vault-main-f16a800-clear.png" alt="MAGNET VAULT — 星3つで1室目をクリア" width="640">
-
-星3つで1室目をクリア
-
-<img src="media/magnet-vault-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1室目を星3つでクリア](media/magnet-vault-main-f16a800-video.webm)（ダウンロード、音付きWebM、5.2秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/magnet-vault-title.png" alt="MAGNET VAULT: タイトル画面" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1室目を星3つでクリア](media/magnet-vault-goal.webm)（WebM、音付き、5.2秒、等速）
+[1室目を星3つでクリア](media/magnet-vault-goal.webm)（WebM、音付き、5.3秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -176,8 +148,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `e4ad404965e7808479bfa7bd080247eab2f75492eb57fb1275ce0ebf9da931ca`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `232d70213ae71b6513a5d57e3a907389728c8ede9fe7c7586dd230c03eceea00`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

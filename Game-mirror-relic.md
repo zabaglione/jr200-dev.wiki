@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [探索](Genre-Exploration) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/mirror-relic/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `ff301c4ef9e342438093b2d24d85f38c08a93bcc0b3c62b98f71e75130f82f05` |
-| Package SHA-256 | `49a1978d5a0135bc8523856dd3d38987df7e166bb93f051d86db683031058624` |
+| CJR SHA-256 | `dea4719639ff9293ac72afecc05c2acfd88fd90e47b137164ad4bd5663eb737c` |
+| Package SHA-256 | `240498aea9cf3a8fdcc6623deaa5827ba17a06ad213b9a3f5dc6e20429161362` |
 | 起動 | `mirror-relic.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/mirror-relic-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/mirror-relic-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/mirror-relic/0.1.0/mirror-relic.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/mirror-relic/0.1.1/mirror-relic.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=mirror-relic&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/mirror-relic-main-f16a800-title.png" alt="MIRROR RELIC — タイトル画面。壁、遺物、探検者、出口の並び" width="640">
-
-タイトル画面。壁、遺物、探検者、出口の並び
-
-<img src="media/mirror-relic-main-f16a800-help.png" alt="MIRROR RELIC — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/mirror-relic-main-f16a800-play.png" alt="MIRROR RELIC — 時計回りに回転して位相Bの遺物を拾った場面" width="640">
-
-時計回りに回転して位相Bの遺物を拾った場面
-
-<img src="media/mirror-relic-main-f16a800-clear.png" alt="MIRROR RELIC — 3つの遺物を拾い、開いた出口で1広間クリア" width="640">
-
-3つの遺物を拾い、開いた出口で1広間クリア
-
-<img src="media/mirror-relic-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1広間で3つの遺物を位相に合わせて拾い、出口でクリアして3声のジングルが鳴るまで（音付き）](media/mirror-relic-main-f16a800-video.webm)（ダウンロード、音付きWebM、10.8秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/mirror-relic-title.png" alt="MIRROR RELIC: タイトル画面。壁、遺物、探検者、出口の並び" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1広間で3つの遺物を位相に合わせて拾い、出口でクリアして3声のジングルが鳴るまで（音付き）](media/mirror-relic-goal.webm)（WebM、音付き、10.8秒、等速）
+[1広間で3つの遺物を位相に合わせて拾い、出口でクリアして3声のジングルが鳴るまで（音付き）](media/mirror-relic-goal.webm)（WebM、音付き、10.9秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -94,7 +66,7 @@
 | `SPACE` | この広間のやり直し確認。初期選択はNO、`A`/`D`で選び`RETURN`で確定 |
 | `ESC` / `CTRL+C` | ゲームを終えてBASICへ戻る |
 
-回転の移動と遺物の光の演出が終わってから次のキーを押してください。演出中のキーは捨てられます。
+回転や遺物の光の演出中に押した方向キーは、移動を再開できる時点で反映します。
 
 ### 最初の目標と序盤のコツ
 
@@ -167,8 +139,8 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `71f254752ecad81c1bdcb735e29ea8f4dc658968c3c9d3982a6dc98b30f9422d`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `8d07c30ff4d3d2b588406e243d6ff0bdb405205a9a24c837fe0a9de74dd50dd3`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

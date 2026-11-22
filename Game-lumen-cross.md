@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/lumen-cross/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `20331241139e3f64813234baea0dc5870c430269957929041ccb501d67e59f1c` |
-| Package SHA-256 | `8bc380c1772cddd3fd9e00a13917b4957f98a4e43a84ab3e0f8585b8fd1e3c52` |
+| CJR SHA-256 | `24d66368da2224fda52094fffe56699f30ef1e927d7f89f918e8d1b909b3a512` |
+| Package SHA-256 | `436e9bb1ef4eeb0af3df3518d58fe511951c09547b06edd1b9113c1a641a6a3c` |
 | 起動 | `lumen-cross.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/games-2026-09-25/lumen-cross-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/lumen-cross-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/lumen-cross/0.1.0/lumen-cross.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/lumen-cross/0.1.1/lumen-cross.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=lumen-cross&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/lumen-cross-main-f16a800-title.png" alt="LUMEN CROSS — 所有ROM/FONTで通常MLOAD/USR後、タイトル画面（画面全体・無加工）" width="640">
-
-所有ROM/FONTで通常MLOAD/USR後、タイトル画面（画面全体・無加工）
-
-<img src="media/lumen-cross-main-f16a800-help.png" alt="LUMEN CROSS — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/lumen-cross-main-f16a800-play.png" alt="LUMEN CROSS — 所有ROM/FONTで通常MLOAD/USR後、ステージ1開始直後。カーソルの十字に^の予告が付く（画面全体・無加工）" width="640">
-
-所有ROM/FONTで通常MLOAD/USR後、ステージ1開始直後。カーソルの十字に^の予告が付く（画面全体・無加工）
-
-<img src="media/lumen-cross-main-f16a800-clear.png" alt="LUMEN CROSS — 所有ROM/FONTで通常MLOAD/USR後、ステージ1をPAR 4回で全消灯し、PERFECT CIRCUITを表示（画面全体・無加工）" width="640">
-
-所有ROM/FONTで通常MLOAD/USR後、ステージ1をPAR 4回で全消灯し、PERFECT CIRCUITを表示（画面全体・無加工）
-
-<img src="media/lumen-cross-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[所有ROM/FONTで通常MLOAD/USR後、ステージ1を開始してPAR 4回で全消灯するまで（音付き）（画面全体・無加工）](media/lumen-cross-main-f16a800-video.webm)（ダウンロード、音付きWebM、6秒、等速）
-
-動画の撮影方法はローカル実ROMで通常カセット起動です。操作図解には合成ROMによる撮影を含みます。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/lumen-cross-title.png" alt="LUMEN CROSS: 所有ROM/FONTで通常MLOAD/USR後、タイトル画面（画面全体・無加工）" width="640">
 
@@ -67,9 +39,9 @@
 
 所有ROM/FONTをローカルで読み込み、通常MLOAD/USRで実行した固定エミュレータの320×224画面を加工せず記録しました。メーカーFONTの字形が映る場合がありますが、ROM/FONTファイル自体は配布していません。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[所有ROM/FONTで通常MLOAD/USR後、ステージ1を開始してPAR 4回で全消灯するまで（音付き）（画面全体・無加工）](media/lumen-cross-goal.webm)（WebM、音付き、6秒、等速）
+[所有ROM/FONTで通常MLOAD/USR後、ステージ1を開始してPAR 4回で全消灯するまで（音付き）（画面全体・無加工）](media/lumen-cross-goal.webm)（WebM、音付き、6.1秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -91,7 +63,8 @@
 | `CTRL+C` | ゲームの終了処理を通してBASICへ戻る。Webエミュレータでは`CTRL+SHIFT+C`で送る |
 
 タイトルで`RETURN`以外の操作キーを押すと遊び方の画面、もう一度押すとタイトルへ戻ります。
-失敗後の`RETURN`もやり直し確認を開きます。反転の演出中に押したキーは捨てられます。
+失敗後の`RETURN`もやり直し確認を開きます。反転演出中に押した`W`/`A`/`S`/`D`は順番に保留し、
+演出後に処理します。`RETURN`と`SPACE`は演出中は受け付けません。
 ジョイスティックには対応していません。
 Webエミュレータの`Escape`キーはJR-200の`BREAK`（NMI）です。ゲームの終了処理を通らず、
 画面が復元されないため、終了操作には使わないでください。
@@ -152,8 +125,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `25c50409af8e8f4909c9dbb9bb64cdb71bb3c4ae`
-- Source snapshot SHA-256: `1038a721aad188761e8c8347eb003e11a25f6402814528adf1a5bda31a6b88b8`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `20223ea2b3714207a7f8f3b65d7d94d3f703914fec15e360598c4fd948010534`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

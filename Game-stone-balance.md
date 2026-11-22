@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [テーブル](Genre-Tabletop) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/stone-balance/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `5c4b304073510d0acebc66c9ed6753bff6eaed964a31ebf1f4d59e4d1052009a` |
-| Package SHA-256 | `16fb7418102dfadb029aef02a1b1249b30207b3e2549802a01f1156227fc78a9` |
+| CJR SHA-256 | `eb352ef6ec406b5354f876c3ac1ec7084438c33d4261cf33253ccf320a0d484d` |
+| Package SHA-256 | `6942a31262284e97d11a4fafa9c3cc0f8aed84304f447080e6f4d92fe00c467b` |
 | 起動 | `stone-balance.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/stone-balance-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/stone-balance-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/stone-balance/0.1.0/stone-balance.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/stone-balance/0.1.1/stone-balance.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=stone-balance&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/stone-balance-main-f16a800-title.png" alt="STONE BALANCE — タイトル画面。3つの山の石" width="640">
-
-タイトル画面。3つの山の石
-
-<img src="media/stone-balance-main-f16a800-help.png" alt="STONE BALANCE — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/stone-balance-main-f16a800-play.png" alt="STONE BALANCE — 左の山から2個取り、ライバルが1個取った後" width="640">
-
-左の山から2個取り、ライバルが1個取った後
-
-<img src="media/stone-balance-main-f16a800-clear.png" alt="STONE BALANCE — 最後の石を取って1面クリア" width="640">
-
-最後の石を取って1面クリア
-
-<img src="media/stone-balance-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1面で5手を指し、最後の石を取ってクリアし、3声のジングルが鳴るまで（音付き）](media/stone-balance-main-f16a800-video.webm)（ダウンロード、音付きWebM、13.9秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/stone-balance-title.png" alt="STONE BALANCE: タイトル画面。3つの山の石" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1面で5手を指し、最後の石を取ってクリアし、3声のジングルが鳴るまで（音付き）](media/stone-balance-goal.webm)（WebM、音付き、13.9秒、等速）
+[1面で5手を指し、最後の石を取ってクリアし、3声のジングルが鳴るまで（音付き）](media/stone-balance-goal.webm)（WebM、音付き、14.0秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -93,7 +65,7 @@
 | `SPACE` | この面のやり直し確認。初期選択はNO、`A`/`D`で選び`RETURN`で確定 |
 | `ESC` / `CTRL+C` | ゲームを終えてBASICへ戻る |
 
-石が1個ずつ飛んでいく演出が終わってから次のキーを押してください。演出中のキーは捨てられます。
+石が飛ぶ演出中の方向入力は、演出後に反映します。次の確定は演出が終わってから行ってください。
 
 ### 最初の目標と序盤のコツ
 
@@ -163,8 +135,8 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `c38c26f0c9c83336d4037da323df342bd627a157a4ea0147fec39ea6e1c09319`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `acec973cee8c2bab60954c66d517385d6ebb1f5cf07cfe6fbe2cfc93e7758ccc`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

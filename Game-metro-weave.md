@@ -2,56 +2,28 @@
 
 [Home](Home) › [タクティクス](Genre-Tactics) › METRO WEAVE
 
-2つの分岐器と停止信号を操り、次々に来る列車を行き先の駅（A・B・C）へ届ける配車のゲームです。全3勤務です。JR100devの`METRO WEAVE 2.0.0`（`games/metro_weave/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。行き先の山札（乱数）、分岐と停止、自動ブレーキ、ホームの降車待ち、急行と締め切り、連続配達のボーナス、ハート、目標点と勲章は上流と同じで、上流の1 tickをこの版の1 tickとして移しています。
+2つの分岐器と停止信号を操り、次々に来る列車を行き先と同じ図形の駅（丸・三角・四角）へ届ける配車のゲームです。全3勤務です。JR100devの`METRO WEAVE 2.0.0`（`games/metro_weave/rules.py`）を仕様として、JR-200向けにM6800アセンブリで作り直しました。行き先の山札（乱数）、分岐と停止、自動ブレーキ、ホームの降車待ち、急行と締め切り、連続配達のボーナス、ハート、目標点と勲章は上流と同じで、上流の1 tickをこの版の1 tickとして移しています。
 
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [タクティクス](Genre-Tactics) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/metro-weave/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `41401e6fb286d8845c82a8a63556b9052cc1275655dd9501933a09d4f10ba954` |
-| Package SHA-256 | `707f349fada616b6e7fa59f2aa1d61a7d5fc2d27749c6d308fa2463857d22675` |
+| CJR SHA-256 | `bd30eaaf732131dc91b2474e6c876cc077e38c4fd5cd458e2aea8cd6e8cda5db` |
+| Package SHA-256 | `43783c13aaa5d537f330e82c4413a7aa26d57e1241548a7e405ef694e8a31595` |
 | 起動 | `metro-weave.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/metro-weave-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/metro-weave-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/metro-weave/0.1.0/metro-weave.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/metro-weave/0.1.1/metro-weave.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=metro-weave&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/metro-weave-main-f16a800-title.png" alt="METRO WEAVE — タイトル画面" width="640">
-
-タイトル画面
-
-<img src="media/metro-weave-main-f16a800-help.png" alt="METRO WEAVE — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/metro-weave-main-f16a800-play.png" alt="METRO WEAVE — 自動デモで分岐を切り替える場面" width="640">
-
-自動デモで分岐を切り替える場面
-
-<img src="media/metro-weave-main-f16a800-clear.png" alt="METRO WEAVE — 8本を届けて金メダルで1つ目の勤務を終える" width="640">
-
-8本を届けて金メダルで1つ目の勤務を終える
-
-<img src="media/metro-weave-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1つ目の勤務の自動デモ（8本を正しい駅へ）](media/metro-weave-main-f16a800-video.webm)（ダウンロード、音付きWebM、24.7秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/metro-weave-title.png" alt="METRO WEAVE: タイトル画面" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1つ目の勤務の自動デモ（8本を正しい駅へ）](media/metro-weave-goal.webm)（WebM、音付き、24.7秒、等速）
+[1つ目の勤務の自動デモ（8本を正しい駅へ）](media/metro-weave-goal.webm)（WebM、音付き、24.8秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -79,7 +51,7 @@
 
 - 列車は左から1マスずつ進みます。1つ目の分岐（上）で直進するとA駅、曲がると下の線へ進み、2つ目の分岐で直進するとB駅、曲がるとC駅です。
 - `W` / `S`で操作する分岐を選び、`D`で向きを切り替え、`A`でその分岐の停止（`STOP`）／進行（`GO`）を切り替えます。停止中の分岐では列車が手前で待ちます。
-- 列車の上と左の一覧に番号と行き先が出ます。行き先どおりの駅に着けば2点（急行は4点）×連続数（最大3）です。
+- 列車の上と左の一覧に列車番号と行き先の図形が出ます。行き先どおりの駅に着けば2点（急行は4点）×連続数（最大3）です。
 - 違う駅に着く（`WRONG PLATFORM`）か、急行が締め切り（左の`+`と残り）を過ぎる（`EXPRESS LATE`）と、ハートを1失い連続が切れます。
 - 着いた駅はしばらく降車中（`BUSY`）で、次の列車は手前で待ちます。列車同士は近づきすぎると自動で止まります。
 - `RETURN`で急行を出せます（線が空いていて、同時に走れる本数に余裕があるとき）。そのほかは一定時間ごとに普通列車が出ます。
@@ -113,7 +85,7 @@
 | --- | --- | --- |
 | 線路 | 水色 | 横線と斜線 |
 | 普通列車／急行 | 白／赤 | 車両 |
-| 駅 | 緑（列車が向かっていると白の地に緑、到着で光る） | A・B・Cの駅舎 |
+| 駅 | 緑（列車が向かっていると白の地に緑、到着で光る） | 丸・三角・四角の看板がある駅舎 |
 | 分岐 | 黄 | 向きの矢印と切り替えの印 |
 | 選んでいる分岐 | 赤 | 矢印 |
 
@@ -177,8 +149,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `392fa6241235c20d9a444e4d2eb369eeca3e4f25cc610dac2d21eeb0c731e1d4`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `90af635586e1f7a82f4ea51272a3844b115c3c1df8ac817c05f1abcf14f3d949`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/prism-trace/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `63636f604f08773a8cff8ac7647f48ced0db9b85aa8337ab072da7efd13bfc15` |
-| Package SHA-256 | `46d84d4053b1db005dd654321c3905b37296f92d7fdf083e4e357426d342a50a` |
+| CJR SHA-256 | `6d012df51ab5125350fdcdeb80f201879c83a7b78d8b7dfcba6f0943f15700cc` |
+| Package SHA-256 | `7ee3a2317d8e3fef289af7a0b37b73af45496459681b56afb22d6a2a476e5bc4` |
 | 起動 | `prism-trace.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/prism-trace-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/prism-trace-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/prism-trace/0.1.0/prism-trace.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/prism-trace/0.1.1/prism-trace.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=prism-trace&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/prism-trace-main-f16a800-title.png" alt="PRISM TRACE — タイトル画面。光源、鏡、受光器をつなぐ光" width="640">
-
-タイトル画面。光源、鏡、受光器をつなぐ光
-
-<img src="media/prism-trace-main-f16a800-help.png" alt="PRISM TRACE — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/prism-trace-main-f16a800-play.png" alt="PRISM TRACE — 3枚回して光が伸びた途中" width="640">
-
-3枚回して光が伸びた途中
-
-<img src="media/prism-trace-main-f16a800-clear.png" alt="PRISM TRACE — 光が受光器に届いたクリア" width="640">
-
-光が受光器に届いたクリア
-
-<img src="media/prism-trace-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[5枚の鏡を回して光を受光器へ届けるまで](media/prism-trace-main-f16a800-video.webm)（ダウンロード、音付きWebM、7.8秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/prism-trace-title.png" alt="PRISM TRACE: タイトル画面。光源、鏡、受光器をつなぐ光" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[5枚の鏡を回して光を受光器へ届けるまで](media/prism-trace-goal.webm)（WebM、音付き、7.8秒、等速）
+[5枚の鏡を回して光を受光器へ届けるまで](media/prism-trace-goal.webm)（WebM、音付き、7.9秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -159,8 +131,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `d0255c8b896f0cbea49d82a5f100b58ba8c51d27c62e17fc2320f5d6cf677607`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `581a06ffecee1c684dc1b1cc09abcd7395f7ff67c4979b763b83b28238689f6b`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

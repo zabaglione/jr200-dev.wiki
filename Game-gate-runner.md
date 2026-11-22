@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/gate-runner/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `6a909e8b42ed3f151afa6ab809a582fe3247209947d814e6d418a3d75a94cbf8` |
-| Package SHA-256 | `c349aa958aabf8d1f21b4d49273fcf3d36324269c13b2be535fe72d90cd26f91` |
+| CJR SHA-256 | `7f11bd377a17a2b18c6ce9c2f4be79e97f022af3d9534ad97d9a5d372a6e8b3b` |
+| Package SHA-256 | `8149c00ab5dcb1deb6f42d2e387b3cdaad760beebb807a704c065ec9d5ac6ab7` |
 | 起動 | `gate-runner.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/gate-runner-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/gate-runner-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/gate-runner/0.1.0/gate-runner.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/gate-runner/0.1.1/gate-runner.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=gate-runner&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/gate-runner-main-f16a800-title.png" alt="GATE RUNNER — タイトル画面" width="640">
-
-タイトル画面
-
-<img src="media/gate-runner-main-f16a800-help.png" alt="GATE RUNNER — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/gate-runner-main-f16a800-play.png" alt="GATE RUNNER — 自動デモで門へ走る場面" width="640">
-
-自動デモで門へ走る場面
-
-<img src="media/gate-runner-main-f16a800-clear.png" alt="GATE RUNNER — 9つの門を越えて金の走りで1つ目のコースをクリア" width="640">
-
-9つの門を越えて金の走りで1つ目のコースをクリア
-
-<img src="media/gate-runner-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1つ目のコースの自動デモ（9つの門を越え、結晶をすべて取る）](media/gate-runner-main-f16a800-video.webm)（ダウンロード、音付きWebM、19.1秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/gate-runner-title.png" alt="GATE RUNNER: タイトル画面" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1つ目のコースの自動デモ（9つの門を越え、結晶をすべて取る）](media/gate-runner-goal.webm)（WebM、音付き、19.1秒、等速）
+[1つ目のコースの自動デモ（9つの門を越え、結晶をすべて取る）](media/gate-runner-goal.webm)（WebM、音付き、19.2秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -176,8 +148,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `41236202563d2e410837dd013ab20fdf39d28da861f62e2f658b0a928ecb7ec8`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `411581db98e01fa6be9039e88aeedb096544d1dbb65851cd5d71219ad9719cf8`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

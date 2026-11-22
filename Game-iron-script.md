@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [タクティクス](Genre-Tactics) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/iron-script/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `90125c5f56abb7e699865e5da93055ca49423493b00ea24b3313f5742b551035` |
-| Package SHA-256 | `3d6380ed499079f9181f97299c0abe0b0890b2db837bb86ad18d9e5dfd7a3515` |
+| CJR SHA-256 | `27d049cce785733477f540009952f09dfb5a58c92488f1fcd6d66eae515b02e0` |
+| Package SHA-256 | `97ccceeb2b479f5eed7eb24482116de21f7ff9182c4438d4f417316df336e593` |
 | 起動 | `iron-script.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/iron-script-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/iron-script-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/iron-script/0.1.0/iron-script.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/iron-script/0.1.1/iron-script.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=iron-script&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/iron-script-main-f16a800-title.png" alt="IRON SCRIPT — タイトル画面" width="640">
-
-タイトル画面
-
-<img src="media/iron-script-main-f16a800-help.png" alt="IRON SCRIPT — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/iron-script-main-f16a800-play.png" alt="IRON SCRIPT — 自動デモでプログラムを実行する場面" width="640">
-
-自動デモでプログラムを実行する場面
-
-<img src="media/iron-script-main-f16a800-clear.png" alt="IRON SCRIPT — 端末に着いて1つ目の部屋をクリア" width="640">
-
-端末に着いて1つ目の部屋をクリア
-
-<img src="media/iron-script-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1つ目の部屋の自動デモ（プログラムを入力して実行）](media/iron-script-main-f16a800-video.webm)（ダウンロード、音付きWebM、3.8秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/iron-script-title.png" alt="IRON SCRIPT: タイトル画面" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1つ目の部屋の自動デモ（プログラムを入力して実行）](media/iron-script-goal.webm)（WebM、音付き、3.8秒、等速）
+[1つ目の部屋の自動デモ（プログラムを入力して実行）](media/iron-script-goal.webm)（WebM、音付き、3.9秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -77,9 +49,9 @@
 
 ### 目的と勝敗
 
-- 部屋ごとに使える枠の数（PROGRAM）と弾の数（AMMO）が決まっています。枠に命令を入れて`RETURN`で実行します。
-- 命令は`.`待つ、矢印4つ（向きを変えて1マス進む）、`F`前へ撃つ、`U`スイッチを使う、`L`直前の2命令をもう一度ずつ、の8種類です。
-- 壁・見張り・閉じた扉にぶつかる、弾がない、スイッチ以外で`U`、`L`が続く・先頭にある、レーザーが点いているマスにいる、最後まで端末に着かない、のどれかで実行が止まり、原因が下に出ます。
+- 部屋ごとに使える命令枠と弾数が決まっています。枠に命令を入れて`RETURN`で実行します。
+- 命令は、点で待つ、矢印で1マス進む、弾で撃つ、ボタンでスイッチを使う、回転矢印で直前の2命令を繰り返す、の8種類です。
+- 壁・見張り・閉じた扉にぶつかる、弾がない、スイッチのない場所で使う、繰り返しが続く・先頭にある、レーザーが点いているマスにいる、最後まで端末に着かない、のどれかで実行が止まり、原因が下に出ます。
 - 止まっても部屋は最初に戻り、プログラムはそのまま残ります。直して再実行します。
 - 端末に着くと部屋のクリアです。24部屋目をクリアすると`ALL STAGES CLEAR - THANK YOU`で終わります。
 
@@ -102,9 +74,11 @@
 ### 最初の目標と序盤のコツ
 
 - 1部屋目は、スイッチで扉を開け、見張りを撃ってから端末へ進みます。
-- レーザー（赤）は1手ごとに点いたり消えたりします。右の`LASER ON!`／`LASER OFF`は次の1手の状態です。`.`で待って合わせます。
+- レーザー（赤）は1手ごとに点いたり消えたりします。右の`NEXT`に次の1手の状態が出ます。斜めの光が表示されたら、待機などでタイミングを合わせます。
 
 ### 画面（色と記号）
+
+命令は盤面下の1列に並びます。黄色の下線は編集または実行中の命令枠です。弾数は右上の弾の隣に表示します。
 
 | もの | 色 | 形 |
 | --- | --- | --- |
@@ -169,12 +143,12 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 
 | 区分 | 状態 |
 | --- | --- |
-| ROMなし合成実行（固定エミュレータ） | 10 profileの期待値 |
+| ROMなし合成実行（固定エミュレータ） | 11 profileの期待値 |
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `3efd82cc26e580855cf52b3e5685c24eac73133f81055996a88c2b9ed5fda5cd`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `22eceb476d8ca6e1734f836f704a43d572793cdc385a2fb4a6137fa09a4a55f4`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

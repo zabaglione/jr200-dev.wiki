@@ -7,55 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [探索](Genre-Exploration) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/abyss-signal/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `5e5344a286642d6ad248885aad694ad43ceb5fe9ff053f3e9c017b4c2f94c70c` |
-| Package SHA-256 | `80e2251961f535cf016b68c5a9fa98a078ec25f4bd03f3851fe47c2436e17482` |
+| CJR SHA-256 | `b737314131ae80dca971398065819e367353c130efa34077704cbb77aaa7cd8d` |
+| Package SHA-256 | `967a1faa828a49b35f59ce9375f7c00c0e68f48a397cb3f44332662e292db102` |
 | 起動 | `abyss-signal.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/abyss-signal-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/abyss-signal-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/abyss-signal/0.1.0/abyss-signal.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/abyss-signal/0.1.1/abyss-signal.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=abyss-signal&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/abyss-signal-main-f16a800-title.png" alt="ABYSS SIGNAL — タイトル画面" width="640">
-
-タイトル画面
-
-<img src="media/abyss-signal-main-f16a800-help.png" alt="ABYSS SIGNAL — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/abyss-signal-main-f16a800-play.png" alt="ABYSS SIGNAL — ソナーの走査線が視界を横切る場面" width="640">
-
-ソナーの走査線が視界を横切る場面
-
-<img src="media/abyss-signal-main-f16a800-photo.png" alt="ABYSS SIGNAL — 最初の遺構LOST RELAYの観測画面" width="640">
-
-最初の遺構LOST RELAYの観測画面
-
-<img src="media/abyss-signal-main-f16a800-goal.png" alt="ABYSS SIGNAL — 5地点を記録して基地へ帰還する" width="640">
-
-5地点を記録して基地へ帰還する
-
-<img src="media/abyss-signal-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[5地点を記録して基地へ帰還する（117行動、2倍速）](media/abyss-signal-main-f16a800-video.webm)（ダウンロード、音付きWebM、34.5秒、2倍速）
-
-撮影方法は合成ROMで再現した操作です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/abyss-signal-title.png" alt="ABYSS SIGNAL: タイトル画面" width="640">
 
@@ -75,7 +43,7 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
 [5地点を記録して基地へ帰還する（117行動、2倍速）](media/abyss-signal-goal.webm)（WebM、音付き、34.5秒、2.0倍速）
 
@@ -192,8 +160,8 @@ CJRに組み込むjr200-dev SDKはBSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](h
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `1058871641714198784c23a336f374bb6dc15937765bbf929ee0627d9d20fb92`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `cddbc8e29bf3e8c47977f515aabd6189f26372a9f27c74407bd8009378cb8824`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

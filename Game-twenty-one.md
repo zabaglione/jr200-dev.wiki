@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [テーブル](Genre-Tabletop) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/twenty-one/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `4dd3fd4dd3dc147bb3119c0a01ad82c35cb59c548d8fa0dad6bf28bad3381a69` |
-| Package SHA-256 | `64ac4bdf37cf5b845979a6a824e6b0d3f210a9c90f9afa840ee60bdbb93d8cee` |
+| CJR SHA-256 | `5be355af367543d377cd15a08e49c25eed8f7501ddc8afc6a548c7cc446933fd` |
+| Package SHA-256 | `7f2ebdae2a96d38253c40fc42d57bd999bfd4cd8207fbc2b3cd990c7aa04212e` |
 | 起動 | `twenty-one.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/twenty-one-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/twenty-one-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/twenty-one/0.1.0/twenty-one.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/twenty-one/0.1.1/twenty-one.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=twenty-one&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/twenty-one-main-f16a800-title.png" alt="TWENTY ONE — タイトル画面。スペードのA、ハートのK、伏せ札" width="640">
-
-タイトル画面。スペードのA、ハートのK、伏せ札
-
-<img src="media/twenty-one-main-f16a800-help.png" alt="TWENTY ONE — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/twenty-one-main-f16a800-play.png" alt="TWENTY ONE — 3回目の勝負の最初の2枚" width="640">
-
-3回目の勝負の最初の2枚
-
-<img src="media/twenty-one-main-f16a800-clear.png" alt="TWENTY ONE — 7回を終えて持ち金が12以上になったクリア" width="640">
-
-7回を終えて持ち金が12以上になったクリア
-
-<img src="media/twenty-one-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[7回の勝負で持ち金を12以上にするまで](media/twenty-one-main-f16a800-video.webm)（ダウンロード、音付きWebM、54秒、等速）
-
-撮影方法は合成ROMで再現した操作です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/twenty-one-title.png" alt="TWENTY ONE: タイトル画面。スペードのA、ハートのK、伏せ札" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[7回の勝負で持ち金を12以上にするまで](media/twenty-one-goal.webm)（WebM、音付き、54.0秒、等速）
+[7回の勝負で持ち金を12以上にするまで](media/twenty-one-goal.webm)（WebM、音付き、54.1秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -166,8 +138,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `12e2722bdb1149b6674c2810f4934a07cff86fbeff66fc3000e27022b2cca2bf`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `eb05d232f17f09ec9ecff4fa76d3281d2793aeb5b24fc99c141683c7103a4534`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

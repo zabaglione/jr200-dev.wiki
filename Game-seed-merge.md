@@ -7,51 +7,23 @@ JR100devの同名パズルをJR-200用に再実装した第2弾の候補作品�
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/seed-merge/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `79497def55904a480333db39554a8f7147472f3ae72751e67ff08f6ccdaede44` |
-| Package SHA-256 | `004dd6f2402e97c239f2663c36ea1a1f6e47524e1a03d0c82b87922dc326fb79` |
+| CJR SHA-256 | `dfda070fee11afe21971d5855f5368058a8a3e8300d5f95e7b7679b142e9570c` |
+| Package SHA-256 | `92fa8ecdb7be10dce90d7d6ea65d1b7682eae12ace3c01106b245c440f926d01` |
 | 起動 | `seed-merge.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/seed-merge-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/seed-merge-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/seed-merge/0.1.0/seed-merge.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/seed-merge/0.1.1/seed-merge.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=seed-merge&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/seed-merge-main-f16a800-title.png" alt="SEED MERGE — 所有ROM/FONTで通常MLOAD/USR後のタイトル画面（画面全体・無加工）" width="640">
-
-所有ROM/FONTで通常MLOAD/USR後のタイトル画面（画面全体・無加工）
-
-<img src="media/seed-merge-main-f16a800-help.png" alt="SEED MERGE — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/seed-merge-main-f16a800-play.png" alt="SEED MERGE — 所有ROM/FONTで通常MLOAD/USR後、4×4盤面の2個の種から開始（画面全体・無加工）" width="640">
-
-所有ROM/FONTで通常MLOAD/USR後、4×4盤面の2個の種から開始（画面全体・無加工）
-
-<img src="media/seed-merge-main-f16a800-clear.png" alt="SEED MERGE — 所有ROM/FONTで通常MLOAD/USR後、35手で64に到達した盤面（画面全体・無加工）" width="640">
-
-所有ROM/FONTで通常MLOAD/USR後、35手で64に到達した盤面（画面全体・無加工）
-
-<img src="media/seed-merge-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[所有ROM/FONTで通常MLOAD/USR後、35手で64に到達するまでを音付きで記録（画面全体・無加工）](media/seed-merge-main-f16a800-video.webm)（ダウンロード、音付きWebM、28.3秒、4倍速）
-
-動画の撮影方法はローカル実ROMで通常カセット起動です。操作図解には合成ROMによる撮影を含みます。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/seed-merge-title.png" alt="SEED MERGE: 所有ROM/FONTで通常MLOAD/USR後のタイトル画面（画面全体・無加工）" width="640">
 
@@ -67,7 +39,7 @@ JR100devの同名パズルをJR-200用に再実装した第2弾の候補作品�
 
 所有ROM/FONTをローカルで読み込み、通常MLOAD/USRで実行した固定エミュレータの320×224画面を加工せず記録しました。メーカーFONTの字形が映る場合がありますが、ROM/FONTファイル自体は配布していません。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
 [所有ROM/FONTで通常MLOAD/USR後、35手で64に到達するまでを音付きで記録（画面全体・無加工）](media/seed-merge-goal.webm)（WebM、音付き、28.3秒、4.0倍速）
 
@@ -132,12 +104,12 @@ SHA-256は[UPSTREAM.md](https://github.com/zabaglione/jr200-dev/blob/main/games/
 
 | 区分 | 状態 |
 | --- | --- |
-| ROMなし合成実行（固定エミュレータ） | 10 profileの期待値 |
+| ROMなし合成実行（固定エミュレータ） | 11 profileの期待値 |
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `700a268ecbe6bd9132fc6cbf22d698a8748d53f4f8351503b33d95afece52760`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `df85af0fb5e8da924499a2037f8a7c1a6b925bb3b48fd25314bf7734bdc3df71`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

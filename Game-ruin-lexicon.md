@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [探索](Genre-Exploration) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/ruin-lexicon/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `5427ac931ae8a5ee54ebc92f754d0a004cc9f7b0b07b1028fd12bc05400468be` |
-| Package SHA-256 | `20c67c0af01a7b462bf369aa03116aaaedd196e69b79ab11269bd4785d8a22b4` |
+| CJR SHA-256 | `6918b1c666910608875ed9aac839e8aba6234cc095378e006edd2faeaded1691` |
+| Package SHA-256 | `851f43697057370e766defa7d4c54d1d58990bf1c884b4eb94bc6a9fbe756796` |
 | 起動 | `ruin-lexicon.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/ruin-lexicon-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/ruin-lexicon-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/ruin-lexicon/0.1.0/ruin-lexicon.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/ruin-lexicon/0.1.1/ruin-lexicon.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=ruin-lexicon&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/ruin-lexicon-main-f16a800-title.png" alt="RUIN LEXICON — タイトル画面。柱と石板" width="640">
-
-タイトル画面。柱と石板
-
-<img src="media/ruin-lexicon-main-f16a800-help.png" alt="RUIN LEXICON — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/ruin-lexicon-main-f16a800-play.png" alt="RUIN LEXICON — 1回外して、合う和と合わない和に印が付いた場面" width="640">
-
-1回外して、合う和と合わない和に印が付いた場面
-
-<img src="media/ruin-lexicon-main-f16a800-clear.png" alt="RUIN LEXICON — 4文字がすべて合った1碑文目のクリア" width="640">
-
-4文字がすべて合った1碑文目のクリア
-
-<img src="media/ruin-lexicon-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1碑文目の和から数字を割り当てて照合するまで](media/ruin-lexicon-main-f16a800-video.webm)（ダウンロード、音付きWebM、4.5秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/ruin-lexicon-title.png" alt="RUIN LEXICON: タイトル画面。柱と石板" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1碑文目の和から数字を割り当てて照合するまで](media/ruin-lexicon-goal.webm)（WebM、音付き、4.5秒、等速）
+[1碑文目の和から数字を割り当てて照合するまで](media/ruin-lexicon-goal.webm)（WebM、音付き、4.6秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -160,8 +132,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `d127bf5f5b5f64b12eb85a395f14fb950990e05541d9c97f5ee121fb1ea76e15`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `4ee722fca53358bc7761bf8fe166c83fa6a664a49f0d3bca6f9cf67fb7a13163`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

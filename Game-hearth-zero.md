@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [経営・運営](Genre-Management) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/hearth-zero/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `79395367d52bf7750281250a58bdc71cd141475e75576979df9d73ea3792cdab` |
-| Package SHA-256 | `56fcc37ec948f2cc6bc6e1b6277ec30e56f7b3523a2b8f132f05f046f879ca94` |
+| CJR SHA-256 | `748726ea4d4d63b4bb20cb72025661814bad3f29373ca0112604ca64b7eb2ab7` |
+| Package SHA-256 | `05981b43ba57ee2662ca10b93937d6e2822b90aa75e60d2ca3bb6ec7d3cab8c5` |
 | 起動 | `hearth-zero.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/games-2026-09-25/hearth-zero-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/hearth-zero-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/hearth-zero/0.1.0/hearth-zero.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/hearth-zero/0.1.1/hearth-zero.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=hearth-zero&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/hearth-zero-main-f16a800-title.png" alt="HEARTH ZERO — 所有ROM/FONTで通常MLOAD/USR後、タイトル画面（画面全体・無加工）" width="640">
-
-所有ROM/FONTで通常MLOAD/USR後、タイトル画面（画面全体・無加工）
-
-<img src="media/hearth-zero-main-f16a800-help.png" alt="HEARTH ZERO — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/hearth-zero-main-f16a800-play.png" alt="HEARTH ZERO — 所有ROM/FONTで通常MLOAD/USR後、1日目に壁を作った夜。雪が降り、3夜の予報が見える（画面全体・無加工）" width="640">
-
-所有ROM/FONTで通常MLOAD/USR後、1日目に壁を作った夜。雪が降り、3夜の予報が見える（画面全体・無加工）
-
-<img src="media/hearth-zero-main-f16a800-clear.png" alt="HEARTH ZERO — 所有ROM/FONTで通常MLOAD/USR後、最初の寒波の12夜を生き延びた（画面全体・無加工）" width="640">
-
-所有ROM/FONTで通常MLOAD/USR後、最初の寒波の12夜を生き延びた（画面全体・無加工）
-
-<img src="media/hearth-zero-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[所有ROM/FONTで通常MLOAD/USR後、最初の寒波の12夜を越えるまで（音付き）（画面全体・無加工）](media/hearth-zero-main-f16a800-video.webm)（ダウンロード、音付きWebM、28.1秒、等速）
-
-動画の撮影方法はローカル実ROMで通常カセット起動です。操作図解には合成ROMによる撮影を含みます。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/hearth-zero-title.png" alt="HEARTH ZERO: 所有ROM/FONTで通常MLOAD/USR後、タイトル画面（画面全体・無加工）" width="640">
 
@@ -67,9 +39,9 @@
 
 所有ROM/FONTをローカルで読み込み、通常MLOAD/USRで実行した固定エミュレータの320×224画面を加工せず記録しました。メーカーFONTの字形が映る場合がありますが、ROM/FONTファイル自体は配布していません。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[所有ROM/FONTで通常MLOAD/USR後、最初の寒波の12夜を越えるまで（音付き）（画面全体・無加工）](media/hearth-zero-goal.webm)（WebM、音付き、28.1秒、等速）
+[所有ROM/FONTで通常MLOAD/USR後、最初の寒波の12夜を越えるまで（音付き）（画面全体・無加工）](media/hearth-zero-goal.webm)（WebM、音付き、28.2秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -98,7 +70,7 @@
 | `SPACE` | やり直し確認（初期選択NO） |
 | `CTRL+C` | ゲームの終了処理を通してBASICへ戻る。Webエミュレータでは`CTRL+SHIFT+C`で送る |
 
-1日の演出（仕事の品が炉へ飛ぶ、炎と雪、食事、冷え込み）の間に押したキーは捨てられます。
+1日の演出中の方向入力は、次の仕事を選べるようになってから反映します。
 ジョイスティックには対応していません。
 Webエミュレータの`Escape`キーはJR-200の`BREAK`（NMI）です。ゲームの終了処理を通らず、
 画面が復元されないため、終了操作には使わないでください。
@@ -154,8 +126,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `25c50409af8e8f4909c9dbb9bb64cdb71bb3c4ae`
-- Source snapshot SHA-256: `a304cbb74877147c73d9a59bb416a6be9eae220527050437b506c3a505935d49`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `19c1df29e693afeabbb7bfa9b100e789529cc6d4f00891ce12d95493ee4e5723`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

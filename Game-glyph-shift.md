@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/glyph-shift/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `d281983f6669844db0e2d5d3254bb9f9a0ab0695cbd912c9c5f234e2c98bf873` |
-| Package SHA-256 | `57293ccd7e4e1d92f6a7a93e23317ca8889f6b46ccbdb4cae385bf52faf29fdf` |
+| CJR SHA-256 | `562d808c3ec615cd5458191b7bf96771e296ccf411fd4c95603a1fd0fe0702a8` |
+| Package SHA-256 | `38b56e106c35d5250630e88c3f950cbf9e814533067ffd0d7481719181083d72` |
 | 起動 | `glyph-shift.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/glyph-shift-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/glyph-shift-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/glyph-shift/0.1.0/glyph-shift.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/glyph-shift/0.1.1/glyph-shift.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=glyph-shift&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/glyph-shift-main-f16a800-title.png" alt="GLYPH SHIFT — タイトル画面。壁、歩く人、箱、敵、ルーン、門" width="640">
-
-タイトル画面。壁、歩く人、箱、敵、ルーン、門
-
-<img src="media/glyph-shift-main-f16a800-help.png" alt="GLYPH SHIFT — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/glyph-shift-main-f16a800-play.png" alt="GLYPH SHIFT — 規則を書き換えて進む途中" width="640">
-
-規則を書き換えて進む途中
-
-<img src="media/glyph-shift-main-f16a800-clear.png" alt="GLYPH SHIFT — 星3つで1部屋目をクリア" width="640">
-
-星3つで1部屋目をクリア
-
-<img src="media/glyph-shift-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1部屋目で規則を書き換え、両方のルーンを通って門に着くまで](media/glyph-shift-main-f16a800-video.webm)（ダウンロード、音付きWebM、4.2秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/glyph-shift-title.png" alt="GLYPH SHIFT: タイトル画面。壁、歩く人、箱、敵、ルーン、門" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1部屋目で規則を書き換え、両方のルーンを通って門に着くまで](media/glyph-shift-goal.webm)（WebM、音付き、4.2秒、等速）
+[1部屋目で規則を書き換え、両方のルーンを通って門に着くまで](media/glyph-shift-goal.webm)（WebM、音付き、4.3秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -177,8 +149,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `940a4626eb351fe04cf1e2b313c8be5545cdaa43eec937bb5949390968214017`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `b7fc078e56e4546f5294a1bc4f773c5c7bbbf26abe0e6e432549e085a5242574`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

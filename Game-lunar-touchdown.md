@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/lunar-touchdown/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `13da9b60d160434652aa7b2ae66313c7855f922643675538d451b806f38d1d67` |
-| Package SHA-256 | `739b44ea62e536ce7e4ca1b7611296db45a13f7ac0f6467de4da84dccfea4608` |
+| CJR SHA-256 | `7b425b490afbd7a6b581ec055034c89154056e357c338161d02c4239f6f42194` |
+| Package SHA-256 | `9a7a5917cc30833a8adb292c7f97837d887026f679d05a8a1efc26bfb971e8dc` |
 | 起動 | `lunar-touchdown.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/lunar-touchdown-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/lunar-touchdown-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/lunar-touchdown/0.1.0/lunar-touchdown.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/lunar-touchdown/0.1.1/lunar-touchdown.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=lunar-touchdown&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/lunar-touchdown-main-f16a800-title.png" alt="LUNAR TOUCHDOWN — タイトル画面" width="640">
-
-タイトル画面
-
-<img src="media/lunar-touchdown-main-f16a800-help.png" alt="LUNAR TOUCHDOWN — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/lunar-touchdown-main-f16a800-play.png" alt="LUNAR TOUCHDOWN — 自動デモで降下中の着陸船" width="640">
-
-自動デモで降下中の着陸船
-
-<img src="media/lunar-touchdown-main-f16a800-clear.png" alt="LUNAR TOUCHDOWN — 広い台に着陸して1つ目の着陸地をクリア" width="640">
-
-広い台に着陸して1つ目の着陸地をクリア
-
-<img src="media/lunar-touchdown-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1つ目の着陸地の自動デモ（広い台に着陸）](media/lunar-touchdown-main-f16a800-video.webm)（ダウンロード、音付きWebM、5.6秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/lunar-touchdown-title.png" alt="LUNAR TOUCHDOWN: タイトル画面" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1つ目の着陸地の自動デモ（広い台に着陸）](media/lunar-touchdown-goal.webm)（WebM、音付き、5.6秒、等速）
+[1つ目の着陸地の自動デモ（広い台に着陸）](media/lunar-touchdown-goal.webm)（WebM、音付き、5.7秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -168,12 +140,12 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 
 | 区分 | 状態 |
 | --- | --- |
-| ROMなし合成実行（固定エミュレータ） | 10 profileの期待値 |
+| ROMなし合成実行（固定エミュレータ） | 12 profileの期待値 |
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `bd02fb77215aaf31779f18bdffbca7fab9dd5ba8739acff708d85ef2570c5d8c`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `1c3a54261c56d1bdf6a1ecd2757dcad801a8da581a2b89b43a73f50cf818d52c`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

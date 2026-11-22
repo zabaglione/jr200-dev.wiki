@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [探索](Genre-Exploration) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/loop-ten/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `794b9c79d777b1c015bb5c6c4d5685eee5ff6925f13bf97c48cb61660a8682e1` |
-| Package SHA-256 | `2ff427fd016f5444c80944df18b573e52c993fa85968008097fc53533c70b7f5` |
+| CJR SHA-256 | `2b07e36655d5074590d5a4ace812694f5f0d36b80688a2ef7758bcbf220967b9` |
+| Package SHA-256 | `60f8a08ca5fdac2f0706f7a846909a5b2fc22295a9aadc79a90985949590847f` |
 | 起動 | `loop-ten.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/loop-ten-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/loop-ten-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/loop-ten/0.1.0/loop-ten.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/loop-ten/0.1.1/loop-ten.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=loop-ten&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/loop-ten-main-f16a800-title.png" alt="LOOP TEN — タイトル画面" width="640">
-
-タイトル画面
-
-<img src="media/loop-ten-main-f16a800-help.png" alt="LOOP TEN — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/loop-ten-main-f16a800-play.png" alt="LOOP TEN — 自動デモで封印へ向かう場面" width="640">
-
-自動デモで封印へ向かう場面
-
-<img src="media/loop-ten-main-f16a800-goal.png" alt="LOOP TEN — 12番目の封印を点灯させ、ループから脱出する" width="640">
-
-12番目の封印を点灯させ、ループから脱出する
-
-<img src="media/loop-ten-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[自動デモで12の封印を点灯させて脱出する（等速）](media/loop-ten-main-f16a800-video.webm)（ダウンロード、音付きWebM、32秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/loop-ten-title.png" alt="LOOP TEN: タイトル画面" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[自動デモで12の封印を点灯させて脱出する（等速）](media/loop-ten-goal.webm)（WebM、音付き、32.0秒、等速）
+[自動デモで12の封印を点灯させて脱出する（等速）](media/loop-ten-goal.webm)（WebM、音付き、32.1秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -177,8 +149,8 @@ CJRに組み込むjr200-dev SDKはBSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](h
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `2566cfc69bcbf3af45e811f61f247df9a7cba5d59797fadf803dd51390137703`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `e257db7f211bda9bff38d25551562ba48eea697d87e263dd8813285cd1a4384e`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

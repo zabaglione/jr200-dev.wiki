@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/orbit-dodge/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `a181c01969bbc4c0b9eb00a68544057c6fc149042a1b4a260b6cb6196670ac43` |
-| Package SHA-256 | `fe61df53f5e1a86dcfa2ad9653b833eeaa20c41e2af1f3b3e06acf6323103ef9` |
+| CJR SHA-256 | `f5f1b74b15b1e0bf52164080b10ca257ea4b2c2470b5cfd36b02c8460655a630` |
+| Package SHA-256 | `a57a4be63631fc9b76cd99e5382136b1fd62a68c9a8c2e9709ab62b6c11d12f6` |
 | 起動 | `orbit-dodge.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/orbit-dodge-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/orbit-dodge-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/orbit-dodge/0.1.0/orbit-dodge.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/orbit-dodge/0.1.1/orbit-dodge.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=orbit-dodge&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/orbit-dodge-main-f16a800-title.png" alt="ORBIT DODGE — タイトル画面" width="640">
-
-タイトル画面
-
-<img src="media/orbit-dodge-main-f16a800-help.png" alt="ORBIT DODGE — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/orbit-dodge-main-f16a800-play.png" alt="ORBIT DODGE — 自動デモで光線が放たれる前の場面" width="640">
-
-自動デモで光線が放たれる前の場面
-
-<img src="media/orbit-dodge-main-f16a800-clear.png" alt="ORBIT DODGE — 12波を越えて金の軌道で1つ目の宙域をクリア" width="640">
-
-12波を越えて金の軌道で1つ目の宙域をクリア
-
-<img src="media/orbit-dodge-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1つ目の宙域の自動デモ（宝石を取り続けて金の軌道）](media/orbit-dodge-main-f16a800-video.webm)（ダウンロード、音付きWebM、23.2秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/orbit-dodge-title.png" alt="ORBIT DODGE: タイトル画面" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1つ目の宙域の自動デモ（宝石を取り続けて金の軌道）](media/orbit-dodge-goal.webm)（WebM、音付き、23.2秒、等速）
+[1つ目の宙域の自動デモ（宝石を取り続けて金の軌道）](media/orbit-dodge-goal.webm)（WebM、音付き、23.3秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -170,12 +142,12 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 
 | 区分 | 状態 |
 | --- | --- |
-| ROMなし合成実行（固定エミュレータ） | 10 profileの期待値 |
+| ROMなし合成実行（固定エミュレータ） | 11 profileの期待値 |
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `7019b22ded9e6093b9b2fd378abe10480a5ac235e8fd3cf8015d61743812d486`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `e9706de3cbe04fb0ed5eaa98907614ef74a947d6511dbe0900aabf0ad8d93e7f`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

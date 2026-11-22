@@ -7,55 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [テーブル](Genre-Tabletop) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/dice-relic/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `21e30ccc8ce70ed4fc1bc7644d050b042bbbdb0bf91adc8648a98f08409986fd` |
-| Package SHA-256 | `8ab2c3d2776a07317cb8f74ed6c19aa69e732ab4420ddbbd52d875aba7871bae` |
+| CJR SHA-256 | `844c9117afe9ac084a211a75a348f703bdcc222e658863d0986b7b7e4054e005` |
+| Package SHA-256 | `7370fc74889f67f4c103825f5e2eaff715acfa99c93b59211e6d243275197c3c` |
 | 起動 | `dice-relic.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/dice-relic-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/dice-relic-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/dice-relic/0.1.0/dice-relic.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/dice-relic/0.1.1/dice-relic.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=dice-relic&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/dice-relic-main-f16a800-title.png" alt="DICE RELIC — タイトル画面" width="640">
-
-タイトル画面
-
-<img src="media/dice-relic-main-f16a800-help.png" alt="DICE RELIC — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/dice-relic-main-f16a800-play.png" alt="DICE RELIC — 攻撃に使ったダイスと、使用済みダイスの拒否" width="640">
-
-攻撃に使ったダイスと、使用済みダイスの拒否
-
-<img src="media/dice-relic-main-f16a800-workshop.png" alt="DICE RELIC — 工房で面を鍛えた後の画面" width="640">
-
-工房で面を鍛えた後の画面
-
-<img src="media/dice-relic-main-f16a800-goal.png" alt="DICE RELIC — 最初の守護者を倒して工房へ入る" width="640">
-
-最初の守護者を倒して工房へ入る
-
-<img src="media/dice-relic-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[最初の守護者DUST IMPを倒して工房へ入るまで（等速）](media/dice-relic-main-f16a800-video.webm)（ダウンロード、音付きWebM、8.3秒、等速）
-
-撮影方法は合成ROMで再現した操作です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/dice-relic-title.png" alt="DICE RELIC: タイトル画面" width="640">
 
@@ -75,9 +43,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[最初の守護者DUST IMPを倒して工房へ入るまで（等速）](media/dice-relic-goal.webm)（WebM、音付き、8.3秒、等速）
+[最初の守護者DUST IMPを倒して工房へ入るまで（等速）](media/dice-relic-goal.webm)（WebM、音付き、8.4秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -189,8 +157,8 @@ CJRに組み込むjr200-dev SDKはBSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](h
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `228f7314a4738413dd15f8b0976057819c56cf43be852be41a7f041460090856`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `c6357ea05e353ae7671cc26d856f14383010bd65fbeaacb778d890ae243251bc`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

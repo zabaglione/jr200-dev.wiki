@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [探索](Genre-Exploration) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/compass-rose/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `b80d56e9675cc83fbfe39c96f41d605033731b064fb895108f243cba13d92a04` |
-| Package SHA-256 | `ac911ecc8312e47f8152dfbc4582f9ed0e9a6444fd6f20df9f00166b5dbb9ec0` |
+| CJR SHA-256 | `9d7eb8031adf53d19939f4c5ac3c345e22fcf37db4a30ca3b595a7f53ae68aca` |
+| Package SHA-256 | `1d28f1e612df4968073750c188c06955eeb9c9ee4101ed266906a75e56abb1dd` |
 | 起動 | `compass-rose.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/compass-rose-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/compass-rose-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/compass-rose/0.1.0/compass-rose.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/compass-rose/0.1.1/compass-rose.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=compass-rose&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/compass-rose-main-f16a800-title.png" alt="COMPASS ROSE — タイトル画面。砂地、足跡、探検家、岩、光" width="640">
-
-タイトル画面。砂地、足跡、探検家、岩、光
-
-<img src="media/compass-rose-main-f16a800-help.png" alt="COMPASS ROSE — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/compass-rose-main-f16a800-play.png" alt="COMPASS ROSE — 岩にぶつかった後、東へ2歩進んで測り直した場面" width="640">
-
-岩にぶつかった後、東へ2歩進んで測り直した場面
-
-<img src="media/compass-rose-main-f16a800-clear.png" alt="COMPASS ROSE — 遺物を掘り当てた1地点目のクリア" width="640">
-
-遺物を掘り当てた1地点目のクリア
-
-<img src="media/compass-rose-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1地点目で測定し、岩を回り込んで遺物を掘り当てるまで](media/compass-rose-main-f16a800-video.webm)（ダウンロード、音付きWebM、5.4秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/compass-rose-title.png" alt="COMPASS ROSE: タイトル画面。砂地、足跡、探検家、岩、光" width="640">
 
@@ -67,7 +39,7 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
 [1地点目で測定し、岩を回り込んで遺物を掘り当てるまで](media/compass-rose-goal.webm)（WebM、音付き、5.4秒、等速）
 
@@ -170,8 +142,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `9966dcb21553bc45989759e5e6668767bc955a5c043f1e36f8b2b572143a5025`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `83467d85ba2c49ed18a21a7e1f12db567819527237086fa12f1bb9f0147d719a`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

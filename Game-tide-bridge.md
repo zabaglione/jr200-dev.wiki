@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/tide-bridge/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `3bd9a98dc61e8f83b417f0884f03366d92e495636165bc491dbef6b83cbd1dd0` |
-| Package SHA-256 | `606eff5365e6b28312f749b48b86ae36aaf0efcd272f0de22b6c6d5a08c03418` |
+| CJR SHA-256 | `26f673a8ecdbb522fce8ea39b0dae7c033b67ab94e5bf05e3411e6a8700f14c5` |
+| Package SHA-256 | `d030cb45bc08a7d8d0feb38b8376a8ed1af6a850f4057ff08da48ed632bc277c` |
 | 起動 | `tide-bridge.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/tide-bridge-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/tide-bridge-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/tide-bridge/0.1.0/tide-bridge.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/tide-bridge/0.1.1/tide-bridge.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=tide-bridge&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/tide-bridge-main-f16a800-title.png" alt="TIDE BRIDGE — タイトル画面。水面、橋板、主人公、門" width="640">
-
-タイトル画面。水面、橋板、主人公、門
-
-<img src="media/tide-bridge-main-f16a800-help.png" alt="TIDE BRIDGE — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/tide-bridge-main-f16a800-play.png" alt="TIDE BRIDGE — 3本の行を反転した後、5行目を選んだ場面" width="640">
-
-3本の行を反転した後、5行目を選んだ場面
-
-<img src="media/tide-bridge-main-f16a800-clear.png" alt="TIDE BRIDGE — 道がつながり、主人公が門に着いた1面目のクリア" width="640">
-
-道がつながり、主人公が門に着いた1面目のクリア
-
-<img src="media/tide-bridge-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1面目で4本の行・列を反転し、主人公が門まで歩くまで](media/tide-bridge-main-f16a800-video.webm)（ダウンロード、音付きWebM、5.5秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/tide-bridge-title.png" alt="TIDE BRIDGE: タイトル画面。水面、橋板、主人公、門" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1面目で4本の行・列を反転し、主人公が門まで歩くまで](media/tide-bridge-goal.webm)（WebM、音付き、5.5秒、等速）
+[1面目で4本の行・列を反転し、主人公が門まで歩くまで](media/tide-bridge-goal.webm)（WebM、音付き、5.6秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -163,8 +135,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `0725b2bd16a4a11ff365f8aec5160c851c835876333b44df9289c0a8c22637a8`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `d0e3ab9263e68abed633a4adee639683194e9312486a94af704263ca6d4f0bff`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

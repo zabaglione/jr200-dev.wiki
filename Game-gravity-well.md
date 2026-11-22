@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/gravity-well/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `1637c4abfdfa11feaf5d86b4fc05168a2d6be871a9b8c057c7a009effc8d5c3a` |
-| Package SHA-256 | `3f8e4a67f1c3241160fcfd0cdc56f5ce0ef5fd6d70dc03c75f09c926dc0b4010` |
+| CJR SHA-256 | `cd1c83db153f7fcf300d33b03501f074e66c49ba7940997575178f04e66b63aa` |
+| Package SHA-256 | `d349569da41f8a26f72349c83ca1348a34dc3a8bee275681bbf0c811ebda0fc7` |
 | 起動 | `gravity-well.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/gravity-well-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/gravity-well-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/gravity-well/0.1.0/gravity-well.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/gravity-well/0.1.1/gravity-well.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=gravity-well&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/gravity-well-main-f16a800-title.png" alt="GRAVITY WELL — タイトル画面" width="640">
-
-タイトル画面
-
-<img src="media/gravity-well-main-f16a800-help.png" alt="GRAVITY WELL — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/gravity-well-main-f16a800-play.png" alt="GRAVITY WELL — 部屋を傾けて球を転がしたあと" width="640">
-
-部屋を傾けて球を転がしたあと
-
-<img src="media/gravity-well-main-f16a800-clear.png" alt="GRAVITY WELL — 星3つで1つ目の井戸をクリア" width="640">
-
-星3つで1つ目の井戸をクリア
-
-<img src="media/gravity-well-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1つ目の井戸を星3つでクリア](media/gravity-well-main-f16a800-video.webm)（ダウンロード、音付きWebM、3.7秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/gravity-well-title.png" alt="GRAVITY WELL: タイトル画面" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1つ目の井戸を星3つでクリア](media/gravity-well-goal.webm)（WebM、音付き、3.7秒、等速）
+[1つ目の井戸を星3つでクリア](media/gravity-well-goal.webm)（WebM、音付き、3.8秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -170,12 +142,12 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 
 | 区分 | 状態 |
 | --- | --- |
-| ROMなし合成実行（固定エミュレータ） | 19 profileの期待値 |
+| ROMなし合成実行（固定エミュレータ） | 20 profileの期待値 |
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `2bd9dd18339bdc2982e08699f30ea765b3167e57747d64ccce009c1959932729`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `024bde1e0f64469f6734ea5e2c02387f9dc06585108497dc6591f61f4aa50abc`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

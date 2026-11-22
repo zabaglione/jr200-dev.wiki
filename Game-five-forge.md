@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [テーブル](Genre-Tabletop) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/five-forge/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `a0002d227154b40035c9c283a149d304555102d3837dd9d0c9be4be4f04628c7` |
-| Package SHA-256 | `fc77686c738d47cb8d65a3fb902d069f8024c20dd13b31e4b028e7f1001b495a` |
+| CJR SHA-256 | `8ed0c59f855b18ae67c7e52932b28b9abfe4da6e1dead5dfd562c7bb7552763b` |
+| Package SHA-256 | `761d9deafc9f19bf7f121442ac0254b9b3979479d4c20f1aa326c73560034c76` |
 | 起動 | `five-forge.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/five-forge-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/five-forge-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/five-forge/0.1.0/five-forge.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/five-forge/0.1.1/five-forge.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=five-forge&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/five-forge-main-f16a800-title.png" alt="FIVE FORGE — タイトル画面。白い石の五連と黒い石" width="640">
-
-タイトル画面。白い石の五連と黒い石
-
-<img src="media/five-forge-main-f16a800-help.png" alt="FIVE FORGE — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/five-forge-main-f16a800-play.png" alt="FIVE FORGE — 3手目を置き、相手が打ち返した場面" width="640">
-
-3手目を置き、相手が打ち返した場面
-
-<img src="media/five-forge-main-f16a800-clear.png" alt="FIVE FORGE — 斜めの五連ができたクリア" width="640">
-
-斜めの五連ができたクリア
-
-<img src="media/five-forge-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[5手で斜めの五連を作ってクリアするまで](media/five-forge-main-f16a800-video.webm)（ダウンロード、音付きWebM、22.7秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/five-forge-title.png" alt="FIVE FORGE: タイトル画面。白い石の五連と黒い石" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[5手で斜めの五連を作ってクリアするまで](media/five-forge-goal.webm)（WebM、音付き、22.7秒、等速）
+[5手で斜めの五連を作ってクリアするまで](media/five-forge-goal.webm)（WebM、音付き、22.8秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -163,8 +135,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `08ec4765e1480d47ce65fa0ae482a2d73c8682acd7dbf7a4ca6c22c83b7ba1fd`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `1e4bc39771c459d4cd8b71f1eeea30cd06f8b73bddfff8b2187307c2954536dc`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

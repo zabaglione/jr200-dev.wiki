@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [経営・運営](Genre-Management) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/auction-house/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `5c710b2224b5ae1d589cf001b9ceb9e5ea4308a3d978e76e19983e8cf7ddc653` |
-| Package SHA-256 | `e13d6c98346baef572536cc2f04b1d93bd7c8ca4414a9fcf99ea4ee7468b0d96` |
+| CJR SHA-256 | `3660c6fe696c4267c345b09a4e9ad3d6463d9bf13b36790e6ffc71fbb4f6ff12` |
+| Package SHA-256 | `d8001f33c1a927d5d573584dd18c389a61839cdaefcfa8a75da2a02f4b0be48c` |
 | 起動 | `auction-house.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/auction-house-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/auction-house-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/auction-house/0.1.0/auction-house.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/auction-house/0.1.1/auction-house.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=auction-house&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/auction-house-main-f16a800-title.png" alt="AUCTION HOUSE — タイトル画面。木槌、壺、コイン" width="640">
-
-タイトル画面。木槌、壺、コイン
-
-<img src="media/auction-house-main-f16a800-help.png" alt="AUCTION HOUSE — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/auction-house-main-f16a800-play.png" alt="AUCTION HOUSE — 鑑定で価値を確かめてから入札し、相手が+2で応じた場面" width="640">
-
-鑑定で価値を確かめてから入札し、相手が+2で応じた場面
-
-<img src="media/auction-house-main-f16a800-clear.png" alt="AUCTION HOUSE — 6品を終えて持ち金が目標に届いた1市場目のクリア" width="640">
-
-6品を終えて持ち金が目標に届いた1市場目のクリア
-
-<img src="media/auction-house-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1市場目の6品を競り、目標に届くまで](media/auction-house-main-f16a800-video.webm)（ダウンロード、音付きWebM、18.3秒、等速）
-
-撮影方法は合成ROMで再現した操作です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/auction-house-title.png" alt="AUCTION HOUSE: タイトル画面。木槌、壺、コイン" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1市場目の6品を競り、目標に届くまで](media/auction-house-goal.webm)（WebM、音付き、18.3秒、等速）
+[1市場目の6品を競り、目標に届くまで](media/auction-house-goal.webm)（WebM、音付き、18.4秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -174,8 +146,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `80a38b74cf60ca064e6fc3a8b3438fd125807da4bbe275067ca182a0853a7f6f`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `b122de7d538d290c9685029baab194e4ed810b293e2e0b530870dd3578aeacb0`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [テーブル](Genre-Tabletop) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/memory-mosaic/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `7cf519ba27739a471a0909085272cc01098efba9b3232372c71cda5ef49c1b8a` |
-| Package SHA-256 | `5ceb3d2ac7efcd2af5877c9ade5079ca72120a4de55da1d08b5041b6ead640f9` |
+| CJR SHA-256 | `d950dce6ca6b195faf5f4ba290c3b78a9b7dae7670e47e21b79660a061d58392` |
+| Package SHA-256 | `8a3ea41b1f64bebfd35d6c3a4be860158cb289f84ae32f48dfd01026a5d87b7e` |
 | 起動 | `memory-mosaic.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/memory-mosaic-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/memory-mosaic-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/memory-mosaic/0.1.0/memory-mosaic.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/memory-mosaic/0.1.1/memory-mosaic.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=memory-mosaic&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/memory-mosaic-main-f16a800-title.png" alt="MEMORY MOSAIC — タイトル画面。8種類の絵柄と色" width="640">
-
-タイトル画面。8種類の絵柄と色
-
-<img src="media/memory-mosaic-main-f16a800-help.png" alt="MEMORY MOSAIC — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/memory-mosaic-main-f16a800-play.png" alt="MEMORY MOSAIC — 最初の2枚が同じ絵柄でそろった場面" width="640">
-
-最初の2枚が同じ絵柄でそろった場面
-
-<img src="media/memory-mosaic-main-f16a800-clear.png" alt="MEMORY MOSAIC — 8組がそろって1面クリア" width="640">
-
-8組がそろって1面クリア
-
-<img src="media/memory-mosaic-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1面で8組をそろえてクリアし、3声のジングルが鳴るまで（音付き）](media/memory-mosaic-main-f16a800-video.webm)（ダウンロード、音付きWebM、18.8秒、等速）
-
-撮影方法は合成ROMで再現した操作です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/memory-mosaic-title.png" alt="MEMORY MOSAIC: タイトル画面。8種類の絵柄と色" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1面で8組をそろえてクリアし、3声のジングルが鳴るまで（音付き）](media/memory-mosaic-goal.webm)（WebM、音付き、18.6秒、等速）
+[1面で8組をそろえてクリアし、3声のジングルが鳴るまで（音付き）](media/memory-mosaic-goal.webm)（WebM、音付き、18.9秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -169,8 +141,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `88eaf89aba13d420957e464b35fa656a031d20e8b550fa79e3ea6d3e48ff97fe`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `e8658df8da6f3da15c1f75198d11bb95df27318b6ac1ecd55ec33e1112a4fe4b`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

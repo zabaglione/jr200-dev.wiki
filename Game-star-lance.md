@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/star-lance/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `d11120711eb72ca10623c6f3a5f9e7885e2974397346e53f503a70ebcba58f8a` |
-| Package SHA-256 | `9226a1dd73a4c06a136c80ade07da33f46162a9df7c7fb0953500f16ee926075` |
+| CJR SHA-256 | `c6b980556eac8e3c82b976f524f7d45455660456898a4f6e7da94732156161bf` |
+| Package SHA-256 | `9177c97d61456b2f8a879db7abc8f0287a5e74e921dc4510c3261cbccff9c4c7` |
 | 起動 | `star-lance.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/star-lance-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/star-lance-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/star-lance/0.1.0/star-lance.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/star-lance/0.1.1/star-lance.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=star-lance&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/star-lance-main-f16a800-title.png" alt="STAR LANCE — タイトル画面" width="640">
-
-タイトル画面
-
-<img src="media/star-lance-main-f16a800-help.png" alt="STAR LANCE — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/star-lance-main-f16a800-play.png" alt="STAR LANCE — 自動デモで艦隊を撃つ場面" width="640">
-
-自動デモで艦隊を撃つ場面
-
-<img src="media/star-lance-main-f16a800-clear.png" alt="STAR LANCE — 18隻を撃ち落として1つ目の波をクリア" width="640">
-
-18隻を撃ち落として1つ目の波をクリア
-
-<img src="media/star-lance-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1つ目の波の自動デモ（18隻を撃ち落とす）](media/star-lance-main-f16a800-video.webm)（ダウンロード、音付きWebM、19.2秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/star-lance-title.png" alt="STAR LANCE: タイトル画面" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1つ目の波の自動デモ（18隻を撃ち落とす）](media/star-lance-goal.webm)（WebM、音付き、19.1秒、等速）
+[1つ目の波の自動デモ（18隻を撃ち落とす）](media/star-lance-goal.webm)（WebM、音付き、19.3秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -179,8 +151,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `bf63de40a78324457c379d6a9959c52483d15623fdb198721aec7dd7e41c7753`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `9b6f903aa5aca4eb49a80c00ba97d1400fa204eefeb78d69269bff569b24beaf`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/phase-pairs/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `93cf4bc488d3d41175fd5caad3ea6f76af69cc885d45b116d46a860afa2d5ef0` |
-| Package SHA-256 | `545e236af7067de2ce8b19ed7a1d72290eef736c12b31fc16930d4a90458139c` |
+| CJR SHA-256 | `80dd8fc110d8daadb0ba2d262262a0acdd919a1cdc7ccedd6e2be6adbec3aeeb` |
+| Package SHA-256 | `d1b3cf4c2f824d8112309a09b0b30c71e64256f71384433bc717eba6745a0b91` |
 | 起動 | `phase-pairs.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/phase-pairs-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/phase-pairs-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/phase-pairs/0.1.0/phase-pairs.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/phase-pairs/0.1.1/phase-pairs.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=phase-pairs&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/phase-pairs-main-f16a800-title.png" alt="PHASE PAIRS — タイトル画面。3と7、4と6の札" width="640">
-
-タイトル画面。3と7、4と6の札
-
-<img src="media/phase-pairs-main-f16a800-help.png" alt="PHASE PAIRS — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/phase-pairs-main-f16a800-play.png" alt="PHASE PAIRS — 2組を消した後の盤" width="640">
-
-2組を消した後の盤
-
-<img src="media/phase-pairs-main-f16a800-clear.png" alt="PHASE PAIRS — 16個すべてを消した1面目のクリア" width="640">
-
-16個すべてを消した1面目のクリア
-
-<img src="media/phase-pairs-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1面目の8組を消してクリアするまで](media/phase-pairs-main-f16a800-video.webm)（ダウンロード、音付きWebM、17.8秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/phase-pairs-title.png" alt="PHASE PAIRS: タイトル画面。3と7、4と6の札" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1面目の8組を消してクリアするまで](media/phase-pairs-goal.webm)（WebM、音付き、17.8秒、等速）
+[1面目の8組を消してクリアするまで](media/phase-pairs-goal.webm)（WebM、音付き、17.9秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -163,8 +135,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `9acac5c637b3ace84147768c5458f07f3d0b88c6c6ea37d6b807739ec40c518c`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `6fdceed6a688949a9435b18e0269548de06e76c354f33782529f51a580037072`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

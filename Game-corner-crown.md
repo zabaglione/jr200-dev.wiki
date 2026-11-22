@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [テーブル](Genre-Tabletop) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/corner-crown/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `33b3d153974fc652d151431adb2f4eae72fa604b89471005a34d138c32180ead` |
-| Package SHA-256 | `7054c34084a44cedd69eec47eca1ad423e9b9fd0a26ff8472ec7782ec36ef565` |
+| CJR SHA-256 | `4ab880e710b30179e08db7ccd2ca63a9618aec712c987eaed61688b3d78538f6` |
+| Package SHA-256 | `8a417c5b2a1f2bdc689a58d5e5ade900d00b0a2892a27f122188368da60a2b83` |
 | 起動 | `corner-crown.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/games-2026-09-25/corner-crown-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/corner-crown-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/corner-crown/0.1.0/corner-crown.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/corner-crown/0.1.1/corner-crown.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=corner-crown&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/corner-crown-main-f16a800-title.png" alt="CORNER CROWN — 所有ROM/FONTで通常MLOAD/USR後、タイトル画面（画面全体・無加工）" width="640">
-
-所有ROM/FONTで通常MLOAD/USR後、タイトル画面（画面全体・無加工）
-
-<img src="media/corner-crown-main-f16a800-help.png" alt="CORNER CROWN — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/corner-crown-main-f16a800-play.png" alt="CORNER CROWN — 所有ROM/FONTで通常MLOAD/USR後、6手目まで進めた盤面。黄色の◆が角（画面全体・無加工）" width="640">
-
-所有ROM/FONTで通常MLOAD/USR後、6手目まで進めた盤面。黄色の◆が角（画面全体・無加工）
-
-<img src="media/corner-crown-main-f16a800-clear.png" alt="CORNER CROWN — 所有ROM/FONTで通常MLOAD/USR後、角を4つ取り39対25で勝利（画面全体・無加工）" width="640">
-
-所有ROM/FONTで通常MLOAD/USR後、角を4つ取り39対25で勝利（画面全体・無加工）
-
-<img src="media/corner-crown-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[所有ROM/FONTで通常MLOAD/USR後、30手の勝ち筋で角を4つ取り39対25で勝つまで（音付き、3倍速に短縮）（画面全体・無加工）](media/corner-crown-main-f16a800-video.webm)（ダウンロード、音付きWebM、50.6秒、3倍速）
-
-動画の撮影方法はローカル実ROMで通常カセット起動です。操作図解には合成ROMによる撮影を含みます。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/corner-crown-title.png" alt="CORNER CROWN: 所有ROM/FONTで通常MLOAD/USR後、タイトル画面（画面全体・無加工）" width="640">
 
@@ -67,7 +39,7 @@
 
 所有ROM/FONTをローカルで読み込み、通常MLOAD/USRで実行した固定エミュレータの320×224画面を加工せず記録しました。メーカーFONTの字形が映る場合がありますが、ROM/FONTファイル自体は配布していません。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
 [所有ROM/FONTで通常MLOAD/USR後、30手の勝ち筋で角を4つ取り39対25で勝つまで（音付き、3倍速に短縮）（画面全体・無加工）](media/corner-crown-goal.webm)（WebM、音付き、50.6秒、3倍速）
 
@@ -92,8 +64,8 @@
 | `SPACE` | やり直し確認。初期選択はNO、`A`/`D`で選び`RETURN`で確定、`SPACE`で取消 |
 | `CTRL+C` | ゲームの終了処理を通してBASICへ戻る。Webエミュレータでは`CTRL+SHIFT+C`で送る |
 
-石は1枚ずつ、面が細くなって側面を見せ、反対の面が開く5段階で裏返ります。相手の手番と演出の
-あいだに押したキーは捨てられるか1回分にまとまるため、盤が止まってから次のキーを押してください。
+石は1枚ずつ、面が細くなって側面を見せ、反対の面が開く5段階で裏返ります。
+相手の手番や演出中の方向入力は、自分の手番に戻ってから反映します。次の確定は盤が止まってから行ってください。
 ジョイスティックには対応していません。
 Webエミュレータの`Escape`キーはJR-200の`BREAK`（NMI）です。ゲームの終了処理を通らず、
 画面が復元されないため、終了操作には使わないでください。
@@ -145,8 +117,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `25c50409af8e8f4909c9dbb9bb64cdb71bb3c4ae`
-- Source snapshot SHA-256: `b65f6d527b07009d5d14cd823196ef753b9165cf4606183c5f01c4dbabdcd177`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `0103cffa8c1caca364930ae40d33b917ec2cf5f48f352b95e2eea21276b93259`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

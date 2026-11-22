@@ -12,7 +12,7 @@
 
 32×32マスの暗い海で小さな潜水艇を操り、5つの観測地点を記録して基地へ帰還する海底探索ゲームです。
 
-- ジャンル: [探索](Genre-Exploration) / 版: `0.1.0` / 状態: 公開
+- ジャンル: [探索](Genre-Exploration) / 版: `0.1.1` / 状態: 公開
 - [遊び方と画面](Game-abyss-signal) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=abyss-signal&launch=1)
 
 ### [COMPASS ROSE](Game-compass-rose)
@@ -21,7 +21,7 @@
 
 最後に測った方角と距離帯を手がかりに、埋まった遺物を掘り当てるゲームです。
 
-- ジャンル: [探索](Genre-Exploration) / 版: `0.1.0` / 状態: 公開
+- ジャンル: [探索](Genre-Exploration) / 版: `0.1.1` / 状態: 公開
 - [遊び方と画面](Game-compass-rose) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=compass-rose&launch=1)
 
 ### [LOOP TEN](Game-loop-ten)
@@ -30,7 +30,7 @@
 
 10秒ごとに最初の部屋の出発点へ戻される時間ループから、12の部屋の封印をすべて点灯させて脱出する探索パズルです。
 
-- ジャンル: [探索](Genre-Exploration) / 版: `0.1.0` / 状態: 公開
+- ジャンル: [探索](Genre-Exploration) / 版: `0.1.1` / 状態: 公開
 - [遊び方と画面](Game-loop-ten) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=loop-ten&launch=1)
 
 ### [MIRROR RELIC](Game-mirror-relic)
@@ -39,7 +39,7 @@
 
 縦横の壁で4つに区切られた広間を歩き、鏡の回転で位置を移しながら、3つの遺物を合った位相（A〜D）で拾って出口へ向かう探索パズルです。
 
-- ジャンル: [探索](Genre-Exploration) / 版: `0.1.0` / 状態: 公開
+- ジャンル: [探索](Genre-Exploration) / 版: `0.1.1` / 状態: 公開
 - [遊び方と画面](Game-mirror-relic) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=mirror-relic&launch=1)
 
 ### [QUIET ROUTE](Game-quiet-route)
@@ -48,7 +48,7 @@
 
 JR100devの同名ステルスゲームをJR-200用に再実装した第2弾の候補作品です。
 
-- ジャンル: [探索](Genre-Exploration) / 版: `0.1.0` / 状態: 公開
+- ジャンル: [探索](Genre-Exploration) / 版: `0.1.1` / 状態: 公開
 - [遊び方と画面](Game-quiet-route) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=quiet-route&launch=1)
 
 ### [RELIC DIVE](Game-relic-dive)
@@ -66,7 +66,7 @@ JR100devの同名ステルスゲームをJR-200用に再実装した第2弾の�
 
 遺跡の碑文に刻まれた3つの和と1つの大小関係から、4つの文字（A〜D）に1〜4の数字を1つずつ割り当てる謎解きです。
 
-- ジャンル: [探索](Genre-Exploration) / 版: `0.1.0` / 状態: 公開
+- ジャンル: [探索](Genre-Exploration) / 版: `0.1.1` / 状態: 公開
 - [遊び方と画面](Game-ruin-lexicon) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=ruin-lexicon&launch=1)
 
 ### [SHADOW ARCHIVE](Game-shadow-archive)
@@ -75,5 +75,5 @@ JR100devの同名ステルスゲームをJR-200用に再実装した第2弾の�
 
 6人の容疑者から、帽子・眼鏡・ネクタイの調書を読んで犯人を1人だけ見つける推理ゲームです。
 
-- ジャンル: [探索](Genre-Exploration) / 版: `0.1.0` / 状態: 公開
+- ジャンル: [探索](Genre-Exploration) / 版: `0.1.1` / 状態: 公開
 - [遊び方と画面](Game-shadow-archive) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=shadow-archive&launch=1)

@@ -7,55 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [テーブル](Genre-Tabletop) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/sigil-deck/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `9a0c990fa32d0d0c4c92c2f4b1077c02a020cd43ba351e9df485df35e014f17c` |
-| Package SHA-256 | `4c431c1b3ece26f58cac61f5ede53e8ac47666e568a1e09d1880e71cc81dd214` |
+| CJR SHA-256 | `a1ca901baa6f3f24ff2bcb51b2daca2856365f5b190d28717838b9500383b926` |
+| Package SHA-256 | `a587f5d250735d955a8d7a4dc823b3fa786d9c5bc2bbb0787d7c950559532679` |
 | 起動 | `sigil-deck.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/sigil-deck-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/sigil-deck-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/sigil-deck/0.1.0/sigil-deck.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/sigil-deck/0.1.1/sigil-deck.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=sigil-deck&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/sigil-deck-main-f16a800-title.png" alt="SIGIL DECK — タイトル画面" width="640">
-
-タイトル画面
-
-<img src="media/sigil-deck-main-f16a800-help.png" alt="SIGIL DECK — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/sigil-deck-main-f16a800-play.png" alt="SIGIL DECK — STRIKEで敵に斬りつける場面" width="640">
-
-STRIKEで敵に斬りつける場面
-
-<img src="media/sigil-deck-main-f16a800-reward.png" alt="SIGIL DECK — 勝利後に3枚の報酬から選ぶ画面" width="640">
-
-勝利後に3枚の報酬から選ぶ画面
-
-<img src="media/sigil-deck-main-f16a800-goal.png" alt="SIGIL DECK — 10戦を勝ち抜いた結果画面" width="640">
-
-10戦を勝ち抜いた結果画面
-
-<img src="media/sigil-deck-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[最初の敵ASH WRAITHに勝ち、報酬を選ぶ画面へ（等速）](media/sigil-deck-main-f16a800-video.webm)（ダウンロード、音付きWebM、10.4秒、等速）
-
-撮影方法は合成ROMで再現した操作です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/sigil-deck-title.png" alt="SIGIL DECK: タイトル画面" width="640">
 
@@ -75,9 +43,9 @@ STRIKEで敵に斬りつける場面
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[最初の敵ASH WRAITHに勝ち、報酬を選ぶ画面へ（等速）](media/sigil-deck-goal.webm)（WebM、音付き、10.4秒、等速）
+[最初の敵ASH WRAITHに勝ち、報酬を選ぶ画面へ（等速）](media/sigil-deck-goal.webm)（WebM、音付き、10.5秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -217,8 +185,8 @@ CJRに組み込むjr200-dev SDKはBSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](h
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `ca7c757b2f89688bb31638e14d67bd328a987554866e2d6cbdc4bd989540e65e`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `80161d97d04dcd981f47fd8a63250cbecda14b7e913add97ae21f02504aec050`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

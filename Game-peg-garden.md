@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/peg-garden/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `ccad0100acae6ce128110911157a5eef6d555a5d8ae699954e9ce2760e1ad1d0` |
-| Package SHA-256 | `446c3da790bbda6ce9df8470f03092b1bbbae2d87b6cc68dede11d76a73f13a8` |
+| CJR SHA-256 | `3a9a95d692a9fabe63e9436ea1f7a36ed8d52f66ec7ae7079867b78962f6260c` |
+| Package SHA-256 | `c14923001ea6498015f5004d7fa131a475ed128b069edd73ab3fc56a93030c7a` |
 | 起動 | `peg-garden.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/peg-garden-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/peg-garden-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/peg-garden/0.1.0/peg-garden.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/peg-garden/0.1.1/peg-garden.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=peg-garden&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/peg-garden-main-f16a800-title.png" alt="PEG GARDEN — タイトル画面。ペグが隣のペグを飛び越える図" width="640">
-
-タイトル画面。ペグが隣のペグを飛び越える図
-
-<img src="media/peg-garden-main-f16a800-help.png" alt="PEG GARDEN — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/peg-garden-main-f16a800-play.png" alt="PEG GARDEN — 最初の1手。上の石が中央の穴へ飛び込み、間の石が消えた" width="640">
-
-最初の1手。上の石が中央の穴へ飛び込み、間の石が消えた
-
-<img src="media/peg-garden-main-f16a800-clear.png" alt="PEG GARDEN — 15回飛び越して残り5個でクリア" width="640">
-
-15回飛び越して残り5個でクリア
-
-<img src="media/peg-garden-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[開始から15回の飛び越しでクリアし、3声のジングルが鳴るまで（音付き）](media/peg-garden-main-f16a800-video.webm)（ダウンロード、音付きWebM、16.6秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/peg-garden-title.png" alt="PEG GARDEN: タイトル画面。ペグが隣のペグを飛び越える図" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[開始から15回の飛び越しでクリアし、3声のジングルが鳴るまで（音付き）](media/peg-garden-goal.webm)（WebM、音付き、16.6秒、等速）
+[開始から15回の飛び越しでクリアし、3声のジングルが鳴るまで（音付き）](media/peg-garden-goal.webm)（WebM、音付き、16.7秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -160,8 +132,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `6ab6ce52a6b6c77d6e069408db881e0ea84dfe27d2dee71e41c42ee2f10c7b4e`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `158881edef7909d425b771520d56efa9040202dc2487644f8814e670c4140932`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

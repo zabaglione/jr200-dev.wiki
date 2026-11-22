@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [経営・運営](Genre-Management) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/cargo-balance/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `074f77f10b16354e469db6096785433832406cf0e46b2f2dfa233416185998c3` |
-| Package SHA-256 | `a2d40c318432cb34c58db3e4fb79eb522c8b13ce53e9195107b4a692a8738eb5` |
+| CJR SHA-256 | `0497b08d13b85786a0ddf6eef8591558c69578133c56f0f2a332f25b39c5f2f7` |
+| Package SHA-256 | `aa55afec4719c1135bb6acf0ab3eb0e69a5e4e6dafe7c8b19df772a89f5997f7` |
 | 起動 | `cargo-balance.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/cargo-balance-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/cargo-balance-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/cargo-balance/0.1.0/cargo-balance.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/cargo-balance/0.1.1/cargo-balance.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=cargo-balance&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/cargo-balance-main-f16a800-title.png" alt="CARGO BALANCE — タイトル画面。重さ別の色の木箱とクレーン" width="640">
-
-タイトル画面。重さ別の色の木箱とクレーン
-
-<img src="media/cargo-balance-main-f16a800-help.png" alt="CARGO BALANCE — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/cargo-balance-main-f16a800-play.png" alt="CARGO BALANCE — 最初の4個を外側の船倉へ積んだ後" width="640">
-
-最初の4個を外側の船倉へ積んだ後
-
-<img src="media/cargo-balance-main-f16a800-clear.png" alt="CARGO BALANCE — 12個を積み終えて1航海目のクリア" width="640">
-
-12個を積み終えて1航海目のクリア
-
-<img src="media/cargo-balance-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1航海目の12個を積み終えて出航するまで](media/cargo-balance-main-f16a800-video.webm)（ダウンロード、音付きWebM、15秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/cargo-balance-title.png" alt="CARGO BALANCE: タイトル画面。重さ別の色の木箱とクレーン" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1航海目の12個を積み終えて出航するまで](media/cargo-balance-goal.webm)（WebM、音付き、15.0秒、等速）
+[1航海目の12個を積み終えて出航するまで](media/cargo-balance-goal.webm)（WebM、音付き、15.1秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -164,8 +136,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `1cbf9aa15cf1af5eee18a8396d3469bdbacd58cb714030f08ef5ad6e0a0171e8`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `00482bef9f3a9b71b6197dfa70c4372aacc78febffc65350fb8eeaf5777e7ec3`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

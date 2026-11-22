@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/ribbon-snake/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `91acb859ab23bb39e4854a4cf8f673b19f8dec55409897aae020c58bed87633d` |
-| Package SHA-256 | `385f287467cedaeec5f7c58a666323fb908e945fc8f6cc35ae783967c4bfd5e1` |
+| CJR SHA-256 | `9f5048d844fd06c47cf112278fbfe69a0a17e5a25d5923f0e5dfee9c3349e757` |
+| Package SHA-256 | `4dbe3062a72ef7c00286ee661efdcd5d2c2577e995b4bc8e687a7d98d4b76b2d` |
 | 起動 | `ribbon-snake.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/ribbon-snake-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/ribbon-snake-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/ribbon-snake/0.1.0/ribbon-snake.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/ribbon-snake/0.1.1/ribbon-snake.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=ribbon-snake&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/ribbon-snake-main-f16a800-title.png" alt="RIBBON SNAKE — タイトル画面" width="640">
-
-タイトル画面
-
-<img src="media/ribbon-snake-main-f16a800-help.png" alt="RIBBON SNAKE — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/ribbon-snake-main-f16a800-play.png" alt="RIBBON SNAKE — 自動デモで餌へ向かうリボン" width="640">
-
-自動デモで餌へ向かうリボン
-
-<img src="media/ribbon-snake-main-f16a800-clear.png" alt="RIBBON SNAKE — 8個目を食べて1つ目の庭をクリア" width="640">
-
-8個目を食べて1つ目の庭をクリア
-
-<img src="media/ribbon-snake-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1つ目の庭の自動デモ（8個食べてクリア）](media/ribbon-snake-main-f16a800-video.webm)（ダウンロード、音付きWebM、19.5秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/ribbon-snake-title.png" alt="RIBBON SNAKE: タイトル画面" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1つ目の庭の自動デモ（8個食べてクリア）](media/ribbon-snake-goal.webm)（WebM、音付き、19.5秒、等速）
+[1つ目の庭の自動デモ（8個食べてクリア）](media/ribbon-snake-goal.webm)（WebM、音付き、19.6秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -171,8 +143,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `e808788cf6bcbd60b0d4ce846a6011e2b822d11dae2e6545973204bea9e8a827`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `e66303b941adf09f867441972e4eea852d4d1af46a9dcda9f89513271b1ac1d6`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

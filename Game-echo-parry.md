@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/echo-parry/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `77bf62a0e99f8cb047cc1df34563067cc3fefceb891095261c2f29a4ad54f6e3` |
-| Package SHA-256 | `69ecb660de51e0012972621c40eda52bdb02e3b16660d3221968c6eebf636532` |
+| CJR SHA-256 | `c50dff2a8b2b22dcf093b1b3eb2ee491572e33b9ebcf35496363d1338cf88953` |
+| Package SHA-256 | `facf6eb6eb7175da03f326d3fc783fa0c5c261e745d5fc18ccd45b7596e10c9f` |
 | 起動 | `echo-parry.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/echo-parry-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/echo-parry-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/echo-parry/0.1.0/echo-parry.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/echo-parry/0.1.1/echo-parry.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=echo-parry&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/echo-parry-main-f16a800-title.png" alt="ECHO PARRY — タイトル画面" width="640">
-
-タイトル画面
-
-<img src="media/echo-parry-main-f16a800-help.png" alt="ECHO PARRY — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/echo-parry-main-f16a800-play.png" alt="ECHO PARRY — 自動デモで攻撃を待つ場面" width="640">
-
-自動デモで攻撃を待つ場面
-
-<img src="media/echo-parry-main-f16a800-clear.png" alt="ECHO PARRY — 鎧を削りきって1つ目の決闘に勝つ" width="640">
-
-鎧を削りきって1つ目の決闘に勝つ
-
-<img src="media/echo-parry-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1つ目の決闘の自動デモ（受け流しで鎧を削りきる）](media/echo-parry-main-f16a800-video.webm)（ダウンロード、音付きWebM、8.3秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/echo-parry-title.png" alt="ECHO PARRY: タイトル画面" width="640">
 
@@ -67,9 +39,9 @@
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1つ目の決闘の自動デモ（受け流しで鎧を削りきる）](media/echo-parry-goal.webm)（WebM、音付き、8.3秒、等速）
+[1つ目の決闘の自動デモ（受け流しで鎧を削りきる）](media/echo-parry-goal.webm)（WebM、音付き、8.4秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -173,8 +145,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `d13a24a3fc57393aa48373a512e951c634ea9a9db3665079fb37920dd30f4eb1`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `c0ccec88214288c37fbfc6376ef8d07d8769963dd096e5bd61f328dcc7b335f5`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

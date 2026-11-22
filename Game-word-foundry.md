@@ -7,51 +7,23 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.0` |
+| 版 | `0.1.1` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/word-foundry/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `108ab38ffbdaf809d30d40cd0245f99f0749826d65ea2e40f72bf43d0300f726` |
-| Package SHA-256 | `e7318843eec1a03a80ae130716dde5ef217fb52cb22726e085de63c9a7fe32bf` |
+| CJR SHA-256 | `88ff599206d897dd9b3629d0410f69bd4679603075506e2f3764a5d501dfb4f2` |
+| Package SHA-256 | `7a9115fae558e4b7165c51ffa1cfab4340db8bc08edbf961dc64584ee22c6ab0` |
 | 起動 | `word-foundry.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-ports-2026-11-22/word-foundry-0.1.0.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/word-foundry-0.1.1.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/word-foundry/0.1.0/word-foundry.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/word-foundry/0.1.1/word-foundry.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=word-foundry&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/word-foundry-main-f16a800-title.png" alt="WORD FOUNDRY — タイトル画面。CATからDOGへの単語はしご" width="640">
-
-タイトル画面。CATからDOGへの単語はしご
-
-<img src="media/word-foundry-main-f16a800-help.png" alt="WORD FOUNDRY — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/word-foundry-main-f16a800-play.png" alt="WORD FOUNDRY — CATをCOTに置き換えてVIAに到達。次に選べる単語が緑になる" width="640">
-
-CATをCOTに置き換えてVIAに到達。次に選べる単語が緑になる
-
-<img src="media/word-foundry-main-f16a800-clear.png" alt="WORD FOUNDRY — 5手でPIGに着いて1面クリア" width="640">
-
-5手でPIGに着いて1面クリア
-
-<img src="media/word-foundry-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[1面でCATからVIAのCOTを通ってPIGまで5手でクリアし、3声のジングルが鳴るまで（音付き）](media/word-foundry-main-f16a800-video.webm)（ダウンロード、音付きWebM、5.5秒、等速）
-
-撮影方法はローカル実ROMで通常カセット起動です。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/word-foundry-title.png" alt="WORD FOUNDRY: タイトル画面。CATからDOGへの単語はしご" width="640">
 
@@ -67,9 +39,9 @@ CATをCOTに置き換えてVIAに到達。次に選べる単語が緑になる
 
 固定エミュレータのROMなし合成実行から取得した320×224の画面です。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
-[1面でCATからVIAのCOTを通ってPIGまで5手でクリアし、3声のジングルが鳴るまで（音付き）](media/word-foundry-goal.webm)（WebM、音付き、5.5秒、等速）
+[1面でCATからVIAのCOTを通ってPIGまで5手でクリアし、3声のジングルが鳴るまで（音付き）](media/word-foundry-goal.webm)（WebM、音付き、5.6秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -91,7 +63,7 @@ CATをCOTに置き換えてVIAに到達。次に選べる単語が緑になる
 | `SPACE` | この面のやり直し確認。初期選択はNO、`A`/`D`で選び`RETURN`で確定 |
 | `ESC` / `CTRL+C` | ゲームを終えてBASICへ戻る |
 
-置き換えの演出と、VIAに着いたときの光の演出が終わってから次のキーを押してください。演出中のキーは捨てられます。
+置き換え中の方向入力は、プレイに戻った時点で反映します。次の確定は演出が終わってから行ってください。
 
 ### 最初の目標と序盤のコツ
 
@@ -161,8 +133,8 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7d6eaabd6b04a818dd4101ccf12437a2d4cbdfff`
-- Source snapshot SHA-256: `f20ad209d37b05b1d7c2a11a3df6487218d5cd151cfabfecaee456339ae0b24c`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `a85866a642dd5bfebc4f91ed137d3b7c6fb5e9ac5d3bceb52a3dd6fb7e80abe6`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

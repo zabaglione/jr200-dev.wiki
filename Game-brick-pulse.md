@@ -7,51 +7,23 @@ A／Dを押し続けてパドルを動かし、ボールで12面のブロック�
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/brick-pulse/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `ed27d003afab3adda49d722514bed00ffe10575cac8cfc0f9bcfb34e15f86972` |
-| Package SHA-256 | `327c6ce5017b68a2d10c4cd821a6c1a0019097c22ffb448c8421b74d4d406a7e` |
+| CJR SHA-256 | `9cf09ecaf86ffce1ef245071008264e873418af670d5720cdd204beb693cf22e` |
+| Package SHA-256 | `e0a0a1cacec2d8c1876582db52ee61bfe79a5c1ea7e06b1b113ce0eb187c64be` |
 | 起動 | `brick-pulse.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/brick-pulse-0.1.1/brick-pulse-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/brick-pulse-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/brick-pulse/0.1.1/brick-pulse.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/brick-pulse/0.1.2/brick-pulse.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=brick-pulse&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
 
-## 最新の画面・動画
-
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) のローカル検証ビルドです。
-
-<img src="media/brick-pulse-main-f16a800-title.png" alt="BRICK PULSE — 所有ROM/FONTの通常MLOAD/USR後のタイトル画面（無加工）" width="640">
-
-所有ROM/FONTの通常MLOAD/USR後のタイトル画面（無加工）
-
-<img src="media/brick-pulse-main-f16a800-help.png" alt="BRICK PULSE — タイトルから開く操作図解" width="640">
-
-タイトルから開く操作図解
-
-<img src="media/brick-pulse-main-f16a800-play.png" alt="BRICK PULSE — 所有ROM/FONTで第1面を実行し、A/Dの保持と離上を試した場面（無加工）" width="640">
-
-所有ROM/FONTで第1面を実行し、A/Dの保持と離上を試した場面（無加工）
-
-<img src="media/brick-pulse-main-f16a800-clear.png" alt="BRICK PULSE — 所有ROM/FONTの自動デモで第1面をクリアした場面（無加工）" width="640">
-
-所有ROM/FONTの自動デモで第1面をクリアした場面（無加工）
-
-<img src="media/brick-pulse-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="640">
-
-[所有ROM/FONTで通常MLOAD/USR後、Pで第1面を自動デモクリアするまで（等速、実ゲームPCM、無加工）](media/brick-pulse-main-f16a800-video.webm)（ダウンロード、音付きWebM、45.4秒、等速）
-
-動画の撮影方法はローカル実ROMで通常カセット起動です。操作図解には合成ROMによる撮影を含みます。
-
-## 配布版の画面・動画
-
-### 画面
+## 画面
 
 <img src="media/brick-pulse-title.png" alt="BRICK PULSE: 所有ROM/FONTの通常MLOAD/USR後のタイトル画面（無加工）" width="640">
 
@@ -67,7 +39,7 @@ A／Dを押し続けてパドルを動かし、ボールで12面のブロック�
 
 所有ROM/FONTをローカルで読み込み、通常MLOAD/USRで実行した固定エミュレータの320×224画面を加工せず記録しました。メーカーFONTの字形が映る場合がありますが、ROM/FONTファイル自体は配布していません。物理JR-200での表示は未確認です。
 
-### 動画
+## 動画
 
 [所有ROM/FONTで通常MLOAD/USR後、Pで第1面を自動デモクリアするまで（等速、実ゲームPCM、無加工）](media/brick-pulse-goal.webm)（WebM、音付き、45.4秒、等速）
 
@@ -152,12 +124,12 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 
 | 区分 | 状態 |
 | --- | --- |
-| ROMなし合成実行（固定エミュレータ） | 12 profileの期待値 |
+| ROMなし合成実行（固定エミュレータ） | 13 profileの期待値 |
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `42a0f00010036c247d130766b5fb8747acb20238`
-- Source snapshot SHA-256: `5ed6ae62dfd735ec60e1480c4af19d8f34ccfafee48f95c9a15fa4dce3e14ed2`
+- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
+- Source snapshot SHA-256: `d26e3e0e334efd7407a8cfd1f261f3afc2266e5aa7ee38a250b1c1592e8f0389`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
