@@ -139,7 +139,7 @@
 | [PRISM TRACE](Game-prism-trace) | [パズル](Genre-Puzzle) | 公開 | `0.1.2` | 7×7の盤にある6枚の鏡の向きを変え、左から入る光を右上の受光器へ届けるパズルです。 |
 | [QUIET ROUTE](Game-quiet-route) | [探索](Genre-Exploration) | 公開 | `0.1.2` | JR100devの同名ステルスゲームをJR-200用に再実装した第2弾の候補作品です。 |
 | [RELIC DIVE](Game-relic-dive) | [探索](Genre-Exploration) | 公開 | `0.1.1` | 自動生成される迷宮を1ターンずつ降り、最下層の遺物を持ち帰るターン制ローグライクです。 |
-| [RIBBON SNAKE](Game-ribbon-snake) | [アクション](Genre-Action) | 公開 | `0.1.2` | 餌を食べて伸びるリボン（蛇）を操り、6つの庭で目標の数だけ餌を食べるアクションゲームです。 |
+| [RIBBON SNAKE](Game-ribbon-snake) | [アクション](Genre-Action) | 公開 | `0.1.3` | 餌を食べて伸びるリボン（蛇）を操り、6つの庭で目標の数だけ餌を食べるアクションゲームです。 |
 | [RUIN LEXICON](Game-ruin-lexicon) | [探索](Genre-Exploration) | 公開 | `0.1.2` | 遺跡の碑文に刻まれた3つの和と1つの大小関係から、4つの文字（A〜D）に1〜4の数字を1つずつ割り当てる謎解きです。 |
 | [SAND RESCUE](Game-sand-rescue) | [タクティクス](Genre-Tactics) | 公開 | `0.1.2` | 砂漠の畑で、少しずつたまる水槽の水を3本の水路（A・B・C）のどれかへ流し、作物を実らせる水やりのゲームです。 |
 | [SEED MERGE](Game-seed-merge) | [パズル](Genre-Puzzle) | 公開 | `0.1.2` | JR100devの同名パズルをJR-200用に再実装した第2弾の候補作品です。 |

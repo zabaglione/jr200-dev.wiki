@@ -708,15 +708,15 @@
 
 タイトル画面
 
-<img src="media/ribbon-snake-play.png" alt="RIBBON SNAKE: 自動デモで餌へ向かうリボン" width="320">
+<img src="media/ribbon-snake-play.png" alt="RIBBON SNAKE: 第1の庭で、滑り中の方向入力を受けて右へ進んだ直後" width="320">
 
-自動デモで餌へ向かうリボン
+第1の庭で、滑り中の方向入力を受けて右へ進んだ直後
 
 <img src="media/ribbon-snake-clear.png" alt="RIBBON SNAKE: 8個目を食べて1つ目の庭をクリア" width="320">
 
 8個目を食べて1つ目の庭をクリア
 
-[動画: 1つ目の庭の自動デモ（8個食べてクリア）](media/ribbon-snake-goal.webm)（19.6秒）
+[動画: 1つ目の庭の自動デモ（8個食べてクリア）](media/ribbon-snake-goal.webm)（13.5秒）
 
 ## [RUIN LEXICON](Game-ruin-lexicon)
 

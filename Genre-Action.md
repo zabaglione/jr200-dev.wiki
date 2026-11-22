@@ -75,7 +75,7 @@ A／Dを押し続けてパドルを動かし、ボールで12面のブロック�
 
 餌を食べて伸びるリボン（蛇）を操り、6つの庭で目標の数だけ餌を食べるアクションゲームです。
 
-- ジャンル: [アクション](Genre-Action) / 版: `0.1.2` / 状態: 公開
+- ジャンル: [アクション](Genre-Action) / 版: `0.1.3` / 状態: 公開
 - [遊び方と画面](Game-ribbon-snake) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=ribbon-snake&launch=1)
 
 ### [SIDE CATCH](Game-side-catch)

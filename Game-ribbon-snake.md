@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.2` |
+| 版 | `0.1.3` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/ribbon-snake/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `0ca9c35e4f769d45789874fb80a5f772feb8961e2d8ecee0d3c274672f985afe` |
-| Package SHA-256 | `0ef4a90f46a3759ed957675cb4fa8073f15278fea8668fa6d30476dd2d6971d0` |
+| CJR SHA-256 | `eae46c53d703c40eb0d9ef0a8441606ea92f21a2ad49324899ee935cb3d8affd` |
+| Package SHA-256 | `f748457adfbca24f844b0080666b26f5dcbb013df0eab91fd0449a2a4319fe9a` |
 | 起動 | `ribbon-snake.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/ribbon-snake-0.1.2.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/ribbon-snake-0.1.3/ribbon-snake-0.1.3.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/ribbon-snake/0.1.2/ribbon-snake.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/ribbon-snake/0.1.3/ribbon-snake.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=ribbon-snake&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -29,9 +29,9 @@
 
 タイトル画面
 
-<img src="media/ribbon-snake-play.png" alt="RIBBON SNAKE: 自動デモで餌へ向かうリボン" width="640">
+<img src="media/ribbon-snake-play.png" alt="RIBBON SNAKE: 第1の庭で、滑り中の方向入力を受けて右へ進んだ直後" width="640">
 
-自動デモで餌へ向かうリボン
+第1の庭で、滑り中の方向入力を受けて右へ進んだ直後
 
 <img src="media/ribbon-snake-clear.png" alt="RIBBON SNAKE: 8個目を食べて1つ目の庭をクリア" width="640">
 
@@ -41,7 +41,7 @@
 
 ## 動画
 
-[1つ目の庭の自動デモ（8個食べてクリア）](media/ribbon-snake-goal.webm)（WebM、音付き、19.6秒、等速）
+[1つ目の庭の自動デモ（8個食べてクリア）](media/ribbon-snake-goal.webm)（WebM、音付き、13.5秒、等速）
 
 映像と音は固定エミュレータが同じreplayで出力したもので、後から描き足したり音を差し替えたりしていません。
 
@@ -49,7 +49,7 @@
 
 ### 目的と勝敗
 
-- リボンは一定の間隔で前へ1マス進みます。`W` / `A` / `S` / `D`で向きを変えます。今の向きと正反対の入力は無視されます。
+- リボンは一定の間隔で前へ1マス進みます。`W` / `A` / `S` / `D`で次のマスの方向を決めます。進行方向と同じ向きや正反対の向きは無視し、最初の有効な方向を1つ保持します。滑りや餌の点滅中に押した方向も、次の移動に反映されます。
 - 餌を食べると1マス伸び、次の餌が出ます。GOALの数だけ食べると庭のクリアです。
 - 頭を盤の端・岩・自分の胴体に当てると失敗です（原因が下に出ます）。尻尾は同じ瞬間に動くので、餌を食べない限り尻尾のあったマスへは進めます。
 - `RETURN`はブレーキです。8 tickの間、2 tickに1回だけ進みます（4回の移動が半分の速さ）。1つの庭で3回まで使えます。
@@ -63,7 +63,7 @@
 | タイトル | `P` | 1つ目の庭の自動デモ（`DEMO`表示） |
 | タイトル | `T` | 開発用の自己試験（下記） |
 | タイトル | そのほか | 説明 |
-| 庭 | `W` / `A` / `S` / `D` | 向きを変える |
+| 庭 | `W` / `A` / `S` / `D` | 次の1マスで向きを変える |
 | 庭 | `RETURN` | ブレーキ |
 | 庭 | `SPACE` | やり直し（確認あり） |
 | クリア後 | `RETURN` | 次の庭 |
@@ -101,8 +101,9 @@
 
 ### 速さ
 
-上流は14/60秒（約0.23秒）に1 tickです。この版は、固定エミュレータで1 tickが約33万cycle（約0.25秒、
-描画と滑る演出を含む）です。餌を食べたときの光やぶつかったときの点滅の間はtickが止まります。
+上流は14/60秒（約0.23秒）に1 tickです。この版は通常時、描画と滑る演出を含めて約33.5万cycle（約0.25秒）で1マス進みます。
+第1面を実ROMとChromeで測った移動間隔は、CPU速度100%で通常時249〜252 ms、ブレーキ中499〜509 msでした。
+餌の点滅中は、入力を受け付けながら移動を待ちます。衝突時の点滅中も移動は止まります。
 
 ### 起動
 
@@ -143,8 +144,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
-- Source snapshot SHA-256: `131cf28373047209ad108e49bb779f6d9afa02e5cc4af8fe7fcd7cedcd58fc30`
+- Source commit: `ffce994abcf06a67b7ee7e2522664d16538a5e99`
+- Source snapshot SHA-256: `26ed57c3c3065c1ec53f4218530cbd6a07c8e810f05e3cce31352529eba5a673`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
