@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [経営・運営](Genre-Management) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/potion-path/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `71f88897eadf7276c69133289fadbe95ca2207beb09ee34508732983bbb15b7d` |
-| Package SHA-256 | `bcd165e253ca3b82e396c16d4ba831de36e3476352c0e8b77f14bd9ce775183a` |
+| CJR SHA-256 | `ced04139b6c9f2414cebf0c2775c8220dbef91960bd994eee6f9cc23738d159a` |
+| Package SHA-256 | `0fe90afda6eb7891e63d8a26c86021dee3827bf0d1909057152986a1e9a9281a` |
 | 起動 | `potion-path.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/potion-path-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/potion-path-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/potion-path/0.1.1/potion-path.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/potion-path/0.1.2/potion-path.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=potion-path&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -137,8 +137,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `6b8ffa50f73308c6acb78a8ea543470966a2b498fe8642b678c492bfb855c7d5`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `2e0a756abc094e2cb73451deb79ec4c2718c75aa480559c6d268addcfcf1036c`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

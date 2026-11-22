@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/number-vault/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `cd71704199ddfa75f9bd195153dffdcfc5fc0fc88877d2ef34caa406103f6dcd` |
-| Package SHA-256 | `d33e26049e6c21b5dc965d83401b153f0eeca84abdcc3984430247d21da29a0b` |
+| CJR SHA-256 | `571998fe750fd5943cc72838c8aea2f6493a5384954517cc16ca962a26c3f68f` |
+| Package SHA-256 | `09eb2536cec8960dfd6d701a8b8a15a98c1a63d31997da3bb391773e25cedc7c` |
 | 起動 | `number-vault.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/number-vault-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/number-vault-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/number-vault/0.1.1/number-vault.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/number-vault/0.1.2/number-vault.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=number-vault&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -138,8 +138,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `5a6b02c01b33722ebd638a964681b4c96485488c452bf357216b60197f5adfc1`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `d5d82b282bb1a44d5e5ed4629e52a0befe6a9b72bf949165626f992483959186`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

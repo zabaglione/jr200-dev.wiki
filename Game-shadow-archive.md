@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [探索](Genre-Exploration) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/shadow-archive/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `12d8ededc230694da0e81187c7e6cf3d4063aa6ba5787a54e276ee7c533956e8` |
-| Package SHA-256 | `0c8298d01a096433b2ecb0071d7974274b05259d91324c00e9639ad648110354` |
+| CJR SHA-256 | `ff5a0087034bf5b7540c11f06a4542a0ae0e74bb2c12f6bc978b31ffccb31768` |
+| Package SHA-256 | `917f0ebc47e93d568b49c4a7fd2796e29348dc44478689e79ff5aa835516e41d` |
 | 起動 | `shadow-archive.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/shadow-archive-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/shadow-archive-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/shadow-archive/0.1.1/shadow-archive.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/shadow-archive/0.1.2/shadow-archive.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=shadow-archive&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -132,8 +132,8 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `91dd7c4e29b76daa5d65c581b5238f9ae3fef23d037de6b1f950b7fa79bbc40b`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `9d0722c09361564a03251692d3dc41198bad684c616da34b1f27a3cf99218bea`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

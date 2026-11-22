@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/glyph-shift/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `562d808c3ec615cd5458191b7bf96771e296ccf411fd4c95603a1fd0fe0702a8` |
-| Package SHA-256 | `38b56e106c35d5250630e88c3f950cbf9e814533067ffd0d7481719181083d72` |
+| CJR SHA-256 | `291c5a893e3752af1f6c69ebe5248d21910c385e555fe8719fd1b8fa2c9ad4b2` |
+| Package SHA-256 | `1739cdd69123f2991f89b6cc260797064a1f6f739a6ee1bbad82bff1a1ed4c13` |
 | 起動 | `glyph-shift.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/glyph-shift-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/glyph-shift-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/glyph-shift/0.1.1/glyph-shift.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/glyph-shift/0.1.2/glyph-shift.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=glyph-shift&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -149,8 +149,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `b7fc078e56e4546f5294a1bc4f773c5c7bbbf26abe0e6e432549e085a5242574`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `7730f02a5e2161391156a2d4756c01139ae16515e584fd85a8c0efb337f3aeee`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

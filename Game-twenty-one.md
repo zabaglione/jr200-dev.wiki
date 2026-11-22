@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [テーブル](Genre-Tabletop) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/twenty-one/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `5be355af367543d377cd15a08e49c25eed8f7501ddc8afc6a548c7cc446933fd` |
-| Package SHA-256 | `7f2ebdae2a96d38253c40fc42d57bd999bfd4cd8207fbc2b3cd990c7aa04212e` |
+| CJR SHA-256 | `93f02a26674db052226125b60ea5e8e9e63be3483def0eb5f9cad1c0d1663982` |
+| Package SHA-256 | `cc15a242c5b0bb7cb03c2f564b1039227825412e87677d9903fd41782eb09a2a` |
 | 起動 | `twenty-one.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/twenty-one-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/twenty-one-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/twenty-one/0.1.1/twenty-one.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/twenty-one/0.1.2/twenty-one.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=twenty-one&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -138,8 +138,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `eb05d232f17f09ec9ecff4fa76d3281d2793aeb5b24fc99c141683c7103a4534`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `c59686878bf09429cdbd43a9b5de4585d59af85b6aea82318dbf7a982e21367c`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

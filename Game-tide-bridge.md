@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/tide-bridge/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `26f673a8ecdbb522fce8ea39b0dae7c033b67ab94e5bf05e3411e6a8700f14c5` |
-| Package SHA-256 | `d030cb45bc08a7d8d0feb38b8376a8ed1af6a850f4057ff08da48ed632bc277c` |
+| CJR SHA-256 | `c6306423ee7a43d1a431f836ef3d2b75e7ea437c966d61f450cb90e01c84ca3b` |
+| Package SHA-256 | `e6218cf01432e1167327adced39572b1a96e6de5ddfafc9d3413dffeafb533cb` |
 | 起動 | `tide-bridge.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/tide-bridge-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/tide-bridge-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/tide-bridge/0.1.1/tide-bridge.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/tide-bridge/0.1.2/tide-bridge.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=tide-bridge&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -135,8 +135,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `d0e3ab9263e68abed633a4adee639683194e9312486a94af704263ca6d4f0bff`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `d95c76b7f4ed864dbb7b818ea01b326aa74571365fe0a8a0b0fc515319a189f5`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

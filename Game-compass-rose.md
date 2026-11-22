@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [探索](Genre-Exploration) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/compass-rose/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `9d7eb8031adf53d19939f4c5ac3c345e22fcf37db4a30ca3b595a7f53ae68aca` |
-| Package SHA-256 | `1d28f1e612df4968073750c188c06955eeb9c9ee4101ed266906a75e56abb1dd` |
+| CJR SHA-256 | `fed9c92d2f9d21c2f045d762db7d2453c37489e743cb7801e0d295876540faee` |
+| Package SHA-256 | `2ae26bf2c4c6bac91c2b4171648589df67559a17ce48c5dcc67bedcb592452f4` |
 | 起動 | `compass-rose.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/compass-rose-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/compass-rose-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/compass-rose/0.1.1/compass-rose.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/compass-rose/0.1.2/compass-rose.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=compass-rose&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -142,8 +142,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `83467d85ba2c49ed18a21a7e1f12db567819527237086fa12f1bb9f0147d719a`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `281e6df6c967ca035a29a97dc1a28bd5f8856375e8f020f692eecb63c53eb89b`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

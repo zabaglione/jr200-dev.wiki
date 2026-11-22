@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [テーブル](Genre-Tabletop) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/stone-balance/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `eb352ef6ec406b5354f876c3ac1ec7084438c33d4261cf33253ccf320a0d484d` |
-| Package SHA-256 | `6942a31262284e97d11a4fafa9c3cc0f8aed84304f447080e6f4d92fe00c467b` |
+| CJR SHA-256 | `d518e19b46f54ca83a440266ff28ecaccf9affaf6e771061aaa6335ee9ae991d` |
+| Package SHA-256 | `ccc22baee9891ef6e6db96e4cf561dbacfaae976132c824ffd27de03384ecc36` |
 | 起動 | `stone-balance.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/stone-balance-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/stone-balance-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/stone-balance/0.1.1/stone-balance.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/stone-balance/0.1.2/stone-balance.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=stone-balance&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -135,8 +135,8 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `acec973cee8c2bab60954c66d517385d6ebb1f5cf07cfe6fbe2cfc93e7758ccc`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `b79f4da118f4f6d8203dded787ab9b209f7bb7b59e44e2dbb16c55c3e2ba1489`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

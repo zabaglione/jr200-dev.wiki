@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/ribbon-snake/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `9f5048d844fd06c47cf112278fbfe69a0a17e5a25d5923f0e5dfee9c3349e757` |
-| Package SHA-256 | `4dbe3062a72ef7c00286ee661efdcd5d2c2577e995b4bc8e687a7d98d4b76b2d` |
+| CJR SHA-256 | `0ca9c35e4f769d45789874fb80a5f772feb8961e2d8ecee0d3c274672f985afe` |
+| Package SHA-256 | `0ef4a90f46a3759ed957675cb4fa8073f15278fea8668fa6d30476dd2d6971d0` |
 | 起動 | `ribbon-snake.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/ribbon-snake-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/ribbon-snake-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/ribbon-snake/0.1.1/ribbon-snake.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/ribbon-snake/0.1.2/ribbon-snake.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=ribbon-snake&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -143,8 +143,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `e66303b941adf09f867441972e4eea852d4d1af46a9dcda9f89513271b1ac1d6`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `131cf28373047209ad108e49bb779f6d9afa02e5cc4af8fe7fcd7cedcd58fc30`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

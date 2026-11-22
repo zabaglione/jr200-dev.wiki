@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [探索](Genre-Exploration) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/mirror-relic/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `dea4719639ff9293ac72afecc05c2acfd88fd90e47b137164ad4bd5663eb737c` |
-| Package SHA-256 | `240498aea9cf3a8fdcc6623deaa5827ba17a06ad213b9a3f5dc6e20429161362` |
+| CJR SHA-256 | `81ddfb18a2213980f2bea17202428f6cd450555f96e18c7ef9fc8d3ecd084b4a` |
+| Package SHA-256 | `1a99d26debebd67bf459c3cd65d8d6692129eb9ee1b4a1079f211498a8a842e8` |
 | 起動 | `mirror-relic.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/mirror-relic-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/mirror-relic-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/mirror-relic/0.1.1/mirror-relic.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/mirror-relic/0.1.2/mirror-relic.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=mirror-relic&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -139,8 +139,8 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `8d07c30ff4d3d2b588406e243d6ff0bdb405205a9a24c837fe0a9de74dd50dd3`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `1216f9f14aea5a97dd4de6ce93fc9648a057f1f4bfcca056649e62bb3a83d350`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

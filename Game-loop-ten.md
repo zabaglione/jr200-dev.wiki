@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [探索](Genre-Exploration) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/loop-ten/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `2b07e36655d5074590d5a4ace812694f5f0d36b80688a2ef7758bcbf220967b9` |
-| Package SHA-256 | `60f8a08ca5fdac2f0706f7a846909a5b2fc22295a9aadc79a90985949590847f` |
+| CJR SHA-256 | `33f8064580c74e82eaa05b6f46cd66fa7a1c01ff0036aad24dcf06ffb29c6e52` |
+| Package SHA-256 | `b39cf9172e84efb605eaaa59d8b62f015428b2c21da21968023c65ed99598c2d` |
 | 起動 | `loop-ten.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/loop-ten-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/loop-ten-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/loop-ten/0.1.1/loop-ten.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/loop-ten/0.1.2/loop-ten.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=loop-ten&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -149,8 +149,8 @@ CJRに組み込むjr200-dev SDKはBSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](h
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `e257db7f211bda9bff38d25551562ba48eea697d87e263dd8813285cd1a4384e`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `ba778a1847a9db077be9438fe27d25131b305801d5851c4d99b99cef283706f0`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

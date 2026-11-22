@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [テーブル](Genre-Tabletop) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/corner-crown/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `4ab880e710b30179e08db7ccd2ca63a9618aec712c987eaed61688b3d78538f6` |
-| Package SHA-256 | `8a417c5b2a1f2bdc689a58d5e5ade900d00b0a2892a27f122188368da60a2b83` |
+| CJR SHA-256 | `b4321af0cfbb5eaf7dfc65f3041510da86cd328ea75d634c8765c813fb62e9cb` |
+| Package SHA-256 | `3e39ea90894ad0c3b6c83e42c5fd5099c81ce2d4f9bffe5ea5bf2f09249c71e6` |
 | 起動 | `corner-crown.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/corner-crown-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/corner-crown-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/corner-crown/0.1.1/corner-crown.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/corner-crown/0.1.2/corner-crown.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=corner-crown&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -117,8 +117,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `0103cffa8c1caca364930ae40d33b917ec2cf5f48f352b95e2eea21276b93259`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `49c10abdf816d9a559845bf264f703e6491208c8e3c3f12ab40efed40801e984`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

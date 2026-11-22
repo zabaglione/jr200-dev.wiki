@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/night-swarm/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `664fc5e47408637382614338e79ef50664a5396a22fb74946d38a6d067147740` |
-| Package SHA-256 | `93535c74760e267ea606d7d4f5256ac7107db351e40408921764d8a56cf962a7` |
+| CJR SHA-256 | `482b3a71280102579f386a5e16ea4d8713c150d29452e061196d37ec1a4a0af9` |
+| Package SHA-256 | `aa88c567bc7ed3b5414dab33aee99f8616be1e8158f95c26003447642a718a21` |
 | 起動 | `night-swarm.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/night-swarm-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/night-swarm-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/night-swarm/0.1.1/night-swarm.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/night-swarm/0.1.2/night-swarm.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=night-swarm&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -149,8 +149,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `3ad77886eb79f1271e7326621258b82f864c7043944cdb1ea76a985eace7b6d3`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `ceaf3bf154e449851a48d157283320deaac02b26fa2807e6bcca8eb9fe6030db`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

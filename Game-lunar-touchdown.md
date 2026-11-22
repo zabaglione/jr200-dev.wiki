@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/lunar-touchdown/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `7b425b490afbd7a6b581ec055034c89154056e357c338161d02c4239f6f42194` |
-| Package SHA-256 | `9a7a5917cc30833a8adb292c7f97837d887026f679d05a8a1efc26bfb971e8dc` |
+| CJR SHA-256 | `38cddd35e9780423143336baa6275b37caf119e1968c8fb9df78317c784ca32a` |
+| Package SHA-256 | `b00f9538e3d1cf5a0d5275aa8dbda2bedf8fa24051b3cd0e9267c5318d0e7951` |
 | 起動 | `lunar-touchdown.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/lunar-touchdown-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/lunar-touchdown-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/lunar-touchdown/0.1.1/lunar-touchdown.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/lunar-touchdown/0.1.2/lunar-touchdown.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=lunar-touchdown&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -144,8 +144,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `1c3a54261c56d1bdf6a1ecd2757dcad801a8da581a2b89b43a73f50cf818d52c`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `dc91faf0fbb316dbc1ac3162f14903a42ab8ea6eabc444ca8e1c7df13ea14c5c`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

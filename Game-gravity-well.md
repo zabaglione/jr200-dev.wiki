@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/gravity-well/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `cd1c83db153f7fcf300d33b03501f074e66c49ba7940997575178f04e66b63aa` |
-| Package SHA-256 | `d349569da41f8a26f72349c83ca1348a34dc3a8bee275681bbf0c811ebda0fc7` |
+| CJR SHA-256 | `91e00a8266deb7425174692c5fd03b5486782ae0e362ddae77777fdbe5421372` |
+| Package SHA-256 | `5559d9c63ced994381a7bd687bf52e15add14a1b1ad0df632fb34c2861b7f483` |
 | 起動 | `gravity-well.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/gravity-well-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/gravity-well-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/gravity-well/0.1.1/gravity-well.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/gravity-well/0.1.2/gravity-well.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=gravity-well&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -146,8 +146,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `024bde1e0f64469f6734ea5e2c02387f9dc06585108497dc6591f61f4aa50abc`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `da4949c279f184f8c5b8c997e893e02468b87efb03b3117a28df9ab5f5ec89a2`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

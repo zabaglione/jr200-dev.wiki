@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/trace-blade/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `3978830c98b1f7b467898bc9c1d0920cf9151336151fde8d920aff13537816a8` |
-| Package SHA-256 | `a0bd9a0b42fc571630cd6d0a48278e4defaa8a1d1b1f9644e41b92781d17816c` |
+| CJR SHA-256 | `3a618bfb1aaac516ca85c5f0eaffeb413b6c5d7586f464e3d5e2cd2089970cb7` |
+| Package SHA-256 | `c4f113de4f603f3f2a8f3e3dca2c37029d0d005ff7da2de9f5816a0d6c2edc1d` |
 | 起動 | `trace-blade.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/trace-blade-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/trace-blade-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/trace-blade/0.1.1/trace-blade.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/trace-blade/0.1.2/trace-blade.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=trace-blade&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -155,8 +155,8 @@ CJRに組み込むjr200-dev SDKはBSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](h
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `17e09a447305fd41c5bc32cd2d641798bfa1ba7f38063d26491735f08412cb90`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `270ccd32dcc4eb118c95a8794a16fe4b40e248696937d86e1a598c7cada8e71e`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

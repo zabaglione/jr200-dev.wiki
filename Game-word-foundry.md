@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/word-foundry/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `88ff599206d897dd9b3629d0410f69bd4679603075506e2f3764a5d501dfb4f2` |
-| Package SHA-256 | `7a9115fae558e4b7165c51ffa1cfab4340db8bc08edbf961dc64584ee22c6ab0` |
+| CJR SHA-256 | `101289dd2ea77b73dc3a8430e1dc1bbb13a8a80f00214f4297bac0f0934e87dd` |
+| Package SHA-256 | `39677353eb4c04a84eaf5de0cb776494d757d7ce442be8c555c94aac59a95dec` |
 | 起動 | `word-foundry.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/word-foundry-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/word-foundry-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/word-foundry/0.1.1/word-foundry.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/word-foundry/0.1.2/word-foundry.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=word-foundry&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -133,8 +133,8 @@ RUNNER_BUNDLE=/absolute/path/to/emulator/bundle make run
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `a85866a642dd5bfebc4f91ed137d3b7c6fb5e9ac5d3bceb52a3dd6fb7e80abe6`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `354f167692561c59d9c249a3a27873eef7c059acb565d32441ae70823c0d329c`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

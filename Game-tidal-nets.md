@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [経営・運営](Genre-Management) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/tidal-nets/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `0f3c6b656b62a76318231f1ec1d439baa24964da7edefe4e4c131bea68861f71` |
-| Package SHA-256 | `45f73f7a59a91f0578e9c5165d7920758d684df3b167388a5a3d702898985b05` |
+| CJR SHA-256 | `1f6e81fb974e747e3c3dcfb7d0a229a3deff70706d46a97a828df3573149a94d` |
+| Package SHA-256 | `ae02453f1189ad3b9d30a867c51f10ad75a90152328827a37241c6ce08dd0fe4` |
 | 起動 | `tidal-nets.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/tidal-nets-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/tidal-nets-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/tidal-nets/0.1.1/tidal-nets.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/tidal-nets/0.1.2/tidal-nets.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=tidal-nets&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -137,8 +137,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `edd98c8326a894bebe5fb8ee150cc388206ef0c14b3dd05d02a302b3d5e69757`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `75e29453cbf18487ac80f23704f232d9471248bd4af5db2ff16608cd28caad92`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

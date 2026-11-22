@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/gate-runner/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `7f11bd377a17a2b18c6ce9c2f4be79e97f022af3d9534ad97d9a5d372a6e8b3b` |
-| Package SHA-256 | `8149c00ab5dcb1deb6f42d2e387b3cdaad760beebb807a704c065ec9d5ac6ab7` |
+| CJR SHA-256 | `3bd0f99944cf5702fe6ee2ca661b8b0012daa979add656fb2ec0e2f4ef7711b7` |
+| Package SHA-256 | `54c034b349bd240e9cd1bd7cb01d0858fdc54f0a87965578beea4acc9b030cbc` |
 | 起動 | `gate-runner.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/gate-runner-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/gate-runner-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/gate-runner/0.1.1/gate-runner.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/gate-runner/0.1.2/gate-runner.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=gate-runner&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -148,8 +148,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `411581db98e01fa6be9039e88aeedb096544d1dbb65851cd5d71219ad9719cf8`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `04320aff225f40ecc453b505456fe37c137a0c7ff9119b2155b01822f177409e`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

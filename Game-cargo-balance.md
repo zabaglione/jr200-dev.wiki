@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [経営・運営](Genre-Management) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/cargo-balance/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `0497b08d13b85786a0ddf6eef8591558c69578133c56f0f2a332f25b39c5f2f7` |
-| Package SHA-256 | `aa55afec4719c1135bb6acf0ab3eb0e69a5e4e6dafe7c8b19df772a89f5997f7` |
+| CJR SHA-256 | `20bd9aa5be9912e4115c3c8da3c8c7a1d5fa099a6c5a94c789e3810871adc04b` |
+| Package SHA-256 | `b6aba31875a144943fdb492f57bef000ea23a25a948be57494cc7d1ee23e6b43` |
 | 起動 | `cargo-balance.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/cargo-balance-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/cargo-balance-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/cargo-balance/0.1.1/cargo-balance.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/cargo-balance/0.1.2/cargo-balance.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=cargo-balance&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -136,8 +136,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `00482bef9f3a9b71b6197dfa70c4372aacc78febffc65350fb8eeaf5777e7ec3`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `9bbdb720e422b66867715146571c9a066aff141f25b3edf0b01051536d7542de`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

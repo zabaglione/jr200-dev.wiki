@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/pendulum-port/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `46680f9fc3cd5dc9c61e2b23c38a6517e6a64c7534c6e5d0645d1d2fbb3f9cb5` |
-| Package SHA-256 | `642dcfc5550d72122ff730b36f6413a1d55a1cee96969a8dee6048dacaf9a3d8` |
+| CJR SHA-256 | `b037dc418c097386efc5998b71b0a23e3b7dc6b522e407a3a5a2e700c57f16ed` |
+| Package SHA-256 | `ac7bfdbfdaa1b782eca9d14f2ff2158e6f3ecbca95727073184c1d788f1c61d3` |
 | 起動 | `pendulum-port.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/pendulum-port-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/pendulum-port-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/pendulum-port/0.1.1/pendulum-port.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/pendulum-port/0.1.2/pendulum-port.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=pendulum-port&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -144,8 +144,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `bceab1dcddf7f0634db74c7b7cbe890ee542435aa4d5193983ed7cf485368314`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `adcbc5965f9a320c508efda9c91268f09aae23d6c5b139640f7496f75003a323`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

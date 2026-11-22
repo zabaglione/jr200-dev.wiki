@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [探索](Genre-Exploration) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/ruin-lexicon/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `6918b1c666910608875ed9aac839e8aba6234cc095378e006edd2faeaded1691` |
-| Package SHA-256 | `851f43697057370e766defa7d4c54d1d58990bf1c884b4eb94bc6a9fbe756796` |
+| CJR SHA-256 | `8e8880ed6299bc14a815bd8138900de7766fac31f96b730ac91e346e21552cf6` |
+| Package SHA-256 | `ea0637fc6af61b1fbcf49a7a0fb2367922af6410fc6002641587252c2ca07962` |
 | 起動 | `ruin-lexicon.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/ruin-lexicon-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/ruin-lexicon-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/ruin-lexicon/0.1.1/ruin-lexicon.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/ruin-lexicon/0.1.2/ruin-lexicon.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=ruin-lexicon&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -132,8 +132,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `4ee722fca53358bc7761bf8fe166c83fa6a664a49f0d3bca6f9cf67fb7a13163`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `6bf369a97a7bbba6c7682efbd76f3eafced7ce20e3e5c2cf31e556ca9bab6191`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

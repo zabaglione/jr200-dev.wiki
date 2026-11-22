@@ -7,18 +7,18 @@ JR100devの同名パズルをJR-200用に再実装した第2弾の候補作品�
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/seed-merge/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `dfda070fee11afe21971d5855f5368058a8a3e8300d5f95e7b7679b142e9570c` |
-| Package SHA-256 | `92fa8ecdb7be10dce90d7d6ea65d1b7682eae12ace3c01106b245c440f926d01` |
+| CJR SHA-256 | `f33340d9804833cf29cc114f7c85c2a14779a585a6ff4fbc060f295295249cd2` |
+| Package SHA-256 | `e99ce1ff85d6e28d2dab5de0d1291406db4c43b14970bb9a846048262eebc042` |
 | 起動 | `seed-merge.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/seed-merge-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/seed-merge-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/seed-merge/0.1.1/seed-merge.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/seed-merge/0.1.2/seed-merge.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=seed-merge&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -108,8 +108,8 @@ SHA-256は[UPSTREAM.md](https://github.com/zabaglione/jr200-dev/blob/main/games/
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `df85af0fb5e8da924499a2037f8a7c1a6b925bb3b48fd25314bf7734bdc3df71`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `65aff637d0d9e4aa66d2352a5a4f1067d82c6c8e27a50aa37f1bd922db68ee04`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

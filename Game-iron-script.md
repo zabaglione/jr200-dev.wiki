@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [タクティクス](Genre-Tactics) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/iron-script/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `27d049cce785733477f540009952f09dfb5a58c92488f1fcd6d66eae515b02e0` |
-| Package SHA-256 | `97ccceeb2b479f5eed7eb24482116de21f7ff9182c4438d4f417316df336e593` |
+| CJR SHA-256 | `625666d71b3c32bbd213d90360da32718c05b3cd246406b51bbfbf13ed9d775f` |
+| Package SHA-256 | `fcb1013968b47c3d9b15d28ea7b507e40af0f61f5cdac184a29d16cacc32df75` |
 | 起動 | `iron-script.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/iron-script-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/iron-script-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/iron-script/0.1.1/iron-script.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/iron-script/0.1.2/iron-script.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=iron-script&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -147,8 +147,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `22eceb476d8ca6e1734f836f704a43d572793cdc385a2fb4a6137fa09a4a55f4`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `90a72d4ae725be709d9a341a70a18455a7abaf13bbe4e07eebfb57d58fef9eb1`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

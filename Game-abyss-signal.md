@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [探索](Genre-Exploration) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/abyss-signal/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `b737314131ae80dca971398065819e367353c130efa34077704cbb77aaa7cd8d` |
-| Package SHA-256 | `967a1faa828a49b35f59ce9375f7c00c0e68f48a397cb3f44332662e292db102` |
+| CJR SHA-256 | `336e41a519aec30794dbb027513ff2201ecfe257f054c3d87a2793032b61d734` |
+| Package SHA-256 | `b6ceef9b510883ac8de34daac6ef6b4c72019ea3a07b516797d8d29827d83c26` |
 | 起動 | `abyss-signal.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/abyss-signal-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/abyss-signal-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/abyss-signal/0.1.1/abyss-signal.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/abyss-signal/0.1.2/abyss-signal.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=abyss-signal&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -160,8 +160,8 @@ CJRに組み込むjr200-dev SDKはBSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](h
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `cddbc8e29bf3e8c47977f515aabd6189f26372a9f27c74407bd8009378cb8824`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `cc564746b90aade33814240f63c311eb7bdb6df0ff1496d17aabe917886c18ac`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

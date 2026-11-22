@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/fuse-box/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `50eda38253b8bef8b842f15c5c170868e755920522d210f4a3c2241aa7cb4764` |
-| Package SHA-256 | `c73bbd9870d1774fc0403c001107f2a479f561819f741d663769286863c3c308` |
+| CJR SHA-256 | `700890fda85dbae434a884ba3c159506901f1c61ce2b8e2a5b66f474f0fbfe00` |
+| Package SHA-256 | `e9c6d940d119b54de8294e3b08d7a3bb3959f931210470499bacf0ea30ba752f` |
 | 起動 | `fuse-box.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/fuse-box-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/fuse-box-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/fuse-box/0.1.1/fuse-box.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/fuse-box/0.1.2/fuse-box.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=fuse-box&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -128,8 +128,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `d2635f1803dfeb48b1aad54595b695e7c4fd7a3e746d88e4567914bf398ddf5b`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `5ca6a6de73ba29585810b3577d78e5e59014f233b7a43a9ff39a78ca5b75f410`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

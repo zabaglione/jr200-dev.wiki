@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/phase-pairs/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `80dd8fc110d8daadb0ba2d262262a0acdd919a1cdc7ccedd6e2be6adbec3aeeb` |
-| Package SHA-256 | `d1b3cf4c2f824d8112309a09b0b30c71e64256f71384433bc717eba6745a0b91` |
+| CJR SHA-256 | `c6230aa6431b4158b060dc3c7088d143f2d9be448457ac02d90d4828b89c8b14` |
+| Package SHA-256 | `09937c96ce237afbbaa17f00d3539581875d4010336352d333adb268db246226` |
 | 起動 | `phase-pairs.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/phase-pairs-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/phase-pairs-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/phase-pairs/0.1.1/phase-pairs.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/phase-pairs/0.1.2/phase-pairs.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=phase-pairs&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -135,8 +135,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `6fdceed6a688949a9435b18e0269548de06e76c354f33782529f51a580037072`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `535ca5dfce534afc6d6b9860c50c9f707e6c2e9bf68ec41586074a14636e3e2c`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

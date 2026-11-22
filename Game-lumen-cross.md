@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/lumen-cross/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `24d66368da2224fda52094fffe56699f30ef1e927d7f89f918e8d1b909b3a512` |
-| Package SHA-256 | `436e9bb1ef4eeb0af3df3518d58fe511951c09547b06edd1b9113c1a641a6a3c` |
+| CJR SHA-256 | `5db7709a6a265e50eb395c59bbaaab0d0e120aaed02cecc8be786a0965594fdb` |
+| Package SHA-256 | `b09a167bb3f0e928db03b210a82c906075b81f77a5e842e9b0323d3a7ea63766` |
 | 起動 | `lumen-cross.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/lumen-cross-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/lumen-cross-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/lumen-cross/0.1.1/lumen-cross.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/lumen-cross/0.1.2/lumen-cross.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=lumen-cross&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -125,8 +125,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `20223ea2b3714207a7f8f3b65d7d94d3f703914fec15e360598c4fd948010534`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `1a69714d582bb43ba55ec776fa1c30f292cc05885bf76f2ad833bb71e3824a88`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

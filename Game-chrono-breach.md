@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [タクティクス](Genre-Tactics) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/chrono-breach/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `9999c2132415cdfffedbe4deae37c5e83da0e481b035647c227532a713668c0c` |
-| Package SHA-256 | `c90b7e83ada444d6c91903893087ec62577a4ef3ca2b4cbb993fd586896632dc` |
+| CJR SHA-256 | `b3623084ffa001e5d22e71cef26340e389c09b9f4d8fc35d3688782de2e98556` |
+| Package SHA-256 | `3eba854968d1628dcd6e52da416f8c1a6d635f2d0572093f459a748476622d60` |
 | 起動 | `chrono-breach.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/chrono-breach-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/chrono-breach-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/chrono-breach/0.1.1/chrono-breach.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/chrono-breach/0.1.2/chrono-breach.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=chrono-breach&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -152,8 +152,8 @@ CJRに組み込むjr200-dev SDKはBSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](h
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `443bead91be3beeebe3e667a0dbbb86865fe3cc4e351a0baaf777a4f24f526c3`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `80b7bd5e4abf69c0371856c9baee1ec9b3d06bea6d375c786c5fc0242d385572`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

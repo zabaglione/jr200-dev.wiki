@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [テーブル](Genre-Tabletop) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/chain-suit/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `e3ebd4fe3ce2d62cbf5c95a754d1b0fb84cc107e645fb96c033a1ad0a978100c` |
-| Package SHA-256 | `dd3e60998fb4b8fe20b96b157e3152848cfedaa64569cf880637f763a8bc0c3c` |
+| CJR SHA-256 | `cc3dec82e394624da433d5cf24540271c20a97195948433e140b73b74fc23d62` |
+| Package SHA-256 | `6f0432f18f411c383eff82da2e395e517fb98645c60fc0da6685a0cca78a3175` |
 | 起動 | `chain-suit.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/chain-suit-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/chain-suit-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/chain-suit/0.1.1/chain-suit.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/chain-suit/0.1.2/chain-suit.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=chain-suit&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -137,8 +137,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `be6412c00b31659893fac62ab996176f29a4e81864c1ab0290eb500c001bdf7e`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `d6c151e42b59d3a413868ab5afe37ad125363fad54b7f68affc6eead61008130`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [タクティクス](Genre-Tactics) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/sand-rescue/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `ebabe8c156ce9f14ff9133517f75c3a0b7c5abdb218909d21d71d60c93867207` |
-| Package SHA-256 | `9bac494eebc14e08dbdd360adad703f345aedafea41fbbbc0b4f4ea92496e7f5` |
+| CJR SHA-256 | `9c259e421d929ef1e1660f4912627e9e48a4725b3c485a741785b43f0bd9ef91` |
+| Package SHA-256 | `d6d47a451e6e29398a649bf3fb7df3b92318bde508242fae5b6ffa6537e81160` |
 | 起動 | `sand-rescue.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/sand-rescue-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/sand-rescue-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/sand-rescue/0.1.1/sand-rescue.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/sand-rescue/0.1.2/sand-rescue.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=sand-rescue&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -151,8 +151,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `06f369a7603c668ce42d9aa44717c1d91a8f2ab1fbd530f513ab64d8bcadec76`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `59568ea3ffb2764d19bb04387c3a675d45e03dca11d6851e2a43ed92132f0b96`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

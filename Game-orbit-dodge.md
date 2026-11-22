@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/orbit-dodge/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `f5f1b74b15b1e0bf52164080b10ca257ea4b2c2470b5cfd36b02c8460655a630` |
-| Package SHA-256 | `a57a4be63631fc9b76cd99e5382136b1fd62a68c9a8c2e9709ab62b6c11d12f6` |
+| CJR SHA-256 | `5e14d4fa44699296bb2172a106abee2c0e18dd7334615bf1a615d613510001c0` |
+| Package SHA-256 | `e149e0c72841c4856023cf7c35fa203fe46964adb101660e8b8703d3a09d49b1` |
 | 起動 | `orbit-dodge.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/orbit-dodge-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/orbit-dodge-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/orbit-dodge/0.1.1/orbit-dodge.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/orbit-dodge/0.1.2/orbit-dodge.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=orbit-dodge&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -146,8 +146,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `e9706de3cbe04fb0ed5eaa98907614ef74a947d6511dbe0900aabf0ad8d93e7f`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `a4ec6849c8a7fdff9a83d1c5cec821f2674736f785c4362244b47db20efa0bd1`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

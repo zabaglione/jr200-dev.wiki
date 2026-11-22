@@ -7,18 +7,18 @@ JR100devの同名ステルスゲームをJR-200用に再実装した第2弾の�
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [探索](Genre-Exploration) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/quiet-route/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `51544334e1d710d935fc3b4bbfbe0d46b71ba7f92dadec310e47b709c01183e5` |
-| Package SHA-256 | `dd8ac2e2efbd1576a2fbeaa50a6ae0eca8072a6043a1864856a352c4ef65d033` |
+| CJR SHA-256 | `5e5da9c2af7fa34d91360d700992f69b1fa60f2c6b72959e0d44be1883c794a4` |
+| Package SHA-256 | `0dd42ee2163cc3bc385522ad3631f57d13e6b26b92ac2530e7583008d89f4343` |
 | 起動 | `quiet-route.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/quiet-route-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/quiet-route-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/quiet-route/0.1.1/quiet-route.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/quiet-route/0.1.2/quiet-route.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=quiet-route&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -108,8 +108,8 @@ SHA-256は[UPSTREAM.md](https://github.com/zabaglione/jr200-dev/blob/main/games/
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `38cb374a8bd943cae82acb94575fbadac77421a702876aa497a34ce48f89e130`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `f34b77720c4bf965023590e2eda170ef70609bf5673c56efc724195607077b22`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

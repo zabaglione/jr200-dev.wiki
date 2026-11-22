@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/frost-steps/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `d8d61971ae28ec85402bd38c9f3702f732fa64d35e9c64d4a8fd11e841dc8cce` |
-| Package SHA-256 | `052650796609dc64818821d4f032ab1d0ec48dda16532d7eee3ae4e305a52d43` |
+| CJR SHA-256 | `c8b423f91a64ec800f53b61115b38dfda9ac3530d02e85caf05356be66da3aa0` |
+| Package SHA-256 | `0874b95d210c4fa701a31ff0625d0b175af89cd50bf98c735ab7f9b2f1b2f2d9` |
 | 起動 | `frost-steps.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/frost-steps-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/frost-steps-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/frost-steps/0.1.1/frost-steps.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/frost-steps/0.1.2/frost-steps.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=frost-steps&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -148,8 +148,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `20306d30545fc2ee1722897f9024efbc9eb5fbc493d17a3b0271568121d7c8c1`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `5e95d401fbbe101f6386cded569ac990da694d646c7ad826ef4dcb968af327a1`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

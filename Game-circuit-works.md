@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [タクティクス](Genre-Tactics) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/circuit-works/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `e83a5ae8c5bece27350b7ecb0d8a9bcaebbfd8db7d4e099a2cbb844f9b56a4c4` |
-| Package SHA-256 | `665c49e935b41fdaf013a0b15022c19897801f127526ec95c08e1d0fa6ca914f` |
+| CJR SHA-256 | `3361c81c25f7a48287306d7f0cc9dd0bd2f855266b1346dc13db9bfc3c262771` |
+| Package SHA-256 | `9340d38b7df8680b6e0632a77f5e569c2839a27630d9fa2354f857faa177a356` |
 | 起動 | `circuit-works.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/circuit-works-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/circuit-works-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/circuit-works/0.1.1/circuit-works.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/circuit-works/0.1.2/circuit-works.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=circuit-works&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -112,8 +112,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `2b1610f449f30d4d8a04ebce8bc501ec4063bdee708b08e24c761050340e5d12`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `c6065b577c4fd37e657b5b73879c22a534aa55a74686cd7c256de403ff0e8527`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

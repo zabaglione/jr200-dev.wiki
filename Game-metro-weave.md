@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [タクティクス](Genre-Tactics) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/metro-weave/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `bd30eaaf732131dc91b2474e6c876cc077e38c4fd5cd458e2aea8cd6e8cda5db` |
-| Package SHA-256 | `43783c13aaa5d537f330e82c4413a7aa26d57e1241548a7e405ef694e8a31595` |
+| CJR SHA-256 | `bfba515b5c39ff8b9ef9bd1f8a9630c71385e9af1c57b499ebac28d0e5693657` |
+| Package SHA-256 | `5a7663a3b6634efdfc76e6c41c7c7b931c24031998b8fcf95ca2719b567b8089` |
 | 起動 | `metro-weave.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/metro-weave-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/metro-weave-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/metro-weave/0.1.1/metro-weave.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/metro-weave/0.1.2/metro-weave.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=metro-weave&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -149,8 +149,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `90af635586e1f7a82f4ea51272a3844b115c3c1df8ac817c05f1abcf14f3d949`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `916ef4e89758aabb4962b876d85ab51dfff6200f1e8d7f3439fe1cdb4f92dcdb`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/magnet-vault/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `aa5b3ed87fea23f7511bedcbb9eaf5bd37d86e288c5b81a33e7746acd9f2e257` |
-| Package SHA-256 | `567487c8ff8346e495c12f0d2d2c3c79fdcd9001c49586622748071d1e7c4bcb` |
+| CJR SHA-256 | `ce760853a65bb1ebbebdda79a136496f21cdaa7d4841c082b4187e156bc3cf50` |
+| Package SHA-256 | `ab60264b8f22b04f52df3c03844401be2eb4dc7d71b92f73bec724c0fc2c8710` |
 | 起動 | `magnet-vault.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/magnet-vault-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/magnet-vault-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/magnet-vault/0.1.1/magnet-vault.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/magnet-vault/0.1.2/magnet-vault.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=magnet-vault&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -148,8 +148,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `232d70213ae71b6513a5d57e3a907389728c8ede9fe7c7586dd230c03eceea00`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `9019fa2028a0797cd8a608744b51c3cc7e7193438bfccaa10cd006390e67eeb7`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

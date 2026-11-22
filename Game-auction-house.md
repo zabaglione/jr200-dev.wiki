@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [経営・運営](Genre-Management) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/auction-house/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `3660c6fe696c4267c345b09a4e9ad3d6463d9bf13b36790e6ffc71fbb4f6ff12` |
-| Package SHA-256 | `d8001f33c1a927d5d573584dd18c389a61839cdaefcfa8a75da2a02f4b0be48c` |
+| CJR SHA-256 | `2d29fc394b861a2463b1b21ece45024ac2bd1db5c749b9f1a81a82a724d47046` |
+| Package SHA-256 | `35e01e276d5fe201d5877b18c3e601115b95208f1336f582c6cd377453ef24f8` |
 | 起動 | `auction-house.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/auction-house-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/auction-house-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/auction-house/0.1.1/auction-house.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/auction-house/0.1.2/auction-house.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=auction-house&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -146,8 +146,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `b122de7d538d290c9685029baab194e4ed810b293e2e0b530870dd3578aeacb0`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `3cabe19aa02104b045187c5e2f37f688934a66d48d00ed54ef1e4fa2894c2f47`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

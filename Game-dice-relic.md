@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [テーブル](Genre-Tabletop) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/dice-relic/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `844c9117afe9ac084a211a75a348f703bdcc222e658863d0986b7b7e4054e005` |
-| Package SHA-256 | `7370fc74889f67f4c103825f5e2eaff715acfa99c93b59211e6d243275197c3c` |
+| CJR SHA-256 | `5d423c79aadc9cf59909f6d6c6046b2d9630aafe8b565cc69ef18eb24dd15090` |
+| Package SHA-256 | `7644a372bd4b10bafd6b133e98d42abe56d736e28c2aec6b16b48bb0b282310a` |
 | 起動 | `dice-relic.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/dice-relic-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/dice-relic-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/dice-relic/0.1.1/dice-relic.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/dice-relic/0.1.2/dice-relic.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=dice-relic&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -157,8 +157,8 @@ CJRに組み込むjr200-dev SDKはBSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](h
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `c6357ea05e353ae7671cc26d856f14383010bd65fbeaacb778d890ae243251bc`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `45a03c8bf4259f4a496c5e8cfdf1916058861acebdf14a19a6949f278fd8213f`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

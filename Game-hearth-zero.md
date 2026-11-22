@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [経営・運営](Genre-Management) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/hearth-zero/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `748726ea4d4d63b4bb20cb72025661814bad3f29373ca0112604ca64b7eb2ab7` |
-| Package SHA-256 | `05981b43ba57ee2662ca10b93937d6e2822b90aa75e60d2ca3bb6ec7d3cab8c5` |
+| CJR SHA-256 | `bda01856d4a333495b6a7e2d1dfb3ccddbc5c245d3acba07f7b7ac395a919eef` |
+| Package SHA-256 | `bbf3fcd909fd7059e7efc6406e47eaee74b6d6660a7195b82835c1d3af7e4ac7` |
 | 起動 | `hearth-zero.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/hearth-zero-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/hearth-zero-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/hearth-zero/0.1.1/hearth-zero.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/hearth-zero/0.1.2/hearth-zero.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=hearth-zero&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -126,8 +126,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `19c1df29e693afeabbb7bfa9b100e789529cc6d4f00891ce12d95493ee4e5723`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `a74de36e4893692a06a9df8fff44283d11117891f108a031580b891bf40e6751`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

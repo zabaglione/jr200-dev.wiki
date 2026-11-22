@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [テーブル](Genre-Tabletop) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/memory-mosaic/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `d950dce6ca6b195faf5f4ba290c3b78a9b7dae7670e47e21b79660a061d58392` |
-| Package SHA-256 | `8a3ea41b1f64bebfd35d6c3a4be860158cb289f84ae32f48dfd01026a5d87b7e` |
+| CJR SHA-256 | `b3dcc4cd39908d15ae66a9aa3af666215a9c2d299b202fbfa6ea070ef5827d71` |
+| Package SHA-256 | `aa4f1e116a9937d1e93b198a28db03a75a2aeae9a7fc23c9fe21105ba32a37d1` |
 | 起動 | `memory-mosaic.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/memory-mosaic-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/memory-mosaic-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/memory-mosaic/0.1.1/memory-mosaic.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/memory-mosaic/0.1.2/memory-mosaic.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=memory-mosaic&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -141,8 +141,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `e8658df8da6f3da15c1f75198d11bb95df27318b6ac1ecd55ec33e1112a4fe4b`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `75a120323cc91f8eaccf99e159832f4050561cf11235de33a225dfe6abc64937`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

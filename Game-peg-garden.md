@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.1` |
+| 版 | `0.1.2` |
 | ジャンル | [パズル](Genre-Puzzle) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/peg-garden/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `3a9a95d692a9fabe63e9436ea1f7a36ed8d52f66ec7ae7079867b78962f6260c` |
-| Package SHA-256 | `c14923001ea6498015f5004d7fa131a475ed128b069edd73ab3fc56a93030c7a` |
+| CJR SHA-256 | `8b3b5a7dd36de5d7aba3f125198bc324b460ec490221463cf9ebcf888c3d203a` |
+| Package SHA-256 | `e4de8ef12a54468b3b85f55ca1f7f0a84927466141624ed0c1213d20b3b04206` |
 | 起動 | `peg-garden.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/peg-garden-0.1.1.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/peg-garden-0.1.2.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/peg-garden/0.1.1/peg-garden.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/peg-garden/0.1.2/peg-garden.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=peg-garden&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -132,8 +132,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `158881edef7909d425b771520d56efa9040202dc2487644f8814e670c4140932`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `690a0576a9f447d2276b1cd576165e24cd5b4d77cb648bd46ef3989ad472a053`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

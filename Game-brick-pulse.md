@@ -7,18 +7,18 @@ A／Dを押し続けてパドルを動かし、ボールで12面のブロック�
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.2` |
+| 版 | `0.1.3` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/brick-pulse/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `9cf09ecaf86ffce1ef245071008264e873418af670d5720cdd204beb693cf22e` |
-| Package SHA-256 | `e0a0a1cacec2d8c1876582db52ee61bfe79a5c1ea7e06b1b113ce0eb187c64be` |
+| CJR SHA-256 | `ae07f2ca6aec7c77d19a09f2c70c53f6e357f55097a7530e9d8674953cb00c3c` |
+| Package SHA-256 | `bc2c75de1e7fbeaf145e44f237db974a264d72ac134cc7f2925ed54157c8a1c5` |
 | 起動 | `brick-pulse.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-title-artwork-2026-11-22/brick-pulse-0.1.2.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/brick-pulse-0.1.3.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/brick-pulse/0.1.2/brick-pulse.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/brick-pulse/0.1.3/brick-pulse.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=brick-pulse&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -128,8 +128,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `7f65a87ada7d620db1b360b94123aa68d8d095e1`
-- Source snapshot SHA-256: `d26e3e0e334efd7407a8cfd1f261f3afc2266e5aa7ee38a250b1c1592e8f0389`
+- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
+- Source snapshot SHA-256: `cb95f35a7486b3612369b465e4cd7f628b89409c5b752774f275decea5245360`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 
