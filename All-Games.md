@@ -146,7 +146,7 @@
 | [SHADOW ARCHIVE](Game-shadow-archive) | [探索](Genre-Exploration) | 公開 | `0.1.2` | 6人の容疑者から、帽子・眼鏡・ネクタイの調書を読んで犯人を1人だけ見つける推理ゲームです。 |
 | [SIDE CATCH](Game-side-catch) | [アクション](Genre-Action) | 公開 | `0.1.4` | 32×24文字画面の隣り合うtargetを捕まえる、短い自作reaction gameです。 |
 | [SIGIL DECK](Game-sigil-deck) | [テーブル](Genre-Tabletop) | 公開 | `0.1.2` | 手札4枚、エナジー3から始まる10戦のカードバトルです。 |
-| [STAR LANCE](Game-star-lance) | [アクション](Genre-Action) | 公開 | `0.1.2` | 左右に行進しながら迫る18隻の艦隊を、軽い弾と重い弾で撃ち落とすシューティングゲームです。 |
+| [STAR LANCE](Game-star-lance) | [アクション](Genre-Action) | 公開 | `0.1.3` | 左右に行進しながら迫る18隻の艦隊を、軽い弾と重い弾で撃ち落とすシューティングゲームです。 |
 | [STONE BALANCE](Game-stone-balance) | [テーブル](Genre-Tabletop) | 公開 | `0.1.2` | 3つの山から、交互に1〜3個の石を取るライバルとの対戦ゲームです。 |
 | [TIDAL NETS](Game-tidal-nets) | [経営・運営](Genre-Management) | 公開 | `0.1.2` | 潮の流れを読んで網を投げ、9回の投網と12本のロープで漁獲の目標（QUOTA）を目指す漁のゲームです。 |
 | [TIDE BRIDGE](Game-tide-bridge) | [パズル](Genre-Puzzle) | 公開 | `0.1.2` | 潮の満ち引きで沈む橋板を、行や列ごとに上げ下げして、岸から門までの道をつなぐパズルです。 |

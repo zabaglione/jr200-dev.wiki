@@ -7,18 +7,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | 状態 | 公開 |
-| 版 | `0.1.2` |
+| 版 | `0.1.3` |
 | ジャンル | [アクション](Genre-Action) |
 | ライセンス | [MIT](https://github.com/zabaglione/jr200-dev/blob/main/games/star-lance/LICENSE)。組み込むSDKはBSD-3-Clause |
-| CJR SHA-256 | `3d24ff7a928e9480a73e5ba570124abd5c8e5ffdbc554c781745349ba0c239be` |
-| Package SHA-256 | `07f1049132f7fda3cbfc299e72e96d3b19b667088532d3f8ada3ed367418e4e4` |
+| CJR SHA-256 | `533e148de9746d8d6746b54bb6fa6f0596a3bbfe0af30dab905a8757bf887f0b` |
+| Package SHA-256 | `4da5fbe9dd83ff14d30de0952e1b65791136dd231dd1915ca20acb04eae56ffe` |
 | 起動 | `star-lance.cjr`を`MLOAD`し、`A=USR($1000)` |
 
 ## 遊ぶ
 
-[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/jr200-play-border-2026-11-22/star-lance-0.1.2.zip)
+[固定パッケージをダウンロード](https://github.com/zabaglione/jr200-dev/releases/download/star-lance-0.1.3/star-lance-0.1.3.zip)
 
-[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/star-lance/0.1.2/star-lance.cjr)
+[CJRをダウンロード](https://zabaglione.github.io/jr200-web-emulator/games/star-lance/0.1.3/star-lance.cjr)
 
 [遊ぶ（起動支援）](https://zabaglione.github.io/jr200-web-emulator/?game=star-lance&launch=1)
 保存済みの対応ROM・フォントがあれば、通常MLOADと作品固有USRを自動入力します。初回は手元のROM・フォントを選択してください。未対応ROMや失敗時は手動実行できます。[詳しい手順](Play)。
@@ -83,9 +83,9 @@
 
 | もの | 色 | 形 |
 | --- | --- | --- |
-| 敵 | 水色 | 小さな艦 |
-| 装甲のある敵 | 紫 | 大きな艦 |
-| 撃つ直前・被弾した敵 | 赤 | 点滅 |
+| 敵 | 水色 | 後退翼と尖った艦首を持つ偵察艦 |
+| 装甲のある敵 | 紫 | 両脇にエンジンを積んだ装甲艦 |
+| 撃つ直前・被弾した敵 | 赤 | 艦体の中心が光って点滅 |
 | 爆発 | 黄 | 広がる破片（3段階） |
 | ランス | 白（被弾で黄の地に赤、無敵中は点滅） | 砲台 |
 | 軽い弾／重い弾 | 黄 | 細い線／太い弾 |
@@ -151,8 +151,8 @@ BSD-3-Clauseで、[`THIRD_PARTY_NOTICES.md`](https://github.com/zabaglione/jr200
 | 所有ROM/FONTでの通常MLOAD/USR | 固定パッケージに実行記録あり |
 | 物理JR-200 | 未実施 |
 
-- Source commit: `57ea6a25c2a955cbeb6cb005de6ef27ca1ef792b`
-- Source snapshot SHA-256: `ccd8606544e0cc6fcd03db8880bc463b3e54f232b8cc31b7f7e8a3cabf24956d`
+- Source commit: `6a9bb27b28cb434a125204e79226a893dcf169a9`
+- Source snapshot SHA-256: `8faea7f899fab5b9a662a6cc6c5cd70cb595d746a23fad1e9b70ec30eb390975`
 - Runner: `0.3.0`
 - Emulator source: `c4c0c30f98c5878480c31af8595b6307e66b8ef0`
 

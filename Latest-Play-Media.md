@@ -2,7 +2,7 @@
 
 [Home](Home) › 最新のプレイ画面と動画
 
-[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) から撮影した52作品の画面と動画です。各作品ページに全場面と配布版の素材を掲載しています。
+[main の f16a800](https://github.com/zabaglione/jr200-dev/commit/f16a8008d1a7ff841906d4cf917b7149bec44c08) から撮影した52作品の画面と動画です。各作品ページに全場面と配布版の素材を掲載しています。STAR LANCEは0.1.3の素材に更新しました。
 
 ## [ABYSS SIGNAL](Game-abyss-signal)
 
@@ -546,15 +546,15 @@ STRIKEで敵に斬りつける場面
 
 ## [STAR LANCE](Game-star-lance)
 
-<img src="media/star-lance-main-f16a800-play.png" alt="STAR LANCE — 自動デモで艦隊を撃つ場面" width="320">
+<img src="media/star-lance-play.png" alt="STAR LANCE — 自動デモで艦隊を撃つ場面" width="320">
 
 自動デモで艦隊を撃つ場面
 
-<img src="media/star-lance-main-f16a800-video.gif" alt="プレイ動画のプレビュー" width="320">
+<img src="media/star-lance-0.1.3-preview.gif" alt="プレイ動画のプレビュー" width="320">
 
-[1つ目の波の自動デモ（18隻を撃ち落とす）](media/star-lance-main-f16a800-video.webm)（ダウンロード、音付きWebM、19.2秒、等速）
+[1つ目の波の自動デモ（18隻を撃ち落とす）](media/star-lance-goal.webm)（ダウンロード、音付きWebM、19.3秒、等速）
 
-撮影方法はローカル実ROMで通常カセット起動です。
+固定エミュレータの合成ROMで自動デモを再生して撮影しました。
 
 ## [STONE BALANCE](Game-stone-balance)
 

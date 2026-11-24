@@ -93,5 +93,5 @@ A／Dを押し続けてパドルを動かし、ボールで12面のブロック�
 
 左右に行進しながら迫る18隻の艦隊を、軽い弾と重い弾で撃ち落とすシューティングゲームです。
 
-- ジャンル: [アクション](Genre-Action) / 版: `0.1.2` / 状態: 公開
+- ジャンル: [アクション](Genre-Action) / 版: `0.1.3` / 状態: 公開
 - [遊び方と画面](Game-star-lance) / [遊ぶ](https://zabaglione.github.io/jr200-web-emulator/?game=star-lance&launch=1)
